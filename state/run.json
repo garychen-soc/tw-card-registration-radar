@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-11-28T08:36:53+08:00",
- "llm_calls": 12,
+ "observed_at": "2026-11-29T08:38:03+08:00",
+ "llm_calls": 0,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 12,
-  "input_tokens": 24,
-  "output_tokens": 19121,
-  "cache_creation_tokens": 177594,
-  "cache_read_tokens": 20169,
-  "total_tokens": 216908,
-  "cost_usd": 0.9057,
-  "llm_seconds": 121.4
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cache_creation_tokens": 0,
+  "cache_read_tokens": 0,
+  "total_tokens": 0,
+  "cost_usd": 0.0,
+  "llm_seconds": 0.0
  },
  "publishable": true,
  "messages": [],
@@ -19,13 +19,13 @@
   {
    "bank_id": "cathay",
    "bank_name": "國泰世華",
-   "status": "ok",
+   "status": "partial",
    "entry_url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
    "stubs": 140,
    "activities": 136,
-   "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "detail_failures": 1,
+   "message": "1 頁明細讀不到，這些活動未收錄；沿用上一輪 1 筆（本輪讀取不完整）",
+   "carried": 1
   },
   {
    "bank_id": "chb",
@@ -173,13 +173,13 @@
   {
    "bank_id": "taishin",
    "bank_name": "台新銀行",
-   "status": "ok",
+   "status": "partial",
    "entry_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
-   "stubs": 198,
+   "stubs": 188,
    "activities": 196,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "分類失敗：C 加油交通（來源拒絕自動化存取 https://mkpcard.taishinbank.com.tw/tscccms/promotion/getMorePromotionList/：HTTP 403（此類拒絕重試無效，需改用住宅 IP 或等官方解除限制））；沿用上一輪 10 筆（本輪讀取不完整）",
+   "carried": 10
   },
   {
    "bank_id": "tcbbank",
