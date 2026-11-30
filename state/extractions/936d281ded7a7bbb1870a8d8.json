@@ -1,0 +1,22 @@
+{
+ "key": "936d281ded7a7bbb1870a8d8",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-11-30T01:03:01+00:00",
+ "title": "國泰世華信用卡 & Trip.com年度卡友優惠｜國泰世華信用卡優惠活動",
+ "duration_ms": 5986,
+ "cost_usd": 0.057454000000000005,
+ "usage": {
+  "input": 2,
+  "output": 419,
+  "cache_creation": 13315,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": "CUBE 信用卡權益方案 2026/12/31 前享天天免費變更方案，每正卡人每日限變更一次"
+  },
+  "subs": []
+ }
+}

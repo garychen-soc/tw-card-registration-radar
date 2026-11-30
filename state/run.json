@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-11-29T08:38:03+08:00",
- "llm_calls": 0,
+ "observed_at": "2026-11-30T08:52:56+08:00",
+ "llm_calls": 9,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cache_creation_tokens": 0,
-  "cache_read_tokens": 0,
-  "total_tokens": 0,
-  "cost_usd": 0.0,
-  "llm_seconds": 0.0
+  "calls": 9,
+  "input_tokens": 18,
+  "output_tokens": 8799,
+  "cache_creation_tokens": 81644,
+  "cache_read_tokens": 13446,
+  "total_tokens": 103907,
+  "cost_usd": 0.4173,
+  "llm_seconds": 68.6
  },
  "publishable": true,
  "messages": [],
@@ -19,13 +19,13 @@
   {
    "bank_id": "cathay",
    "bank_name": "國泰世華",
-   "status": "partial",
+   "status": "ok",
    "entry_url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
-   "stubs": 140,
-   "activities": 136,
-   "detail_failures": 1,
-   "message": "1 頁明細讀不到，這些活動未收錄；沿用上一輪 1 筆（本輪讀取不完整）",
-   "carried": 1
+   "stubs": 141,
+   "activities": 137,
+   "detail_failures": 0,
+   "message": "",
+   "carried": 0
   },
   {
    "bank_id": "chb",
@@ -98,8 +98,8 @@
    "bank_name": "凱基銀行",
    "status": "ok",
    "entry_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
-   "stubs": 50,
-   "activities": 49,
+   "stubs": 52,
+   "activities": 51,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -164,8 +164,8 @@
    "bank_name": "台北富邦銀行",
    "status": "ok",
    "entry_url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
-   "stubs": 179,
-   "activities": 177,
+   "stubs": 176,
+   "activities": 174,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -173,13 +173,13 @@
   {
    "bank_id": "taishin",
    "bank_name": "台新銀行",
-   "status": "partial",
+   "status": "ok",
    "entry_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
-   "stubs": 188,
-   "activities": 196,
+   "stubs": 194,
+   "activities": 192,
    "detail_failures": 0,
-   "message": "分類失敗：C 加油交通（來源拒絕自動化存取 https://mkpcard.taishinbank.com.tw/tscccms/promotion/getMorePromotionList/：HTTP 403（此類拒絕重試無效，需改用住宅 IP 或等官方解除限制））；沿用上一輪 10 筆（本輪讀取不完整）",
-   "carried": 10
+   "message": "",
+   "carried": 0
   },
   {
    "bank_id": "tcbbank",
@@ -197,8 +197,8 @@
    "bank_name": "聯邦銀行",
    "status": "ok",
    "entry_url": "https://card.ubot.com.tw/CardActivity",
-   "stubs": 95,
-   "activities": 92,
+   "stubs": 94,
+   "activities": 91,
    "detail_failures": 0,
    "message": "",
    "carried": 0
