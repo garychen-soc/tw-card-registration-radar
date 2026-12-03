@@ -1,0 +1,171 @@
+{
+ "key": "49c01e7b74c308f894c916a9",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:13:38+00:00",
+ "title": "蝦皮購物 12月狂購盛典 (12/16~12/31)",
+ "duration_ms": 18907,
+ "cost_usd": 0.0553102,
+ "usage": {
+  "input": 2,
+  "output": 2209,
+  "cache_creation": 8192,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "須於2026/12/28 16:00至12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards APP完成活動登錄始符合資格"
+  },
+  "subs": [
+   {
+    "name": "活動一:全卡友最高享7.5%回饋",
+    "rules": [
+     {
+      "quote": "2026/12/28 16:00至12/31 23:59於本行官網登錄專區及國泰優惠CUBE Rewards APP開放登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 28,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "將以登錄成功且同時符合本活動門檻之成功交易訂單為回饋依據"
+    },
+    "quota": {
+     "seats": 3000,
+     "quote": "兩門檻限量登錄3,000名"
+    }
+   },
+   {
+    "name": "活動二:蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "12月全站專屬滿額享折扣優惠",
+    "rules": [
+     {
+      "quote": "2026/11/26~ 2026/12/12",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 11,
+       "day": 26,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 12,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "卡友於領券期間完成領券並於2026/12/12於『蝦皮商城』刷國泰世華卡"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "12月全站高檻專屬滿額享折扣優惠",
+    "rules": [
+     {
+      "quote": "2026/11/26 ~ 2026/12/25",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 11,
+       "day": 26,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 25,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "卡友於領券期間完成領券並於2026/12/12、12/18、12/25於『蝦皮全站』刷國泰世華卡"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

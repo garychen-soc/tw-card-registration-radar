@@ -1,0 +1,60 @@
+{
+ "key": "2ba54b58da3d1a2745a4b2df",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:20:48+00:00",
+ "title": "博客來最高折10%，台新Richart卡再享3.3%",
+ "duration_ms": 7541,
+ "cost_usd": 0.026730200000000003,
+ "usage": {
+  "input": 2,
+  "output": 883,
+  "cache_creation": 4362,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "透過領券連結登入博客來會員，每一會員帳號可領一張200元E-Coupon"
+  },
+  "subs": [
+   {
+    "name": "活動一【最高現折10%】",
+    "rules": [
+     {
+      "quote": "領券及抵用E-Coupon期間:每月1日 00:00起至當月底 23:59止",
+      "kind": "monthly",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [
+       1
+      ],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": {
+       "hour": 0,
+       "minute": 0
+      },
+      "close_time": null,
+      "end_of_month": true
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

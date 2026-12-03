@@ -1,0 +1,39 @@
+{
+ "key": "274e22fc138676e65884cbfc",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:14:42+00:00",
+ "title": "8.【藥妝/藥局】康是美刷馬偕卡滿888元送COSMED抽取式衛生紙",
+ "duration_ms": 4534,
+ "cost_usd": 0.024776199999999998,
+ "usage": {
+  "input": 2,
+  "output": 460,
+  "cache_creation": 4931,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "(須登錄，含卡片原始回饋，4%現金回饋為額外加碼，每歸戶每月加碼回饋上限200元)"
+  },
+  "subs": [
+   {
+    "name": "好康一",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

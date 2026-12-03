@@ -1,0 +1,110 @@
+{
+ "key": "a88220dca7c4176042b8ef5c",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:17:20+00:00",
+ "title": "Gogoro購車享優惠",
+ "duration_ms": 9316,
+ "cost_usd": 0.0326762,
+ "usage": {
+  "input": 2,
+  "output": 1412,
+  "cache_creation": 4526,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "刷卡單筆滿 50,000 元 (含) 以上，登錄贈「玉山e point 800點」"
+  },
+  "subs": [
+   {
+    "name": "【Gogoro購車享優惠】",
+    "rules": [
+     {
+      "quote": "統一開放正卡人於活動次月5日早上10:00~次月20日23:59",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 5,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": null,
+       "day": 20,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "例:2026/11/1~2026/11/30之活動須於2026/12/5早上10:00~2026/12/20 23:59完成登錄",
+      "kind": "range",
+      "is_example": true,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 5,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 20,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "活動期間每月限登錄1,200名"
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "當月活動須於次月完成登錄始符合回饋資格"
+    },
+    "quota": {
+     "seats": 1200,
+     "quote": "活動期間每月限登錄1,200名"
+    }
+   },
+   {
+    "name": "【玉山數位e卡支付Gogoro電池資費 最高享5%回饋】",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

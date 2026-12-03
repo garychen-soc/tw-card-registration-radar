@@ -17,19 +17,6 @@
     "name": "",
     "slots": [
      {
-      "start": "2026-10-01T12:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "與條款列舉日期一致",
-      "evidence": {
-       "quote": "本活動於每月01日中午12:00起開放登錄(遇假日順延至次一營業日)",
-       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_9"
-      }
-     },
-     {
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
       "kind": "range",
@@ -63,18 +50,18 @@
     ],
     "reregister": "each_period",
     "reregister_quote": "活動期間須按月登錄消費",
-    "order": "unknown",
-    "order_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "持卡人須於刷卡消費之當月月底前完成活動登錄，始符合回饋資格",
     "quota": 3000,
-    "quota_quote": "每月限額3,000名",
+    "quota_quote": "每月限額3,000名，額滿將於登錄頁公告",
     "review": []
    }
   ],
   "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
-  "content_hash": "1037c061dfa119d5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "396982fbd4a92660",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -138,7 +125,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6777ba22b0e2f36b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -158,19 +145,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T12:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "與條款列舉日期一致",
-      "evidence": {
-       "quote": "本活動於每月1日中午12:00起開放登錄(遇假日順延至次一營業日)",
-       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_6"
-      }
-     },
      {
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -216,7 +190,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b57e013f1e94b40d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -252,7 +226,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "8cdeb68634f5b477",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -267,24 +241,11 @@
   "summary": "活動期間： 2026/10/01~2026/12/31 活動對象： 王道銀行簽帳金融卡持卡人 活動內容： 活動期間內持王道銀行簽帳金融卡於momo購物刷卡消費，當月累積消費滿新台幣2,000元(含)以上並完成活動登錄，享額外加碼新台幣200元現金回饋，每人每月限加碼回饋乙次。活動期間須按月登錄消費，每月限額3,000名",
   "category": "",
   "registration": "required",
-  "registration_quote": "並完成活動登錄",
+  "registration_quote": "當月累積消費滿新台幣2,000元(含)以上並完成活動登錄",
   "subs": [
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T12:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "與條款列舉日期一致",
-      "evidence": {
-       "quote": "本活動於每月01日中午12:00起開放登錄(遇假日順延至次一營業日)",
-       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_10"
-      }
-     },
      {
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -319,18 +280,18 @@
     ],
     "reregister": "each_period",
     "reregister_quote": "活動期間須按月登錄消費",
-    "order": "retroactive_ok",
-    "order_quote": "持卡人須於刷卡消費之當月月底前完成活動登錄，始符合回饋資格",
+    "order": "unknown",
+    "order_quote": "",
     "quota": 3000,
-    "quota_quote": "每月限額3,000名",
+    "quota_quote": "每月限額3,000名，額滿將於登錄頁公告",
     "review": []
    }
   ],
   "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
-  "content_hash": "9b6dce8c09b4bc4f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "c4701cfe89e38427",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -351,7 +312,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "23e888a760076dfd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -372,7 +333,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "84b4aac930d2df7b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -392,19 +353,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-08T12:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": true,
-      "note": "10/10（週六）為放假日，依條款提前至 10/8；與條款列舉日期一致",
-      "evidence": {
-       "quote": "本活動於每月10日中午12 : 00起開放登錄。若遇假日提前至前一營業日。",
-       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_4"
-      }
-     },
      {
       "start": "2026-11-10T12:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -450,7 +398,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "356e20889c80f1f3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -471,7 +419,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c1dcfccdaca8823c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -492,7 +440,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "34b1cd11b849bfed",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -512,19 +460,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T12:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "與條款列舉日期一致",
-      "evidence": {
-       "quote": "本活動於每月01日中午12:00起開放登錄(遇假日順延至次一營業日)",
-       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_8"
-      }
-     },
      {
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -570,7 +505,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "7a4a2d3b21df1d2b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -591,7 +526,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "0dcc3f29c933554e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -611,19 +546,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T12:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "與條款列舉日期一致",
-      "evidence": {
-       "quote": "本活動於每月第一個營業日中午12:00起開放登錄，遇假日順延至次一營業日。",
-       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_7"
-      }
-     },
      {
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -669,7 +591,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b78227d38edb8ab7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -690,7 +612,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "241eb4225661d665",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -711,7 +633,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6d3b255b387e9cad",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,199 @@
+{
+ "key": "b02045346cdeb06a97903004",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:21:16+00:00",
+ "title": "雙12購物節",
+ "duration_ms": 10361,
+ "cost_usd": 0.0380462,
+ "usage": {
+  "input": 2,
+  "output": 1627,
+  "cache_creation": 5331,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "需於指定登錄開放期間完成登錄始符合活動參與資格"
+  },
+  "subs": [
+   {
+    "name": "12/1-12/31",
+    "rules": [
+     {
+      "quote": "12/22下午3點至12/28",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 22,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 28,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 500,
+     "quote": "500名"
+    }
+   },
+   {
+    "name": "12/1-12/14",
+    "rules": [
+     {
+      "quote": "12/15下午3點至12/21",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 15,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 21,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 300,
+     "quote": "300名"
+    }
+   },
+   {
+    "name": "12/1-12/31",
+    "rules": [
+     {
+      "quote": "12/17下午3點至12/23",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 17,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 23,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 1000,
+     "quote": "1,000名"
+    }
+   },
+   {
+    "name": "12/19-12/22",
+    "rules": [
+     {
+      "quote": "12/23下午3點至12/29",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 23,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 29,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 1000,
+     "quote": "1,000名"
+    }
+   }
+  ]
+ }
+}

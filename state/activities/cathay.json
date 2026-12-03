@@ -17,7 +17,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "18f26a6f8de777cc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -31,14 +31,176 @@
   "period_end": "2026-12-31",
   "summary": "10%OPEN POINT點數+2%小樹點(信用卡)",
   "category": "shopping",
-  "registration": "unknown",
+  "registration": "required",
+  "registration_quote": "需於CUBE App選定「集精選」權益方案",
+  "subs": [
+   {
+    "name": "刷CUBE信用卡筆筆再享2%小樹點(信用卡)回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "方案設定自當日零時起之消費即依當次變更後之方案計算回饋",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [
+   "需登錄但官方未寫登錄時點"
+  ],
+  "content_hash": "643d8662104e35c7",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-011fece3a2",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "CUBE Visa 信用卡 & foodpanda ｜卡友專屬優惠",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/dining/202612/foodpandaVISA",
+  "period_start": "2026-12-01",
+  "period_end": "2027-02-28",
+  "summary": "指定用戶首次綁定CUBE Visa信用卡消費，外送單筆滿299元享現折優惠",
+  "category": "dining",
+  "registration": "not_required",
   "registration_quote": "",
   "subs": [],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "85f5013b35db1326",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "5cdfd786ca09a3e0",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-01da3e95f0",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "momo購物網 雙12嘉年華 (12/1~12/15)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-15",
+  "summary": "單筆滿額最高享10.8小樹點(信用卡)回饋，再享雙12限時加碼優惠！",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "登錄成功享專屬回饋",
+  "subs": [
+   {
+    "name": "活動一:單筆滿額最高享 7.5% 回饋",
+    "slots": [],
+    "rules": [
+     "2026/12/16 16:00至2026/12/16 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "將以登錄成功且同時符合各活動門檻之成功交易訂單為回饋依據",
+    "quota": 2500,
+    "quota_quote": "活動限量登錄2,500名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/16 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "活動二:雙12限時加碼，單筆刷卡滿額再享 1,000 mo點回饋",
+    "slots": [
+     {
+      "start": "2026-12-15T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動須於2026/12/15 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1"
+      }
+     }
+    ],
+    "rules": [
+     "本活動須於2026/12/15 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "本活動須於2026/12/15 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+    "quota": 300,
+    "quota_quote": "登錄名額限量300名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "【活動1:momo會員刷卡滿額加碼享最高1%mo點】",
+    "slots": [],
+    "rules": [
+     "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+    "quota": 800,
+    "quota_quote": "登錄名額限量800名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/29 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "【活動2:累積分期滿額加碼享最高1%小樹點(信用卡)】",
+    "slots": [],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "活動限量登錄800名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "momo購物網:卡友專屬折扣優惠",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/1~2026/12/31於momo購物網 輸入專屬折價券序號【G4ABBLJ8ZGM0】領取指定單品滿額折價券",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/1~2026/12/31於momo購物網 輸入專屬折價券序號【G4ABBLJ8ZGM0】領取指定單品滿額折價券"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "6f7d7c3710afe9e1",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -59,7 +221,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9445593d605c853e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -80,7 +242,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "053cb62573de3d40",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -101,7 +263,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9043c79b073a5f9d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -122,7 +284,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "f862303c03cfffbb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -188,7 +350,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "dd12bb8bb78312a4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -209,7 +371,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "953bde250370aa62",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -263,7 +425,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "b7f04999e01f89f5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -284,40 +446,19 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "091ee4f5932922e5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-19b74cfecc",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "國泰世華 CUBE 信用卡 & 【期間限定秋日遊】權益加碼由你決定｜國泰世華信用卡優惠活動",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202610/prejpr202610",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "快來投票秋日遊【五大藥妝】vs.【人氣愛店】 票選勝出加碼合計最高享5%小樹點(信用卡)回饋！",
-  "category": "travel",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "2692498fbcf1d5a0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
   "id": "cathay-1a36bc6104",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "解鎖你的【水逆密碼】！AntiGravity® Studios最高加碼10%回饋",
+  "title": "AntiGravity® Studios開啟運動心能量",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/AS",
-  "period_start": "2026-10-24",
-  "period_end": "2026-11-30",
-  "summary": "1.新手方案回饋購課金200元(下次使用) 2.11/1起國泰優惠點數兌換享體驗方案",
+  "period_start": "2026-12-01",
+  "period_end": "2027-01-31",
+  "summary": "國泰優惠點數兌換享體驗方案",
   "category": "entertainment",
   "registration": "not_required",
   "registration_quote": "",
@@ -325,8 +466,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "a80a4ffaa4cdfc1f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "8b321c0023a3ba2d",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -347,28 +488,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bd2cfe887dd3763a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-1b82e1dd13",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "小樹購 雙11領券加碼刷CUBE信用卡最高享10.3%回饋",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/Treebuy202611",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "含領券最高7%+玩數位最高3.3%小樹點(信用卡)回饋",
-  "category": "online-shopping",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "e8af609608b24f5f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -389,142 +509,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9d739c7b3d6d377b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-1e95799021",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "momo購物網 刷卡優惠 (11/16~11/30)",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_3",
-  "period_start": "2026-11-16",
-  "period_end": "2026-11-30",
-  "summary": "單筆滿額最高享6%小樹點(信用卡)回饋！",
-  "category": "online-shopping",
-  "registration": "required",
-  "registration_quote": "活動期間內於momo購物網刷國泰世華信用卡達以下門檻，登錄成功享專屬回饋",
-  "subs": [
-   {
-    "name": "活動一:單筆滿額最高享6%回饋",
-    "slots": [
-     {
-      "start": "2026-11-27T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/27 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/27 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
-     "參加活動一之持卡人須於2026/11/27 16:00至2026/11/30 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "活動限量登錄3,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "活動1:momo會員刷卡滿額加碼享最高1%mo點",
-    "slots": [
-     {
-      "start": "2026-11-30T15:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動須於2026/11/30 15:00至11/30 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "本活動須於2026/11/30 15:00至11/30 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "登錄名額限量1,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "活動2:累積滿額加碼享最高1%小樹點(信用卡)",
-    "slots": [
-     {
-      "start": "2026-11-30T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/30 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/30 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "活動限量登錄1,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "momo購物網:卡友專屬折扣優惠",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/1~2026/11/30於momo購物網 輸入專屬折價券序號【D4AA885WF122】領取指定單品滿額折價券",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/1~2026/11/30於momo購物網 輸入專屬折價券序號【D4AA885WF122】領取指定單品滿額折價券"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "64e9bd80abc5838a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -545,7 +530,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "a8e79ef7cc33a265",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-22a9a7f990",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "小樹購 雙12領券加碼 CUBE信用卡最高回饋10.3%",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "含領券最高7%+玩數位最高3.3%小樹點(信用卡)回饋",
+  "category": "online-shopping",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "d4b17e755de6074e",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -555,47 +561,47 @@
   "title": "蝦皮購物聯名卡加碼",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202410/sp-permonth",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "蝦皮購物消費滿額再享額外蝦幣",
   "category": "online-shopping",
   "registration": "required",
-  "registration_quote": "參加活動之持卡人須於2026/11/20 16:00至23:59透過本行官網登錄專區或國泰優惠App成活動登錄始符合資格",
+  "registration_quote": "參加活動之持卡人須於2026/12/18 16:00至23:59透過本行官網登錄專區或國泰優惠App成活動登錄始符合資格",
   "subs": [
    {
     "name": "站內消費滿額加碼",
     "slots": [
      {
-      "start": "2026-11-20T16:00:00+08:00",
-      "end": "2026-11-20T23:59:00+08:00",
+      "start": "2026-12-18T16:00:00+08:00",
+      "end": "2026-12-18T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
       "precision": "minute",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "2026/11/20 16:00至23:59於本行官網登錄專區及國泰優惠App開放登錄",
+       "quote": "2026/12/18 16:00至23:59於本行官網登錄專區及國泰優惠App開放登錄",
        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202410/sp-permonth"
       }
      }
     ],
     "rules": [
-     "2026/11/20 16:00至23:59於本行官網登錄專區及國泰優惠App開放登錄"
+     "2026/12/18 16:00至23:59於本行官網登錄專區及國泰優惠App開放登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "register_before_spend",
     "order_quote": "將以登錄成功且同時符合本活動門檻之成功交易訂單為回饋依據",
     "quota": 1500,
-    "quota_quote": "限量登錄1,500名，額滿即關閉",
+    "quota_quote": "限量登錄1,500名",
     "review": []
    }
   ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "058cabffd0604184",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "835d7cda60434a45",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -616,7 +622,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "21a64ecf6b625111",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -666,28 +672,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "2daa92072c9f3d8e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-27aacc1dc8",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "秋日遊消費馬拉松｜國泰世華信用卡優惠活動",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202609/shoppingmarathon",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "秋日遊消費馬拉松｜國泰世華信用卡優惠活動",
-  "category": "travel",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "ae75f9b01f48999c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -723,7 +708,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "76cf8a9a3adcfa72",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -744,57 +729,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "2b21a1eb1c31c780",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-2a0be8edfe",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "點數轉換指定航空里程/飯店積分限時加碼活動！",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202609/miles20251011",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "最高加碼50%回饋無上限！",
-  "category": "travel",
-  "registration": "required",
-  "registration_quote": "轉換成功滿10,000里數並完成活動登錄加贈800額外里數",
-  "subs": [
-   {
-    "name": "亞洲萬里通",
-    "slots": [
-     {
-      "start": "2026-10-28T16:00:00+08:00",
-      "end": "2026-10-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "須於2026年10月28日16:00起至2026年10月30日23:59前透過本行官網登錄專區",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202609/miles20251011"
-      }
-     }
-    ],
-    "rules": [
-     "須於2026年10月28日16:00起至2026年10月30日23:59前透過本行官網登錄專區"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 2000,
-    "quota_quote": "登錄限量2,000名",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "3f32ffac1e26634e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -815,7 +750,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7fef83474c4b148b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -836,7 +771,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "383abbd98f810d1d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -857,7 +792,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "935315404f5e32fd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -878,28 +813,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "430e052828b79195",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-33074b758b",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "財富管理貴賓 「秋日遊」專屬任務，加碼享最高2%回饋",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202610/JPVIP",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "財富管理貴賓完成秋日遊專屬旅遊消費任務，加碼享1000點小樹點(信用卡)回饋，切換秋日遊權益，再享指定旅遊消費專屬回饋！",
-  "category": "travel",
-  "registration": "unknown",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "016eb17b93786716",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -920,7 +834,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "01588a81c207c1a5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -941,7 +855,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "b056dfd0603c69e4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -962,7 +876,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "16c326513eb057a2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -983,7 +897,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bb2143ac5620c938",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -995,16 +909,66 @@
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202610/jcbokinawa",
   "period_start": "2026-10-01",
   "period_end": "2027-03-31",
-  "summary": "吃喝玩買一次滿足，每期最高回饋20,000日圓！CUBE信用卡友切換「秋日遊」再享3.5%小樹點(信用卡)回饋！",
+  "summary": "吃喝玩買一次滿足，每期最高回饋20,000日圓！CUBE JCB信用卡友切換「JCB冬日遊」再享3.5%小樹點(信用卡)回饋！",
   "category": "travel",
   "registration": "not_required",
   "registration_quote": "本活動免登錄，限直接使用國泰世華CUBE JCB信用卡刷卡",
+  "subs": [
+   {
+    "name": "活動1:CUBE JCB信用卡 沖繩指定商家消費享最高10%現金回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
+   {
+    "name": "活動2:CUBE JCB信用卡 日本實體消費享最高3.5%小樹點(信用卡)回饋",
+    "slots": [],
+    "rules": [
+     "卡友須於活動期間登入本行 CUBE App「CUBE 優惠券專區」完成優惠券領取"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "且僅限於優惠券領取日（含）後之新增消費",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "規則無法驗證（year=2026 在引句中找不到）：卡友須於活動期間登入本行 CUBE App「CUBE 優惠券專區」完成優惠券領取"
+    ]
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "939a72c263fb5eeb",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-3926368bb3",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "強鍋季期間於王品集團旗下聚 日式鍋物、和牛涮日式鍋物放題、青花驕麻辣鍋適用餐廳/通路，使用王品瘋美食 App 內電子錢包「瘋Pay」綁定國泰世華信用卡(不含商務卡)結帳，即享平日最高 11.3% 回饋，週末享最高 6.3% 回饋!",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/dining/202612/wowprimehotpot2026",
+  "period_start": "2026-12-01",
+  "period_end": "2027-01-31",
+  "summary": "強鍋季期間於王品集團旗下聚 日式鍋物、和牛涮日式鍋物放題、青花驕麻辣鍋適用餐廳/通路，使用王品瘋美食 App 內電子錢包「瘋Pay」綁定國泰世華信用卡(不含商務卡)結帳，即享平日最高 11.3% 回饋，週末享最高 6.3% 回饋!",
+  "category": "dining",
+  "registration": "not_required",
+  "registration_quote": "使用王品瘋美食 App 內電子錢包「瘋Pay」綁定國泰世華信用卡(不含商務卡、簽帳金融卡)結帳付款",
   "subs": [],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "4b346caa12519ada",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "ecabd6999eaa29e5",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1024,29 +988,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "19ff85f2a16d5269",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-3f7137b8d3",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "Nippon SIM點兌優惠｜國泰世華信用卡優惠活動",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202610/NipponSIM",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "Nippon SIM點兌優惠｜國泰世華信用卡優惠活動 國泰優惠App 1點小樹點(信用卡) 兌換 NT$100折扣碼",
-  "category": "travel",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "3ebf3d70366c23cc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "d2888412261c4ef7",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1067,7 +1010,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9ba4217f15ad60e2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1088,7 +1031,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "4d1cca356baa4cfc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1126,7 +1069,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bb9f48c4d6743ff6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1147,7 +1090,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "89a2ad2963be814a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1227,19 +1170,19 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "cf11ad375fae45fa",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
   "id": "cathay-49ab4da390",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "解鎖你的【水逆密碼】！RADICAL FITNESS STUDIOS最高加碼10%回饋",
+  "title": "RADICAL FITNESS STUDIOS開啟運動心能量",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/RF",
-  "period_start": "2026-10-24",
-  "period_end": "2026-11-30",
-  "summary": "1.水逆期間新手方案回饋購課金100元！ 2.11/1起國泰優惠點數兌換享體驗方案",
+  "period_start": "2026-12-01",
+  "period_end": "2027-01-31",
+  "summary": "國泰優惠點數兌換享體驗方案",
   "category": "entertainment",
   "registration": "not_required",
   "registration_quote": "",
@@ -1247,8 +1190,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "9bef17b738822b59",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "361c95f3a05b1884",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1269,7 +1212,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "942542c55ab318cb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1290,7 +1233,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d06d5ff526b4e8f2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1311,49 +1254,170 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "31fac1383c0331f9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-4de3bf7aef",
+  "id": "cathay-52abcec0b2",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "康是美網購eShop",
+  "title": "蝦皮購物12月購物嘉年華 (12/01~12/15)",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/cosmed_eshop_202611_discount",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "指定日單筆消費滿1,500元，最高現折200元",
-  "category": "shopping",
-  "registration": "not_required",
-  "registration_quote": "結帳輸入折扣碼「26CUBE11」，單筆滿NT$1,200(含)以上",
-  "subs": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-15",
+  "summary": "單筆滿額最高回饋1,500元刷卡金或等值小樹點(信用卡)",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "參加本活動之持卡人須於2026/12/24 16:00至12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
+  "subs": [
+   {
+    "name": "蝦皮購物 12月購物嘉年華",
+    "slots": [],
+    "rules": [
+     "2026/12/24 16:00至12/31 23:59於本行官網登錄專區及國泰優惠CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "將以登錄成功且同時符合本活動門檻之成功交易訂單為回饋依據",
+    "quota": 3000,
+    "quota_quote": "兩門檻限量登錄3,000名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/24 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "12月蝦皮直營超市優惠券",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動之折扣券將於 2026/12/01~2026/12/31開放領券",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1"
+      }
+     }
+    ],
+    "rules": [
+     "本活動之折扣券將於 2026/12/01~2026/12/31開放領券"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2000,
+    "quota_quote": "專屬折扣券限量2,000名",
+    "review": []
+   },
+   {
+    "name": "【活動一:國泰世華全卡友 12月蝦皮商城汽機車商品加碼活動】",
+    "slots": [],
+    "rules": [
+     "登錄期間:2026/12/31 12:00 ~ 2027/01/01 12:00"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "且於指定期間至蝦皮汽機車館完成登錄",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "【活動二:國泰世華全卡友12/12蝦皮商城汽機車商品加碼活動】",
+    "slots": [
+     {
+      "start": "2026-12-13T12:00:00+08:00",
+      "end": "2026-12-14T12:00:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄期間:2026/12/13 12:00 ~ 12/14 12:00",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1"
+      }
+     }
+    ],
+    "rules": [
+     "登錄期間:2026/12/13 12:00 ~ 12/14 12:00"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "且於指定期間至蝦皮汽機車館完成登錄",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
+   {
+    "name": "【活動三:國泰世華全卡友 12/18蝦皮商城汽機車商品加碼活動】",
+    "slots": [],
+    "rules": [
+     "登錄期間:2026/12/19 12:00 ~ 12/20 12:00"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "且於指定期間至蝦皮汽機車館完成登錄",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "登錄時點 2026/12/19 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "【活動四:國泰世華全卡友12/25蝦皮商城汽機車商品加碼活動】",
+    "slots": [],
+    "rules": [
+     "登錄期間:2026/12/26 12:00 ~ 12/27 12:00"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "且於指定期間至蝦皮汽機車館完成登錄",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "登錄時點 2026/12/26 晚於活動結束日 2026/12/15"
+    ]
+   }
+  ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "bc67f8c22e8c5de1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "83d6471ed4744624",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-50be7735cc",
+  "id": "cathay-5341d9210e",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "刷 CUBE 信用卡切換「趣旅行」，台北和逸飯店領券最高享 7% 回饋",
+  "title": "【2027大港開唱】首波解鎖｜拓元售票系統領券享加碼5%",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202606/COZZI_cathayhotel2026",
-  "period_start": "2026-06-15",
-  "period_end": "2026-11-30",
-  "summary": "刷CUBE信用卡，領取專屬優惠券並切換【趣旅行】權益，入住和逸飯店 台北忠孝館或 台北民生館，最高享7%小樹點(信用卡)回饋還有專屬禮遇！",
-  "category": "travel",
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/entertainment/2027/Megaport2027",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-10",
+  "summary": "首波優惠解鎖！12/3~12/10於CUBE App領券後刷CUBE信用卡於拓元售票系統消費，享加碼5%小樹點(信用卡)回饋，每正卡戶上限300點。",
+  "category": "entertainment",
   "registration": "not_required",
   "registration_quote": "",
   "subs": [],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "309bff6263b02abd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "feb623d7e94f1fd6",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1374,7 +1438,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "e3c351420ba54561",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1394,19 +1458,6 @@
    {
     "name": "活動一、刷卡金活動",
     "slots": [
-     {
-      "start": "2026-10-29T16:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "第一波 2026/10/29 16:00 至 2026/10/31 23:59",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202609/apple"
-      }
-     },
      {
       "start": "2026-12-29T16:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
@@ -1466,7 +1517,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "a9ef4a5b13c47ff2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1504,7 +1555,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "008417ea19e36b66",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1525,28 +1576,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3a79c03e0f8c42ed",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-5e9995d18f",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "肯德基 | 必勝客 專屬訂餐享優惠",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/dining/202507/JARDINE-FOOD",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "2026/11/30前持CUBE信用卡切換秋日遊刷必勝客享最高<b class=\"text-cathay-green\"> 5% </b>小樹點(信用卡)回饋!國泰世華卡友輸入專屬優惠代碼再享品牌指定優惠套餐!",
-  "category": "dining",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "976cb5ad2bdde5db",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1597,7 +1627,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "061996a33470b323",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1651,7 +1681,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "778e8417fa0bae09",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1687,7 +1717,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8e3927b690d3038b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1708,57 +1738,57 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8beaa0191975470d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-670c53b4b4",
+  "id": "cathay-6bcca60e61",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "全國電子分期滿額登錄成功最高享5%回饋",
+  "title": "使用全盈+Pay綁定國泰世華信用卡 單筆消費滿額贈10%小樹點(信用卡)",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/elifemall",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "分期(限五期以上)滿額登錄成功最高贈4,000元刷卡金 實體門市再加贈全國電子點數1,000點！(限量)",
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/pluspay_202612_new",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "12/1-12/31使用全盈+Pay綁定國泰世華信用卡 單筆消費滿$300贈10%小樹點(信用卡) (每正卡戶活動期間回饋上限100點小樹點(信用卡))",
   "category": "shopping",
   "registration": "required",
-  "registration_quote": "參加活動一之持卡人須於 2026/11/24 16:00 至 2026/11/30 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格",
+  "registration_quote": "參加本活動之持卡人須於2026/12/21 16:00至12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
   "subs": [
    {
-    "name": "活動一、刷卡金活動(登錄名額限量)",
+    "name": "",
     "slots": [
      {
-      "start": "2026-11-24T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
+      "start": "2026-12-21T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
       "precision": "minute",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "須於 2026/11/24 16:00 至 2026/11/30 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/elifemall"
+       "quote": "登錄時間:2026/12/21 16:00至2026/12/31 23:59",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/pluspay_202612_new"
       }
      }
     ],
     "rules": [
-     "須於 2026/11/24 16:00 至 2026/11/30 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格"
+     "登錄時間:2026/12/21 16:00至2026/12/31 23:59"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 2000,
-    "quota_quote": "活動登錄名額限量 2,000 名",
+    "quota": 10000,
+    "quota_quote": "限額10,000名",
     "review": []
    }
   ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "8ea3a48bc3b3b418",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "5b2633c12862f726",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1779,7 +1809,105 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "6b0fa16d8d0aa4ad",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-6ebaa7e713",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "PChome24h購物 雙12嘉年華 (12/1~12/15)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_1",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-15",
+  "summary": "單筆滿額最高享10.8%小樹點(信用卡)回饋，再享雙12限時加碼優惠！",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "上述活動各門檻僅限於PChome 24h購物之消費且完成會員活動登錄方符合回饋資格",
+  "subs": [
+   {
+    "name": "活動一:單筆滿額最高享7.5%回饋",
+    "slots": [],
+    "rules": [
+     "須於2026/12/17 15:00至2026/12/31 23:59透過『PChome登錄網頁』完成登錄始符合資格"
+    ],
+    "reregister": "once",
+    "reregister_quote": "活動會員僅登錄乙次即可，不需重複登錄",
+    "order": "retroactive_ok",
+    "order_quote": "須於2026/12/17 15:00至2026/12/31 23:59透過『PChome登錄網頁』完成登錄始符合資格",
+    "quota": 1500,
+    "quota_quote": "登錄名額限量1,500名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/17 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "活動1:PChome會員 單筆刷卡滿額加碼贈 120 P幣回饋",
+    "slots": [
+     {
+      "start": "2026-12-14T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動須於2026/12/14 15:00至12/31 23:59透過『PChome限時加碼網頁』完成登錄始符合資格",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_1"
+      }
+     }
+    ],
+    "rules": [
+     "本活動須於2026/12/14 15:00至12/31 23:59透過『PChome限時加碼網頁』完成登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "本活動須於2026/12/14 15:00至12/31 23:59透過『PChome限時加碼網頁』完成登錄始符合資格",
+    "quota": 1500,
+    "quota_quote": "登錄名額限量1,500名，額滿即關閉，每一會員最高回饋120P幣",
+    "review": []
+   },
+   {
+    "name": "活動1:PChome會員刷卡滿額加碼享最高1% P幣回饋",
+    "slots": [],
+    "rules": [
+     "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
+    "quota": 500,
+    "quota_quote": "登錄名額限量500名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/15"
+    ]
+   },
+   {
+    "name": "活動2:累積分期滿額加碼享最高1%小樹點(信用卡)回饋",
+    "slots": [],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "活動限量登錄500名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/15"
+    ]
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "f5733bd41f077430",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1800,7 +1928,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7b80b24db3140069",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1821,7 +1949,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1f7e45da59c6b7c7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1842,7 +1970,85 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bd8c5b9163a7a7fd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-7719df7c87",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "momo購物網 累積滿額加碼 (12/1~12/31)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "累積分期滿額最高享2%回饋！(含1%小樹點(信用卡)及1%mo點)",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "累積消費金額(須分期付款)滿NT$150,000(含)以上 ，成功登錄再享 1,500 點小樹點(信用卡)！",
+  "subs": [
+   {
+    "name": "全月累積加碼:分期消費累積滿額享最高 1%小樹點(信用卡)回饋",
+    "slots": [
+     {
+      "start": "2026-12-31T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區或國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區或國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "活動限量登錄800名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "momo會員專屬加碼:刷卡累積滿額再享 1%mo點回饋",
+    "slots": [
+     {
+      "start": "2026-12-29T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4"
+      }
+     }
+    ],
+    "rules": [
+     "須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "登錄名額限量800名，額滿即關閉",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "44dcefbf6a4d5854",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1863,7 +2069,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "e7ba2ca320f7929a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1884,7 +2090,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9c41fb6d133b2b2f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1905,7 +2111,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "2d772ae93477ee24",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1926,7 +2132,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "6d162a0c49db0d0d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1947,7 +2153,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "f6864323dcb0583b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1968,7 +2174,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "819d071b417d4c4c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1983,30 +2189,28 @@
   "summary": "日本BicCamera集團實體門市消費享指定商品最高7%折扣+最高10%免稅 刷CUBE信用卡切換「趣旅行」再享最高3.3%小樹點(信用卡)回饋！",
   "category": "travel",
   "registration": "required",
-  "registration_quote": "本活動需上會員權益網站註冊登錄並啟用，優惠每個季度更新一次，本活動每一季需啟用乙次",
+  "registration_quote": "本活動需上會員權益網站註冊登錄並啟用",
   "subs": [
    {
     "name": "【萬事達卡限定】單筆消費滿30,000日圓享2,000日圓現金回饋 (*需啟用)",
     "slots": [],
-    "rules": [
-     "本活動需上會員權益網站註冊登錄並啟用，優惠每個季度更新一次，本活動每一季需啟用乙次"
-    ],
+    "rules": [],
     "reregister": "each_period",
     "reregister_quote": "本活動每一季需啟用乙次",
     "order": "register_before_spend",
     "order_quote": "若在消費後啟用優惠，則不會獲得現金回饋",
     "quota": null,
     "quota_quote": "",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ]
+    "review": []
    }
   ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "7f256adfeee454a8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "review": [
+   "需登錄但官方未寫登錄時點"
+  ],
+  "content_hash": "c2d1fc5bb7584030",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2026,8 +2230,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "277a0b04ac28127c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "b119b9258e25aa03",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2047,19 +2251,6 @@
    {
     "name": "活動1:JCB信用卡於日本指定通路消費滿額享最高30%現金回饋",
     "slots": [
-     {
-      "start": "2026-09-01T10:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "起 : 2026/09/01 10:00\n迄 : 2026/10/31 23:59",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202607/jcbnowonjapan"
-      }
-     },
      {
       "start": "2026-10-01T10:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -2119,7 +2310,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0998f6d825f99f27",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2140,7 +2331,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "a1d72a8dd2bc6057",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2161,7 +2352,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "fb36c2b29c12b88b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2182,7 +2373,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0c3e1cf50b406897",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2203,7 +2394,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "889621785c337c4c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2224,7 +2415,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "abdfe4febaf3cfc5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2245,7 +2436,45 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3119758414c394b1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-8b09551786",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "蝦皮購物雙12強檔 (12/10~12/14)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_3",
+  "period_start": "2026-12-10",
+  "period_end": "2026-12-14",
+  "summary": "單筆滿額最高回饋3,000元刷卡金或等值小樹點(信用卡)",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "參加本活動之持卡人須於2026/12/17 16:00至12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
+  "subs": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [
+     "2026/12/17 16:00至12/31 23:59於本行官網登錄專區及國泰優惠CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "將以登錄成功且同時符合本活動門檻之成功交易訂單為回饋依據",
+    "quota": 1000,
+    "quota_quote": "限量登錄1,000名，額滿即關閉",
+    "review": [
+     "登錄時點 2026/12/17 晚於活動結束日 2026/12/14"
+    ]
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "72c0c93e309abc34",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2268,141 +2497,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "72995ec817b7493e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-91a7e35e58",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "蝦皮購物 11月狂購盛典 (11/16~11/30)",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/shopee202611_2",
-  "period_start": "2026-11-16",
-  "period_end": "2026-11-30",
-  "summary": "單筆滿額最高回饋1,500元刷卡金或等值小樹點(信用卡)",
-  "category": "online-shopping",
-  "registration": "required",
-  "registration_quote": "須於2026/11/24 16:00至11/30 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards APP完成活動登錄始符合資格",
-  "subs": [
-   {
-    "name": "活動一:全卡友最高享7.5%回饋",
-    "slots": [
-     {
-      "start": "2026-11-24T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/24 16:00至11/30 23:59於本行官網登錄專區及國泰優惠CUBE Rewards APP開放登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/shopee202611_2"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/24 16:00至11/30 23:59於本行官網登錄專區及國泰優惠CUBE Rewards APP開放登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "兩門檻限量登錄3,000名",
-    "review": []
-   },
-   {
-    "name": "11月全站專屬滿額享折扣優惠",
-    "slots": [
-     {
-      "start": "2026-10-26T00:00:00+08:00",
-      "end": "2026-11-11T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/26~ 2026/11/11",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/shopee202611_2"
-      }
-     }
-    ],
-    "rules": [
-     "2026/10/26~ 2026/11/11"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "卡友於領券期間完成領券並於2026/11/11於『蝦皮商城』刷國泰世華卡",
-    "quota": 1300,
-    "quota_quote": "專屬折扣券限量1,300名",
-    "review": []
-   },
-   {
-    "name": "11月iPhone新機滿額享折扣優惠",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "enumerated",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "卡友於11/01完成領券",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/shopee202611_2"
-      }
-     }
-    ],
-    "rules": [
-     "卡友於11/01完成領券"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "卡友於11/01完成領券並於活動期間內於蝦皮全站購買iPhone 18全機型刷國泰世華信用卡",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "11月全站高檻專屬滿額享折扣優惠",
-    "slots": [
-     {
-      "start": "2026-10-26T00:00:00+08:00",
-      "end": "2026-11-25T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/26 ~ 2026/11/25",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/shopee202611_2"
-      }
-     }
-    ],
-    "rules": [
-     "2026/10/26 ~ 2026/11/25"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "卡友於領券期間完成領券並於2026/11/11、11/18、11/25於『蝦皮全站』刷國泰世華卡",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "229ed33cc7fd6332",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2423,205 +2518,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "013506f66020399c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-93aa2009a6",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "momo購物網 累積滿額加碼 (11/1~11/30)",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_4",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "累積分期滿額最高享2%回饋！(含1%小樹點(信用卡)及1%mo點)",
-  "category": "online-shopping",
-  "registration": "required",
-  "registration_quote": "參加全月累積分期加碼活動之持卡人須於2026/11/30 16:00至2026/11/30 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
-  "subs": [
-   {
-    "name": "全月累積加碼:分期消費累積滿額享最高 1%小樹點(信用卡)回饋",
-    "slots": [
-     {
-      "start": "2026-11-30T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/30 16:00至2026/11/30 23:59於本行官網登錄專區或國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_4"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/30 16:00至2026/11/30 23:59於本行官網登錄專區或國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "活動限量登錄1,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "momo會員專屬加碼:刷卡累積滿額再享 1%mo點回饋",
-    "slots": [
-     {
-      "start": "2026-11-30T15:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動須於2026/11/30 15:00至11/30 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_4"
-      }
-     }
-    ],
-    "rules": [
-     "本活動須於2026/11/30 15:00至11/30 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "登錄名額限量1,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "momo購物網:卡友專屬折扣優惠",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/1~2026/11/30於momo購物網 輸入專屬折價券序號【D4AA885WF122】領取指定單品滿額折價券",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/momo202611_4"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/1~2026/11/30於momo購物網 輸入專屬折價券序號【D4AA885WF122】領取指定單品滿額折價券"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "ddb39bbd3e547e73",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-9404dd70e3",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "Coupang酷澎2026年11月促刷活動",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/Coupang_202611",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "Coupang酷澎雙11狂購祭開跑！2026年11月刷國泰世華信用卡消費滿額登錄最高享6.3%小樹點(信用卡)回饋，指定活動期間分期滿額最高現折NT$3,000，累積最高享等值11.6%優惠。",
-  "category": "online-shopping",
-  "registration": "required",
-  "registration_quote": "本活動持卡人須於2026/11/26 16:00至2026/11/30 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
-  "subs": [
-   {
-    "name": "活動一:刷國泰世華信用卡滿額最高6.3%小樹點(信用卡)回饋",
-    "slots": [
-     {
-      "start": "2026-11-26T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/26 16:00至2026/11/30 23:59",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/Coupang_202611"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/26 16:00至2026/11/30 23:59"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3500,
-    "quota_quote": "活動限量登錄3,500名",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "9187d5229bb44464",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-973824592d",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "國泰航空秋日遊限時機票優惠指定航點最高折抵2,000元！",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202610/cathaypacific",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "日本來回航線享最高折TWD 2,000 亞洲精選航線享最高折TWD 500",
-  "category": "travel",
-  "registration": "unknown",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "66fff683ba22fd6d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-974cf86216",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "屈臣氏實體門市期間限定-每週六滿額再現折",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/2026-watsons-novsaturday",
-  "period_start": "2026-11-04",
-  "period_end": "2026-12-02",
-  "summary": "單筆消費折扣後滿888元，加碼現折3%",
-  "category": "shopping",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "0cb1b8622daf026e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2642,7 +2539,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "89fe9aba9801b820",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2663,7 +2560,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9dfda8bb3bd2af49",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2684,7 +2581,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9d8b9449833113f0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2705,7 +2602,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "656b53709ce3a7d4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2726,7 +2623,125 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "39c98e51dc55bbc9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-9c1be40914",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "蝦皮購物 12月狂購盛典 (12/16~12/31)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2",
+  "period_start": "2026-12-16",
+  "period_end": "2026-12-31",
+  "summary": "單筆滿額最高回饋1,500元刷卡金或等值小樹點(信用卡)",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "須於2026/12/28 16:00至12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards APP完成活動登錄始符合資格",
+  "subs": [
+   {
+    "name": "活動一:全卡友最高享7.5%回饋",
+    "slots": [
+     {
+      "start": "2026-12-28T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/28 16:00至12/31 23:59於本行官網登錄專區及國泰優惠CUBE Rewards APP開放登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/28 16:00至12/31 23:59於本行官網登錄專區及國泰優惠CUBE Rewards APP開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "將以登錄成功且同時符合本活動門檻之成功交易訂單為回饋依據",
+    "quota": 3000,
+    "quota_quote": "兩門檻限量登錄3,000名",
+    "review": []
+   },
+   {
+    "name": "活動二:蝦皮購物刷CUBE信用卡並切換至『玩數位』權益享最高3.3%回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
+   {
+    "name": "12月全站專屬滿額享折扣優惠",
+    "slots": [
+     {
+      "start": "2026-11-26T00:00:00+08:00",
+      "end": "2026-12-12T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/11/26~ 2026/12/12",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2"
+      }
+     }
+    ],
+    "rules": [
+     "2026/11/26~ 2026/12/12"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "卡友於領券期間完成領券並於2026/12/12於『蝦皮商城』刷國泰世華卡",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
+   {
+    "name": "12月全站高檻專屬滿額享折扣優惠",
+    "slots": [
+     {
+      "start": "2026-11-26T00:00:00+08:00",
+      "end": "2026-12-25T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/11/26 ~ 2026/12/25",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2"
+      }
+     }
+    ],
+    "rules": [
+     "2026/11/26 ~ 2026/12/25"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "卡友於領券期間完成領券並於2026/12/12、12/18、12/25於『蝦皮全站』刷國泰世華卡",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "48662d22728d79a0",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2746,71 +2761,45 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "0830a3c7f5ce9058",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "79c884fb22709d33",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
   "id": "cathay-a064cfd1dd",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "電器愛好者必逛日本愛電王掃碼消費指定商品享最高7%折扣+10%免稅切換秋日遊領券刷CUBE信用卡再享最高10.2%小樹點(信用卡)回饋",
+  "title": "電器愛好者必逛日本愛電王掃碼消費指定商品享最高7%折扣+10%免稅切換趣旅行領券刷CUBE信用卡再享最高10%小樹點(信用卡)回饋",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202603/JPEDION",
   "period_start": "2026-10-01",
-  "period_end": "2026-12-31",
-  "summary": "國泰世華信用卡 & 電器愛好者必逛日本愛電王 掃碼消費享最高7%折扣+10%免稅 切換秋日遊領券刷CUBE信用卡再享最高10.2%小樹點(信用卡)回饋",
+  "period_end": "2027-12-31",
+  "summary": "國泰世華信用卡 & 電器愛好者必逛日本愛電王 掃碼消費享最高7%折扣+10%免稅 切換趣旅行領券刷CUBE信用卡再享最高10%小樹點(信用卡)回饋",
   "category": "travel",
   "registration": "required",
   "registration_quote": "本活動限CUBE信用卡持卡人於活動期間登入本行CUBE App完成領取指定優惠券",
   "subs": [
    {
     "name": "一、日本愛電王實體門市領券加碼最高10%回饋",
-    "slots": [
-     {
-      "start": "2026-10-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "活動期間:2026/10/01 ~ 2026/12/31 (台灣時間)",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202603/JPEDION"
-      }
-     }
-    ],
+    "slots": [],
     "rules": [
-     "活動期間:2026/10/01 ~ 2026/12/31 (台灣時間)"
+     "優惠券需於活動期間完成領取"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "register_before_spend",
-    "order_quote": "並於領取日後(含當日)刷CUBE信用卡於指定通路消費方符合回饋計算",
+    "order_quote": "領取日後（含當日）之新增消費方符合點數回饋計算",
     "quota": null,
     "quota_quote": "",
-    "review": []
+    "review": [
+     "規則無法驗證（year=2026 在引句中找不到）：優惠券需於活動期間完成領取"
+    ]
    },
    {
-    "name": "10-11月限定｜CUBE快閃權益【秋日遊】 領券消費享最高10.2%回饋",
-    "slots": [
-     {
-      "start": "2026-10-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "活動期間:2026/10/01 ~ 2026/11/30 (台灣時間)",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202603/JPEDION"
-      }
-     }
-    ],
+    "name": "12月限定｜CUBE快閃權益【JCB冬日遊】 領券消費享最高10.2%回饋",
+    "slots": [],
     "rules": [
-     "活動期間:2026/10/01 ~ 2026/11/30 (台灣時間)"
+     "活動期間至 CUBE App 領取「日本愛電王實體門市加碼6.7%」優惠券"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -2818,14 +2807,16 @@
     "order_quote": "",
     "quota": null,
     "quota_quote": "",
-    "review": []
+    "review": [
+     "規則無法驗證（year=2026 在引句中找不到）：活動期間至 CUBE App 領取「日本愛電王實體門市加碼6.7%」優惠券"
+    ]
    }
   ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "a0bc8c5e0131ac40",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "693cff86e6a68cf6",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2845,19 +2836,6 @@
    {
     "name": "活動一、【童樂匯客戶專屬】小小樹食(限大安店、敦南店)領券享5%小樹點(信用卡)加碼回饋(每月回饋上限200點)",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "次月1日起可至CUBE App領取「小小樹食(限大安店、敦南店)加碼最高5%回饋」優惠券",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/dining/202607/littletreefood2026"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -2888,7 +2866,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "dd1835643fb9f6c5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2909,7 +2887,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "718ff5dfddfa548d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2930,28 +2908,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "500b1ec2cf9369ba",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-a54524989e",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "屈臣氏官方網路商店/APP，單筆滿額現折NT$110",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/2026-watsons-ec-11",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "單筆消費滿NT$1,200，輸入優惠代碼享現折NT$110優惠",
-  "category": "shopping",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "78d8bb30e0773e88",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2972,7 +2929,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "c923a3c232cbbae1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2993,7 +2950,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "6c74cb3332559ad2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3014,7 +2971,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "102f7d65efa7cc5f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3076,7 +3033,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "af95811d993160c5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3097,7 +3054,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "b53dd57424eccd2f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3118,7 +3075,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "37735cd23fee96fb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3139,7 +3096,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "fc2520bae3974419",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3160,7 +3117,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1aecc8546363618b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3181,113 +3138,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d719d3f17c4bca32",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-ba60bcaf66",
+  "id": "cathay-bc1d19b8ca",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "PChome 24h購物 刷卡優惠 (11/16~11/30)",
+  "title": "康是美網購eShop",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_3",
-  "period_start": "2026-11-16",
-  "period_end": "2026-11-30",
-  "summary": "單筆滿額最高享6%小樹點(信用卡)回饋",
-  "category": "online-shopping",
-  "registration": "required",
-  "registration_quote": "參加活動一之持卡人須於2026/11/27 16:00至2026/11/30 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
-  "subs": [
-   {
-    "name": "活動一:單筆滿額最高享6%回饋",
-    "slots": [
-     {
-      "start": "2026-11-27T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/27 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/27 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 2000,
-    "quota_quote": "活動限量登錄2,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "活動1:PChome會員刷卡滿額加碼享最高1% P幣回饋",
-    "slots": [
-     {
-      "start": "2026-11-27T15:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動須於2026/11/27 15:00至11/30 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "本活動須於2026/11/27 15:00至11/30 23:59透過『PChome 活動網頁』完成會員登錄始符合資格"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "登錄名額限量1,000名，額滿即關閉",
-    "review": []
-   },
-   {
-    "name": "活動2:累積分期滿額加碼享最高1%小樹點(信用卡)回饋",
-    "slots": [
-     {
-      "start": "2026-11-30T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/30 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_3"
-      }
-     }
-    ],
-    "rules": [
-     "2026/11/30 16:00至2026/11/30 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "活動限量登錄1,000名，額滿即關閉",
-    "review": []
-   }
-  ],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/cosmed_eshop_202612",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "單筆滿1,200元，現折100元",
+  "category": "shopping",
+  "registration": "not_required",
+  "registration_quote": "結帳輸入折扣碼「CUBE2612」，單筆滿NT$1,200(含)以上，現折NT$100",
+  "subs": [],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "ada7e3d3773d5504",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "5f56aa4b74517295",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3308,7 +3180,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "829d4c64d91fa7cc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3329,7 +3201,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "72b2c394621082f8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3350,7 +3222,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "97cea322f3767b6f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3371,7 +3243,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8beb5d4e657b4cf1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3392,7 +3264,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "85d3b5ca506c8825",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3413,7 +3285,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "226c0e60473ae508",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3434,7 +3306,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1a0735f297f147bb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3455,7 +3327,93 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "79255ac95c412693",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-c5554e848d",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "PChome24h購物 雙12年終慶 (12/10~12/13)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2",
+  "period_start": "2026-12-10",
+  "period_end": "2026-12-13",
+  "summary": "單筆滿額最高享13.3%回饋(含10%小樹點(信用卡)及3.3%P幣)，再享雙12限時加碼優惠！",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "須於2026/12/16 15:00至2026/12/31 23:59透過『PChome登錄網頁』完成登錄始符合資格",
+  "subs": [
+   {
+    "name": "活動一:單筆滿額最高10%回饋",
+    "slots": [],
+    "rules": [
+     "須於2026/12/16 15:00至2026/12/31 23:59透過『PChome登錄網頁』完成登錄始符合資格"
+    ],
+    "reregister": "once",
+    "reregister_quote": "活動會員僅登錄乙次即可，不需重複登錄",
+    "order": "retroactive_ok",
+    "order_quote": "須於2026/12/16 15:00至2026/12/31 23:59透過『PChome登錄網頁』完成登錄始符合資格",
+    "quota": 500,
+    "quota_quote": "登錄名額限量500名",
+    "review": [
+     "登錄時點 2026/12/16 晚於活動結束日 2026/12/13"
+    ]
+   },
+   {
+    "name": "活動1:PChome會員 單筆刷卡滿額加碼贈 120 P幣回饋",
+    "slots": [],
+    "rules": [
+     "本活動須於2026/12/14 15:00至12/31 23:59透過『PChome限時加碼網頁』完成登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "本活動須於2026/12/14 15:00至12/31 23:59透過『PChome限時加碼網頁』完成登錄始符合資格",
+    "quota": 1500,
+    "quota_quote": "登錄名額限量1,500名",
+    "review": [
+     "登錄時點 2026/12/14 晚於活動結束日 2026/12/13"
+    ]
+   },
+   {
+    "name": "活動1:PChome會員刷卡滿額加碼享最高1% P幣回饋",
+    "slots": [],
+    "rules": [
+     "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
+    "quota": 500,
+    "quota_quote": "登錄名額限量500名",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/13"
+    ]
+   },
+   {
+    "name": "活動2:累積分期滿額加碼享最高1%小樹點(信用卡)回饋",
+    "slots": [],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄",
+    "quota": 500,
+    "quota_quote": "活動限量登錄500名",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/13"
+    ]
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "c46d0cd6b7f60fab",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3506,19 +3464,19 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "e1b09543f65550da",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
   "id": "cathay-c70fd26406",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "解鎖你的【水逆密碼】！KX PILATES最高加碼10%回饋",
+  "title": "KX PILATES開啟運動心能量",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/KX",
-  "period_start": "2026-10-24",
-  "period_end": "2026-11-30",
-  "summary": "1.新手方案贈送黑色止滑襪優惠(數量有限送完為止) 2.11/1起國泰優惠點數兌換享體驗方案",
+  "period_start": "2026-12-01",
+  "period_end": "2027-01-31",
+  "summary": "國泰優惠點數兌換享體驗方案",
   "category": "entertainment",
   "registration": "not_required",
   "registration_quote": "",
@@ -3526,8 +3484,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "5cad033219723949",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "3ae12de7755918fc",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3548,7 +3506,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "258b32239e0f62bd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3569,7 +3527,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "931c98880dcb507b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3589,19 +3547,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-06T00:00:00+08:00",
-      "end": "2026-11-05T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "需於次月6日至次次月5日期間至CUBE App領取「童樂匯3%加碼優惠券」",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/bonus/202610/2026Q4kidsbonus"
-      }
-     },
      {
       "start": "2026-11-06T00:00:00+08:00",
       "end": "2026-12-05T23:59:00+08:00",
@@ -3650,7 +3595,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7d972f5e9dd3fc6a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3671,19 +3616,40 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "4338fcc0f6c24c98",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-ccb89cb33e",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "遠東SOGO百貨週年慶刷CUBE信用卡領券最高4%回饋",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/sogo2026q4",
+  "period_start": "2026-11-04",
+  "period_end": "2026-12-14",
+  "summary": "滿額再享最高20,000元電子商品券",
+  "category": "shopping",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "77933a0ae30a0cba",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
   "id": "cathay-cd4d2aaf19",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "國泰世華 CUBE 信用卡 × 摩斯漢堡，多重優惠美味加碼！2026/11/30前刷 CUBE 信用卡切換「秋日遊」，於摩斯漢堡消費享 3.5% 小樹點（信用卡）回饋，美味每一餐，回饋再升級！",
+  "title": "國泰世華 CUBE 信用卡 × 摩斯漢堡，多重優惠美味加碼！2026/12/1-2026/12/31刷 CUBE JCB信用卡切換「JCB冬日遊」，於摩斯漢堡消費享 3.5% 小樹點（信用卡）回饋，美味每一餐，回饋再升級！",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/dining/202610/mos",
   "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "國泰世華 CUBE 信用卡 × 摩斯漢堡，多重優惠美味加碼！2026/11/30前刷 CUBE 信用卡切換「秋日遊」，於摩斯漢堡消費享 3.5% 小樹點（信用卡）回饋，美味每一餐，回饋再升級！",
+  "period_end": "2026-12-31",
+  "summary": "國泰世華 CUBE 信用卡 × 摩斯漢堡，多重優惠美味加碼！2026/12/1-2026/12/31刷 CUBE JCB信用卡切換「JCB冬日遊」，於摩斯漢堡消費享 3.5% 小樹點（信用卡）回饋，美味每一餐，回饋再升級！",
   "category": "dining",
   "registration": "not_required",
   "registration_quote": "",
@@ -3691,8 +3657,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "7d3a07ec3684585b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "d63aae42c4278676",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3702,7 +3668,7 @@
   "title": "遠東SOGO就刷CUBE信用卡領券加碼最高享4%回饋",
   "aliases": [],
   "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202609/2026sogojp",
-  "period_start": "2026-10-01",
+  "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "summary": "遠東SOGO就刷CUBE信用卡 領券享最高4%回饋",
   "category": "shopping",
@@ -3712,8 +3678,79 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "1eefcf7a5ff328cf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "0547e0570969d428",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-d189abe0fa",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "康是美網購eShop",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/cosmed_eshop_202612_discount",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "指定日單筆消費滿1,500元，最高現折200元",
+  "category": "shopping",
+  "registration": "not_required",
+  "registration_quote": "結帳輸入折扣碼「CUBE2612」",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "783a9edecc3be4f4",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-d24c5b30fa",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "華泰名品城耶誕慶 (12/1~12/31)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/GLORIAOUTLETS202612",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "單日分期滿額並於指定期間登錄，滿額最高回饋900點小樹點(信用卡)",
+  "category": "shopping",
+  "registration": "required",
+  "registration_quote": "並於指定期間完成活動登錄，符合資格者可獲以下回饋",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2026-12-29T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄期間:2026/12/29 16:00~2026/12/31 23:59",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/GLORIAOUTLETS202612"
+      }
+     }
+    ],
+    "rules": [
+     "登錄期間:2026/12/29 16:00~2026/12/31 23:59"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 650,
+    "quota_quote": "本活動限量登錄650名，以完成活動登錄時間先後順序認定，額滿即提前關閉",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "34972334c8cf3455",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3734,7 +3771,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5e30c26044bbedf1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3754,19 +3791,6 @@
    {
     "name": "【童樂匯客戶專屬】博客來「童書旗艦館」加碼最高享5%小樹點(信用卡)回饋",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "次月1日起可至CUBE App領取",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202607/2026book"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -3816,7 +3840,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "fbf345ba9abf3e15",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3837,7 +3861,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "87c9b59faf182094",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3858,47 +3882,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "34d847314b966b26",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-e0ddc00b47",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "CUBE信用卡 秋日遊全新登場 精彩日本每一刻",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202609/japanrewards",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "秋冬玩日本！旅日消費、國內日系餐飲/購物最高享8%小樹點(信用卡)，還可參加『任務馬拉松』解任務抽好禮，登入國泰優惠App天天抽五星雙人住宿及專屬優惠！",
-  "category": "travel",
-  "registration": "required",
-  "registration_quote": "卡友須於活動期間登入本行 CUBE App「CUBE 優惠券專區」完成優惠券領取",
-  "subs": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [
-     "卡友須於活動期間登入本行 CUBE App「CUBE 優惠券專區」完成優惠券領取",
-     "活動期間於 CUBE App切換「秋日遊」"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "且僅限於優惠券領取日（含）後之新增消費",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點",
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ]
-   }
-  ],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "8a6da1d7f57bba32",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3965,85 +3949,93 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0084ebcd31a3a5c3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-e574c190cd",
+  "id": "cathay-e598f553a8",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "PChome 24h購物 累積滿額加碼 (11/1-11/30)",
+  "title": "momo購物網 雙12年終慶 (12/10~12/13)",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_4",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "累積分期滿額最高享2%回饋！(含1%小樹點(信用卡)及1%P點)",
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_2",
+  "period_start": "2026-12-10",
+  "period_end": "2026-12-13",
+  "summary": "單筆滿額最高13.3%小樹點(信用卡)回饋，再享雙12限時加碼優惠！",
   "category": "online-shopping",
   "registration": "required",
-  "registration_quote": "須於2026/11/30 16:00至2026/11/30 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
+  "registration_quote": "登錄成功享專屬回饋",
   "subs": [
    {
-    "name": "全月累積加碼",
-    "slots": [
-     {
-      "start": "2026-11-30T16:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/30 16:00至2026/11/30 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_4"
-      }
-     }
-    ],
+    "name": "活動一:雙12年終慶 (單筆滿額)",
+    "slots": [],
     "rules": [
-     "2026/11/30 16:00至2026/11/30 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+     "參加活動一之持卡人須於2026/12/14 16:00至2026/12/14 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "活動限量登錄1,000名，額滿即關閉。",
-    "review": []
+    "quota": 700,
+    "quota_quote": "活動登錄限量名額700名",
+    "review": [
+     "登錄時點 2026/12/14 晚於活動結束日 2026/12/13"
+    ]
    },
    {
-    "name": "PChome會員專屬加碼",
-    "slots": [
-     {
-      "start": "2026-11-27T15:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動須於2026/11/27 15:00至11/30 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202611/pchomeonline202611_4"
-      }
-     }
-    ],
+    "name": "活動二:雙12限時加碼",
+    "slots": [],
     "rules": [
-     "本活動須於2026/11/27 15:00至11/30 23:59透過『PChome 活動網頁』完成會員登錄始符合資格"
+     "本活動須於2026/12/15 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "登錄名額限量1,000名，額滿即關閉。",
-    "review": []
+    "quota": 300,
+    "quota_quote": "登錄名額限量300名",
+    "review": [
+     "登錄時點 2026/12/15 晚於活動結束日 2026/12/13"
+    ]
+   },
+   {
+    "name": "【活動1:momo會員刷卡滿額加碼享最高1%mo點】",
+    "slots": [],
+    "rules": [
+     "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "登錄名額限量800名",
+    "review": [
+     "登錄時點 2026/12/29 晚於活動結束日 2026/12/13"
+    ]
+   },
+   {
+    "name": "【活動2:累積分期滿額加碼享最高1%小樹點(信用卡)】",
+    "slots": [],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "活動限量登錄800名",
+    "review": [
+     "登錄時點 2026/12/31 晚於活動結束日 2026/12/13"
+    ]
    }
   ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "7073bdfda0a6c668",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "7cdcd1c5120e1bbe",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4063,19 +4055,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "次月1日起可至CUBE App領取「親子天下有聲故事書加碼最高 5% 優惠券」",
-       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202607/2026storyapp"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -4106,7 +4085,85 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0cb14a4409a1a9b5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-eaf5fbdf82",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "PChome 24h購物 累積滿額加碼 (12/1-12/31)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "累積分期滿額最高享2%回饋！(含1%小樹點(信用卡)及1%P幣)",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "成功登錄再享1,500 點小樹點(信用卡)！",
+  "subs": [
+   {
+    "name": "全月累積加碼:分期消費累積滿額享最高 1%小樹點(信用卡)回饋",
+    "slots": [
+     {
+      "start": "2026-12-31T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/31 16:00至2026/12/31 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "活動限量登錄500名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "PChome會員專屬加碼:會員刷卡累積滿額再享最高 1%P幣回饋",
+    "slots": [
+     {
+      "start": "2026-12-31T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4"
+      }
+     }
+    ],
+    "rules": [
+     "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "登錄名額限量500名，額滿即關閉",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "955aa3ffe7584c66",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4157,7 +4214,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "98f85ff374176aa6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4210,28 +4267,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3f4796f6884c0cd5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-eff89da649",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "國泰產險刷CUBE信用卡贈最高550點小樹點(信用卡) 領券再享最高6.2%回饋",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/payment/2026/2026insq4",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "累積滿額再加贈900點小樹點(信用卡)",
-  "category": "payment",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "e54cf3e33480b58a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4252,49 +4288,175 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5b273e4e75d1ef74",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-f65149ac46",
+  "id": "cathay-f8d10e0ea3",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "康是美網購eShop",
+  "title": "PChome 24h購物 刷卡優惠 (12/16~12/31)",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/cosmed_eshop_202611",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "單筆滿1,200元，現折100元",
-  "category": "shopping",
-  "registration": "not_required",
-  "registration_quote": "結帳輸入折扣碼「26CUBE11」，單筆滿NT$1,200(含)以上，現折NT$100",
-  "subs": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3",
+  "period_start": "2026-12-16",
+  "period_end": "2026-12-31",
+  "summary": "單筆滿額最高享6%小樹點(信用卡)回饋",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "成功登錄再享1,500 P幣",
+  "subs": [
+   {
+    "name": "活動一:單筆滿額最高享6%回饋",
+    "slots": [
+     {
+      "start": "2026-12-30T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/30 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/30 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2000,
+    "quota_quote": "活動限量登錄2,000名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "活動1:PChome會員刷卡滿額加碼享最高1% P幣回饋",
+    "slots": [
+     {
+      "start": "2026-12-31T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3"
+      }
+     }
+    ],
+    "rules": [
+     "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "登錄名額限量500名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "活動2:累積分期滿額加碼享最高1%小樹點(信用卡)回饋",
+    "slots": [
+     {
+      "start": "2026-12-31T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "活動限量登錄500名，額滿即關閉",
+    "review": []
+   }
+  ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "d4167380a06587a7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "cf565a4cde979b17",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
-  "id": "cathay-f88daed64f",
+  "id": "cathay-f9913e1a1b",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "來燦坤3C刷國泰世華信用卡",
+  "title": "Coupang酷澎2026年12月促刷活動",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202611/tk3c",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "單筆(限一次付清)滿額 享現折優惠最高4%",
-  "category": "shopping",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Coupang_12",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "Coupang酷澎12.12年終盛典開跑！2026年12月刷國泰世華信用卡消費滿額登錄最高享6.3%小樹點(信用卡)回饋，指定活動期間分期滿額最高現折NT$3,000，累積最高享等值13.6%優惠。",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "優惠限量且須登錄+符合指定分期現折條件",
+  "subs": [
+   {
+    "name": "活動一:刷國泰世華信用卡滿額最高享6.3%小樹點(信用卡)回饋",
+    "slots": [
+     {
+      "start": "2026-12-23T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/23 16:00至2026/12/31 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Coupang_12"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/23 16:00至2026/12/31 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "將以登錄成功且同時符合各活動門檻之成功交易訂單為回饋依據",
+    "quota": 4500,
+    "quota_quote": "限量登錄名額4,500名",
+    "review": []
+   },
+   {
+    "name": "活動二: 刷國泰世華信用卡最高享NT$3,000現折優惠",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "82597ab61eeae91b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "0c3dc8ef19a3b9f2",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4315,7 +4477,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "51c8c80d6dd440e2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4336,7 +4498,113 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5c604226deb928b5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-ff4bdaff30",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "momo購物網 刷卡優惠 (12/16~12/31)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3",
+  "period_start": "2026-12-16",
+  "period_end": "2026-12-31",
+  "summary": "單筆滿額最高享6%小樹點(信用卡)回饋！",
+  "category": "online-shopping",
+  "registration": "required",
+  "registration_quote": "參加活動一之持卡人須於2026/12/30 16:00至2026/12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
+  "subs": [
+   {
+    "name": "活動一:單筆滿額最高享6%回饋",
+    "slots": [
+     {
+      "start": "2026-12-30T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/30 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/30 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 3000,
+    "quota_quote": "活動限量登錄3,000名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "活動1:momo會員刷卡滿額加碼享最高1%mo點",
+    "slots": [
+     {
+      "start": "2026-12-29T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3"
+      }
+     }
+    ],
+    "rules": [
+     "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "登錄名額限量800名，額滿即關閉",
+    "review": []
+   },
+   {
+    "name": "活動2:累積分期滿額加碼享最高1%小樹點(信用卡)",
+    "slots": [
+     {
+      "start": "2026-12-31T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區及國泰優惠 CUBE Rewards App開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "活動限量登錄800名，額滿即關閉",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "a062cb3cf858ba8b",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4390,7 +4658,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "f31f69c1a10f9d94",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  }
 ]

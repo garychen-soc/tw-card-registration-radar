@@ -1,0 +1,199 @@
+{
+ "key": "84e018d7b0c85f37c4e07f11",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:20:19+00:00",
+ "title": "12月蝦皮購物刷陽信卡，最高回饋2,000元",
+ "duration_ms": 7533,
+ "cost_usd": 0.0331282,
+ "usage": {
+  "input": 2,
+  "output": 1184,
+  "cache_creation": 5209,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "消費滿額並完成登錄，可獲得刷卡金回饋"
+  },
+  "subs": [
+   {
+    "name": "【活動一】12/1-12/31全月滿額贈",
+    "rules": [
+     {
+      "quote": "登錄時間2026/12/23 15:00開放登錄至2026/12/31 23:59止",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 23,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 70,
+     "quote": "限量登錄70名"
+    }
+   },
+   {
+    "name": "【活動二】12/1-12/12 12.12 狂歡生日慶",
+    "rules": [
+     {
+      "quote": "登錄時間2026/12/14 15:00開放登錄至2026/12/31 23:59止",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 14,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 20,
+     "quote": "限量登錄20名"
+    }
+   },
+   {
+    "name": "【活動三】12/18-12/25商城狂購日",
+    "rules": [
+     {
+      "quote": "登錄時間2026/12/28 15:00開放登錄至2026/12/31 23:59止",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 28,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 40,
+     "quote": "限量登錄40名"
+    }
+   },
+   {
+    "name": "【活動四】12/7、12/14、12/21、12/28 週一卡友日",
+    "rules": [
+     {
+      "quote": "登錄時間2026/12/27 15:00開放登錄至2026/12/31 23:59止",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 27,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 50,
+     "quote": "限量登錄50名"
+    }
+   }
+  ]
+ }
+}

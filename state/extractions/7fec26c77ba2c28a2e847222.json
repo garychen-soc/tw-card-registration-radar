@@ -1,0 +1,111 @@
+{
+ "key": "7fec26c77ba2c28a2e847222",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:13:09+00:00",
+ "title": "PChome 24h購物 累積滿額加碼 (12/1-12/31)",
+ "duration_ms": 8924,
+ "cost_usd": 0.037896200000000005,
+ "usage": {
+  "input": 2,
+  "output": 1242,
+  "cache_creation": 6256,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "成功登錄再享1,500 點小樹點(信用卡)！"
+  },
+  "subs": [
+   {
+    "name": "全月累積加碼:分期消費累積滿額享最高 1%小樹點(信用卡)回饋",
+    "rules": [
+     {
+      "quote": "2026/12/31 16:00至2026/12/31 23:59於『本行官網登錄專區』及國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 500,
+     "quote": "活動限量登錄500名，額滿即關閉"
+    }
+   },
+   {
+    "name": "PChome會員專屬加碼:會員刷卡累積滿額再享最高 1%P幣回饋",
+    "rules": [
+     {
+      "quote": "本活動須於2026/12/31 15:00至12/31 23:59透過『PChome 活動網頁』完成會員登錄始符合資格",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 500,
+     "quote": "登錄名額限量500名，額滿即關閉"
+    }
+   }
+  ]
+ }
+}

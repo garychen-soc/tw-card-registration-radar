@@ -1,0 +1,155 @@
+{
+ "key": "b293b566a770e570aa77dd73",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:18:42+00:00",
+ "title": "Yahoo購物中心12月網購活動",
+ "duration_ms": 10504,
+ "cost_usd": 0.0751702,
+ "usage": {
+  "input": 2,
+  "output": 1685,
+  "cache_creation": 14467,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "活動需於指定登錄時間至指定活動網頁或透過玉山Wallet App登錄，且登錄人需為正卡人，始符合回饋資格"
+  },
+  "subs": [
+   {
+    "name": "【活動一】雙12精品獨家優惠，最高回饋2,650元",
+    "rules": [
+     {
+      "quote": "限量100名，2026/12/12 12:00~2026/12/14 09:59 於Yahoo購物中心活動網站開放登錄。",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 12,
+       "hour": 12,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 14,
+       "hour": 9,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "限量100名"
+    }
+   },
+   {
+    "name": "【活動二】年末全月優惠活動",
+    "rules": [
+     {
+      "quote": "限量700名，2026/12/21 15:00~2026/12/31 23:59 統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄。",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 21,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 700,
+     "quote": "限量700名"
+    }
+   },
+   {
+    "name": "【活動三】年末特別加碼活動，最高享2,100元回饋",
+    "rules": [
+     {
+      "quote": "限量150名，2026/12/22 15:00~2026/12/31 23:59 統一開放正卡人於玉山銀行官網活動登錄頁、玉山Wallet App登錄。",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 22,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 150,
+     "quote": "限量150名"
+    }
+   }
+  ]
+ }
+}

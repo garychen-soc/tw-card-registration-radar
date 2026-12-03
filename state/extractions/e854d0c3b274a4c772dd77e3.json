@@ -1,0 +1,39 @@
+{
+ "key": "e854d0c3b274a4c772dd77e3",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:20:55+00:00",
+ "title": "網購雙12購物節",
+ "duration_ms": 2577,
+ "cost_usd": 0.0167142,
+ "usage": {
+  "input": 2,
+  "output": 187,
+  "cache_creation": 3598,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "需於指定登錄開放期間(詳各活動網頁)完成登錄始符合活動參與資格"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

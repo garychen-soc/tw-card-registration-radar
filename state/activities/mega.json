@@ -17,7 +17,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "8d4d7456c32987a1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -53,7 +53,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "6bf67324618c123e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -74,7 +74,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c2057ce6a201efa7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -110,7 +110,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "a1117a4d5306a74f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -131,7 +131,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "fae56ab2f34afae2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -152,7 +152,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "877c74f5cb753ccf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -173,28 +173,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "16d9f391a67f4c4a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-02e39a2f28",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "Autopass麻吉神助攻 用台灣Pay加油停車享20%回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpayautopass",
-  "period_start": "2026-06-29",
-  "period_end": "2026-12-31",
-  "summary": "活動期間:2026/6/29~12/31",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)進行支付，單筆消費不限金額享20%回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "0e15071763bb5e3c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -285,7 +264,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "68cc3eb529df73c3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -306,85 +285,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c2a20aeaef4eea30",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-06cb9d5b73",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "115年地價稅刷兆豐 最高回饋200元再享1.88%優惠分期",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/116landtax",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/11/1-11/30",
-  "category": "需登錄",
-  "registration": "required",
-  "registration_quote": "",
-  "subs": [
-   {
-    "name": "優惠2-信用卡分期優惠",
-    "slots": [
-     {
-      "start": "2026-11-04T14:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "【優惠2】信用卡分期優惠:2026/11/4下午14點-11/30",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/116landtax"
-      }
-     }
-    ],
-    "rules": [
-     "【優惠2】信用卡分期優惠:2026/11/4下午14點-11/30"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "於登錄開放期間且於繳稅前至本行網站完成登錄",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "優惠3-台灣Pay綁兆豐卡最高贈200元",
-    "slots": [
-     {
-      "start": "2026-11-04T14:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "【優惠3】台灣Pay信用卡回饋:2026/11/4下午14點-11/30",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/116landtax"
-      }
-     }
-    ],
-    "rules": [
-     "【優惠3】台灣Pay信用卡回饋:2026/11/4下午14點-11/30"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 10000,
-    "quota_quote": "限量登錄10,000名",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "c839c3f3c12d16a1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -405,7 +306,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0527bad1f3b9f9ed",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -426,7 +327,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "62f48cbf0c60ff71",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -447,7 +348,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "aff3c29713f6c052",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -468,57 +369,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3f427100a84f1d94",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-0fd96ce48e",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "保費刷指定萬事達卡滿額最高送1萬！",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/insmastercard2026",
-  "period_start": "2026-08-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/8/1~11/30",
-  "category": "強檔、需登錄",
-  "registration": "required",
-  "registration_quote": "本活動需於2026/8/1~11/30間完成登錄",
-  "subs": [
-   {
-    "name": "",
-    "slots": [
-     {
-      "start": "2026-08-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動需於2026/8/1~11/30間完成登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/insmastercard2026"
-      }
-     }
-    ],
-    "rules": [
-     "本活動需於2026/8/1~11/30間完成登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "f65aced28bc9ab72",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -542,7 +393,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "eef6987053cca205",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -563,7 +414,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "395393ea08310f6b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -584,7 +435,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "77c6e4a5581533be",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -605,7 +456,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "614afd3ed420d530",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -626,7 +477,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d1acbeda42e6a5ba",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -662,7 +513,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "5c89e832b1067c63",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -698,7 +549,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "02e5dcc70b0fd000",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -719,7 +570,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6aef24e884557e66",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -740,7 +591,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "9845452ddc7a7161",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -761,7 +612,28 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "445307fdfd8b5edc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "mega-1c9e03d8b4",
+  "bank_id": "mega",
+  "bank_name": "兆豐銀行",
+  "title": "夢時代購物中心-聖誕跨年慶",
+  "aliases": [],
+  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/dreammall11512",
+  "period_start": "2026-12-03",
+  "period_end": "2027-01-03",
+  "summary": "活動期間:2026/12/3-2027/1/3",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
+  "review": [],
+  "content_hash": "e5a6aaf096a3b764",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -782,7 +654,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "cb774353824e9729",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -805,7 +677,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0e5d8e42a320a3a8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -826,7 +698,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b767ea3a49f21567",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -847,7 +719,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6cf470923a5d5476",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -868,7 +740,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2f175491fbd3a020",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -889,7 +761,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d58598c88f1cf431",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -910,7 +782,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f63c9760970d4e66",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -931,7 +803,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ff5bd8d11c58bd1a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -952,7 +824,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b532ab556ba01c9f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -988,7 +860,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "17d571d8f54b12cc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1009,7 +881,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3f5e9bd27767a05e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1030,7 +902,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c02d26be757ce7c8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1051,7 +923,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "41f9be9e2e8896f3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1072,7 +944,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0bf8db470ba0c2bc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1093,7 +965,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6463c3afecc3fcd0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1114,7 +986,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "920063ce09e7d110",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1135,7 +1007,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "960efbff44ab70fd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1156,7 +1028,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a1023dd3343dc49a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1177,7 +1049,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "45acfbb647b5f392",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1198,7 +1070,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "567e1b44c26b32f1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1219,7 +1091,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "39eda21a34ba92e1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1270,7 +1142,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "be1deb6d323de008",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1291,7 +1163,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "67a6c157d7d57ec9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1312,7 +1184,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f513b08602ddcfbe",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1332,19 +1204,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T10:30:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本行分別於每月第一個銀行營業日上午10:30開放登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday"
-      }
-     },
      {
       "start": "2026-11-02T10:30:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1389,7 +1248,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4946144fbd56dbfa",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1523,7 +1382,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "e488149df5927d99",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1544,7 +1403,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a443fe01a330b79e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1565,7 +1424,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "38096f7bce4216f6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1586,7 +1445,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "43d3bda412480ccc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1607,7 +1466,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0018dc915579ae09",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1627,19 +1486,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T00:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "其餘月份分別於8/1、9/1、10/1、11/1及12/1當日00:00時開放登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/aptrc115h2"
-      }
-     },
      {
       "start": "2026-11-01T00:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1684,7 +1530,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4fdd2b6906d5b05d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1705,7 +1551,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5f552a8a2f268bb5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1726,7 +1572,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6d104d1e49d808f1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1747,7 +1593,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6596d3f9d0cc1b29",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1768,7 +1614,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "daa74b89775f0424",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1789,7 +1635,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2b2cc6433efef40c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1810,7 +1656,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "07ea0d5ff95b5756",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1831,127 +1677,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "02f0bfc890f7723c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-419932f90f",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "1111網購刷兆豐 滿額享2500元",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202611",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/11/1~11/30",
-  "category": "強檔、需登錄",
-  "registration": "required",
-  "registration_quote": "持卡人須最晚於2026/11/30前至本行網站完成登錄",
-  "subs": [
-   {
-    "name": "【momo購物網】",
-    "slots": [
-     {
-      "start": "2026-11-26T14:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "※momo購物網活動於2026/11/26 14:00 開放限量登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202611"
-      }
-     },
-     {
-      "start": null,
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "deadline",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "持卡人須最晚於2026/11/30前至本行網站完成登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202611"
-      }
-     }
-    ],
-    "rules": [
-     "※momo購物網活動於2026/11/26 14:00 開放限量登錄",
-     "持卡人須最晚於2026/11/30前至本行網站完成登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "【蝦皮購物、PChome 24h線上購物、酷澎Coupang】",
-    "slots": [
-     {
-      "start": "2026-11-27T14:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "※蝦皮購物、PChome 24h購物、酷澎Coupang於2026/11/27 14:00 開放限量登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202611"
-      }
-     },
-     {
-      "start": null,
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "deadline",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "持卡人須最晚於2026/11/30前至本行網站完成登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ec202611"
-      }
-     }
-    ],
-    "rules": [
-     "※蝦皮購物、PChome 24h購物、酷澎Coupang於2026/11/27 14:00 開放限量登錄",
-     "持卡人須最晚於2026/11/30前至本行網站完成登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "蝦皮購物商城優惠券",
-    "slots": [],
-    "rules": [
-     "※2026/10/26開放領券"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 100,
-    "quota_quote": "最高折抵1,500元(限量100名)",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "99de55813b8ca58c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1972,7 +1698,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "557538f11febff8c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1993,28 +1719,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ac2cd7fe6e7670b8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-434664a293",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "永康國際商圈X台灣Pay消費拿回饋20%",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpayyongkang",
-  "period_start": "2026-08-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/8/1~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，以「台灣 Pay」QR Code 掃碼支付 (限金融卡/帳戶)，單筆不限消費金額，可享20%現金回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "bf6512bc1c417e17",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2068,7 +1773,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "39af85d441616cd6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2091,7 +1796,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "60b6080a0ed6de45",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2112,7 +1817,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1fb3b5707101d5b7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2133,79 +1838,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "48e3889209d18f67",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-48b1834523",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "週年慶刷兆豐，最高送1800元",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115fesobr",
-  "period_start": "2026-09-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/9/1-11/30",
-  "category": "需登錄",
-  "registration": "required",
-  "registration_quote": "並完成活動登錄，即可享下列滿額回饋",
-  "subs": [
-   {
-    "name": "",
-    "slots": [
-     {
-      "start": null,
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "deadline",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動持卡人最晚須於2026/11/30前至本行網站完成登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115fesobr"
-      }
-     }
-    ],
-    "rules": [
-     "本活動限量登錄500名，將於2026/9/23 14:00開放登錄。",
-     "本活動持卡人最晚須於2026/11/30前至本行網站完成登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 500,
-    "quota_quote": "本活動限量登錄500名",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "4e1d63ceae18480b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-491c1a1c7a",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "美十樂連鎖藥局-台灣Pay 20%回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpaybeautyfun",
-  "period_start": "2026-06-25",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/6/25~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，並使用「台灣 Pay」QR Code (金融卡/帳戶/信用卡)進行支付，單筆消費不限金額可享20%之現金回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "fc0ea04ec1b75c81",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2239,7 +1872,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5a99a046ca3447d3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2260,7 +1893,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "655d76f878659818",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2281,7 +1914,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "14cca9a7704e7cd0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2302,28 +1935,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "67637e7a275f3dbb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-4dbf621439",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "蘭州就用台灣Pay 市場20%高回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpaylanzhoumarket",
-  "period_start": "2026-07-15",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/7/15~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "活動期間至活動地點消費，並以「台灣Pay」QR Code掃碼(限金融卡/帳戶)進行支付，單筆消費不限交易金額享20%現金回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "3540f63619fd3bd4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2344,28 +1956,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "154d046d67ea4a2d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-4e6eb2ca29",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "來逛樂華夜市樂享10%回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpaylehuanightmarket",
-  "period_start": "2026-02-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間:2026/2/1~12/31",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間於活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)，單筆消費不限金額可享10%現金回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "3e6986f359e45735",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2386,7 +1977,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "96bec312eec76b72",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2407,7 +1998,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f7c9aafc1c4f6812",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2428,7 +2019,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d07dc39460ffc9b6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2449,7 +2040,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5308925d81f67850",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2470,7 +2061,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "14bcc720910aa628",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2491,7 +2082,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5e88ae4a97d91875",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2512,7 +2103,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b62cf3bfbddf3cf2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2564,7 +2155,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ac2d02bc5715e44a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2585,7 +2176,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "cd9f65c5b31a277b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2636,7 +2227,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "8830bee0beefd3f3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2657,7 +2248,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3904944361cd4f5c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2678,7 +2269,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ce68bde504e84e7b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2699,55 +2290,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "92a187b10375737c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-5be1b36c46",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "紅葉季追楓去 旅遊最高回饋5,000元",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/travelmix",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間:依各檔期活動公告",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "✦ 需登錄",
-  "subs": [
-   {
-    "name": "精選20大旅行社",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "航空公司、訂房網、旅遊平台、飯店",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [
-   "需登錄但官方未寫登錄時點"
-  ],
-  "content_hash": "a5cbb8f22a479321",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2797,7 +2340,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b51924d47a61a592",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2818,7 +2361,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0e0ffe3f92ea9d06",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2839,7 +2382,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6c975e3adb3a4a00",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2860,7 +2403,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "512124ea4dfa69ba",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2881,7 +2424,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "559e0a25e3b7da81",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2902,7 +2445,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "851abbd9387ced35",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2923,7 +2466,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "43ca9f65db7d7c73",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2944,7 +2487,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "32420b2a1f1e46e8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2965,7 +2508,28 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "55c30f88cc1cefd9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "mega-6ae7fee94c",
+  "bank_id": "mega",
+  "bank_name": "兆豐銀行",
+  "title": "大江國際購物中心-聖誕慶",
+  "aliases": [],
+  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/metrowalk11512",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-27",
+  "summary": "活動期間:2026/12/3-12/27",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
+  "review": [],
+  "content_hash": "5c8e588e5b100e2d",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2986,7 +2550,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3f0ed6b4ebee9228",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3007,7 +2571,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "9f673a26ad17c237",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3028,7 +2592,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0697041761d07668",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3049,28 +2613,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4a81953db6fedff6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-6e240f5700",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "(活動額滿)台灣Pay購新機STUDIO A最高享10%",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/115studioa",
-  "period_start": "2026-09-11",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/9/11~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "dc8df5bb265f976e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3091,7 +2634,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ab50730a8c83e0c8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3112,7 +2655,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ca6886150b15b42d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3133,7 +2676,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2aa977ee3908cb11",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3154,7 +2697,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "946feec1a2856b6c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3175,7 +2718,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c3cef7a7efe28af4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3196,7 +2739,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "e869cecf8fd6a2cb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3217,7 +2760,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "fa32114bfd1b870d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3255,7 +2798,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1b5e0c060cb6c6db",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3345,7 +2888,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1cda5786fd67de19",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3366,28 +2909,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "af5d92dde54b66eb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-7c2cab9267",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "墊腳石Pay你樂購一夏，台灣Pay好康20%回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpaytienchiaoshih",
-  "period_start": "2026-08-21",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/8/21~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費不限金額可享20%現金回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "f9abab9629114713",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3408,7 +2930,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "8a5371145964f758",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3429,7 +2951,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f313f0c3b78a87e9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3450,7 +2972,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c8d132abfba40630",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3471,7 +2993,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "db774474cb43b478",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3492,7 +3014,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "979f55e2e6ff883b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3513,7 +3035,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "9589cab68f3a11e2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3534,7 +3056,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4401626a01377770",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3555,7 +3077,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "48ce95f328048098",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3576,7 +3098,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "05f3eb7b1759322f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3597,7 +3119,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d4c8478cb04bfb07",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3618,7 +3140,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "882f92d1058abf21",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3656,7 +3178,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6e972966d648b3da",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3677,7 +3199,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "7a162eeae7e0d504",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3698,7 +3220,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f198912166eb66c5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3719,7 +3241,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "97c09331c8482128",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3740,7 +3262,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1e196b6e7409a560",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3761,7 +3283,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "766ff49aee9fda8a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3782,7 +3304,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4e200d17347d306a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3803,7 +3325,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "cc54ab56621dc010",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3824,7 +3346,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "fb4a464026bf9c65",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3845,7 +3367,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b0ef32b09ca143b2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3866,7 +3388,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "99ab9ac277df657e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3887,7 +3409,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ecd6fee7f13a005e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3908,7 +3430,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "317f1031a44ca898",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3929,7 +3451,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c62d576a307b7583",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3950,28 +3472,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "e725c595a4748f57",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-969295d87d",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "台灣Pay在漢神洲際強棒出擊滿2000送200元電子商品券！",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpayhanshin",
-  "period_start": "2026-09-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/9/1~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間於活動地點出示漢神Plus APP會員條碼消費集點且使用台灣Pay付款條碼支付，單筆滿新臺幣（以下同）2,000元（含）以上，即可獲得「200元漢神洲際電子商品券」乙份",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "4150b2b6e70e586d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3992,7 +3493,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "19cc63c97699e612",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4013,7 +3514,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "e3e1557364b22ca3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4034,7 +3535,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ebb58f5da3171d9c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4055,7 +3556,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b3f87d637aed3f35",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4076,28 +3577,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b9ab0cfee7d172dc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-a000b95b13",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "漫遊高雄．墨凡站前商圈台灣Pay樂享10%回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpaykaohsiung",
-  "period_start": "2026-08-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/08/1~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，並使用「台灣 Pay」QR Code掃碼支付(限金融卡/帳戶)成功者，單筆消費不限金額可享10%之現金回饋",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "cd9e8aa7817f919a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4118,7 +3598,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "b132276e5ca555c3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4139,7 +3619,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "978ca43d94fb6f22",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4160,7 +3640,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3e328a150ba4f6bd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4181,7 +3661,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "61da485a8aefc865",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4202,7 +3682,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d6b792537687a8f5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4223,7 +3703,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "7c2566d259c78b62",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4244,7 +3724,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "173d347fcb5815b4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4265,67 +3745,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "64f7052f206227a2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-af40f67237",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "週年慶放心刷兆豐，最高回饋14,000元",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/11510departmentstore",
-  "period_start": null,
-  "period_end": null,
-  "summary": "",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "優惠詳情(需登錄)",
-  "subs": [
-   {
-    "name": "昇恆昌第四季優惠",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "MITSUI OUTLET PARK週年慶",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "Mitsui Shopping Park LaLaport 台中店 週年慶",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [
-   "需登錄但官方未寫登錄時點"
-  ],
-  "content_hash": "802713902e89d144",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4346,7 +3766,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "99ae991fb561f8c9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4367,7 +3787,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "915c2f76add29303",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4388,7 +3808,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1b89c6405a42e55d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4409,7 +3829,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a40391028578a7e1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4430,7 +3850,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a7e89bf52ce8604a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4451,7 +3871,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4dfc6e6b37ae228f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4472,7 +3892,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d6a0b9003aa4d418",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4493,7 +3913,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "9c5cfce4a740f12c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4514,7 +3934,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "acbb6644beb9711b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4552,7 +3972,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6b1c61b148369f06",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4573,7 +3993,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "7b82d4982ede1ea3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4594,7 +4014,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2202127de6bd92db",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4615,7 +4035,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ef13e546db922e8d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4636,7 +4056,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2fe5e57411d4d348",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4657,7 +4077,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a2a344ffdb953250",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4678,7 +4098,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3b8f7e628d649d60",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4699,7 +4119,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "72ea9305b801c473",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4720,7 +4140,28 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1451c5b5f6d7b59b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "mega-c4650fd044",
+  "bank_id": "mega",
+  "bank_name": "兆豐銀行",
+  "title": "TWQR趣苗栗 10%回饋很給利",
+  "aliases": [],
+  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twpaymiaoli",
+  "period_start": "2026-12-01",
+  "period_end": "2027-03-31",
+  "summary": "活動期間:2026/12/1~2027/3/31",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "用戶於活動期間至活動地點消費，進行掃碼支付，參與機構支付採單筆消費不限金額10%回饋現金或點數",
+  "subs": [],
+  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
+  "review": [],
+  "content_hash": "4319009612e98be0",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4784,7 +4225,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "dfb75cf0cc99020e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4805,7 +4246,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "63cf038cadae67ec",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4826,7 +4267,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "8a13557b7aaa1af2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4836,8 +4277,8 @@
   "title": "Double Day網購嘉年華 滿額享2500元",
   "aliases": [],
   "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ecmix",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "活動期間:依各檔期活動公告",
   "category": "",
   "registration": "required",
@@ -4845,9 +4286,23 @@
   "subs": [
    {
     "name": "蝦皮購物商城",
-    "slots": [],
+    "slots": [
+     {
+      "start": "2026-11-26T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/11/26開放領券",
+       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ecmix"
+      }
+     }
+    ],
     "rules": [
-     "2026/10/26開放領券"
+     "2026/11/26開放領券"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -4861,8 +4316,8 @@
   "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
-  "content_hash": "9e3c96301e3868bd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "c2fb9340a4568313",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4883,7 +4338,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2c5a0c89cf02bac0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4904,7 +4359,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "defdf2288751702a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4925,7 +4380,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2d2b35694f821eed",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4975,7 +4430,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "7ce6160acdb879e4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4996,7 +4451,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d12c26498b8245e7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5017,7 +4472,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "694347727858b217",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5038,28 +4493,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "58ebc0ba377801f0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-d19fccd022",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "(已額滿)采盟免稅店、采盟/誠盟餐飲 TWQR(限台灣Pay)最高享20%回饋",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/twptaiwandutyfree2026",
-  "period_start": "2026-07-01",
-  "period_end": "2026-11-30",
-  "summary": "活動期間:2026/7/1~11/30",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "2d2e3796d5aad039",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5080,7 +4514,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "660b2d57f55675c5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5101,7 +4535,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5afb36d2b6fe62cd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5139,7 +4573,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "29b0017f92e2a7d8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5211,7 +4645,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e4cd5fd6c2cf8300",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5232,7 +4666,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4f31b785ce0ced2b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5253,7 +4687,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2bdceecedffd805d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5274,7 +4708,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "dcec67281fdfd049",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5295,7 +4729,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "93bd1ae7302015de",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5316,7 +4750,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "bee5eee686f02b18",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5337,7 +4771,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "90f3a5694bb543ee",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5358,7 +4792,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "96185cddf47a7fbb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5379,7 +4813,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1cf1ec05e5dfe2cf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5400,7 +4834,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c5d0cea23fd97961",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5421,7 +4855,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "3bbb6c051de53fe0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5442,7 +4876,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0954b3bdfefc8caf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5463,7 +4897,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4d85c3b974828272",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5499,7 +4933,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4e0568e5ba3b2b98",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5520,7 +4954,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2a91e05791765af7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5541,7 +4975,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "29659ac724803f6e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5562,7 +4996,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5afb153558092321",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5583,7 +5017,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "9bb2153d082b7bbb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5604,7 +5038,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a1d03a90b87345d9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5625,7 +5059,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "99eb6093765f2ecc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5675,7 +5109,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "a5d467755a7dad90",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5695,19 +5129,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-23T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "活動將於活動期間每月23日下午2點開放當月登錄",
-       "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/ecselect2026q4"
-      }
-     },
      {
       "start": "2026-11-23T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -5752,7 +5173,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "7533c8c3dc3ac7dd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5773,7 +5194,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "df465ecd0f5690aa",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5794,7 +5215,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "845cf0909b4159b8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5815,7 +5236,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0ea08abc8d487756",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5836,7 +5257,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "39482245cc4c7108",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5857,7 +5278,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "2d2ad3fb1ebc5ee1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5878,7 +5299,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "54c3f80c271f3105",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5899,7 +5320,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4bf6cef1e899fa91",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5920,7 +5341,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ef369a46f6c136e1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5941,7 +5362,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "1b4ca7e688962684",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5962,7 +5383,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d6d79ae7b6b2f123",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5983,7 +5404,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "c0bc4340cad27395",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6004,7 +5425,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "97f06cedd1ac9336",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6040,7 +5461,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "98beae34c048a9e1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6061,7 +5482,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "ace80d2d84bc1fe9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6082,7 +5503,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "4a7fc0a534969e43",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6103,7 +5524,28 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "72353bdc3a8393c9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "mega-f02238f654",
+  "bank_id": "mega",
+  "bank_name": "兆豐銀行",
+  "title": "客家幣2.0 加碼抽數位券50元",
+  "aliases": [],
+  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/11512hakkacoin",
+  "period_start": "2026-12-15",
+  "period_end": "2027-03-31",
+  "summary": "活動期間:2026/12/15~2027/3/31",
+  "category": "最新",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
+  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
+  "review": [],
+  "content_hash": "b19087a4898e5c2d",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6124,7 +5566,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f872de81cad2f1d6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6145,7 +5587,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "7f9e83d58ee17c96",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6166,7 +5608,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "d123e25a5c76a99f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6187,7 +5629,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "db4ea7ced475886e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6208,7 +5650,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "805be8fef32ac5ee",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6229,7 +5671,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "74b16aeeb6598945",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6250,7 +5692,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "71f4c7adc287b229",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6271,7 +5713,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "0c7875c336ad3b6f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6292,7 +5734,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "f0dea87082d0ecc1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6313,7 +5755,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "5fee53edd573f026",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6334,7 +5776,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "6accb6722259f357",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6355,28 +5797,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "64b92a8f0636ca47",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "mega-fefca23205",
-  "bank_id": "mega",
-  "bank_name": "兆豐銀行",
-  "title": "夢時代購物中心-愛SHARING",
-  "aliases": [],
-  "url": "https://www.megabank.com.tw/personal/credit-card/event/overview/dreammall11511",
-  "period_start": "2026-11-19",
-  "period_end": "2026-12-02",
-  "summary": "活動期間:2026/11/19-12/2",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-  "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
-  "review": [],
-  "content_hash": "e72f11a43ef29c06",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -6414,7 +5835,7 @@
   "portal_hint": "兆豐信用卡優惠總覽（篩選「需登錄」），於各活動頁的登錄按鈕完成登錄",
   "review": [],
   "content_hash": "35a95909a9b95d15",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,39 @@
+{
+ "key": "4ab0fe4aeeb84f707a4d628f",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:16:07+00:00",
+ "title": "燦坤3C家電商品，輕鬆入手！",
+ "duration_ms": 7067,
+ "cost_usd": 0.0262362,
+ "usage": {
+  "input": 2,
+  "output": 526,
+  "cache_creation": 5131,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "活動三需於燦坤官網登錄，每位燦坤會員、每張信用卡，僅享1次回饋。"
+  },
+  "subs": [
+   {
+    "name": "活動三",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 3,
+     "quote": "* 限量3名"
+    }
+   }
+  ]
+ }
+}

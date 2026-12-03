@@ -1,0 +1,181 @@
+{
+ "key": "d140eac77cd124cd13829c12",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:17:41+00:00",
+ "title": "Honda 回廠保修享回饋",
+ "duration_ms": 11817,
+ "cost_usd": 0.043616199999999994,
+ "usage": {
+  "input": 2,
+  "output": 1844,
+  "cache_creation": 6181,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "限登錄成功始符合回饋資格"
+  },
+  "subs": [
+   {
+    "name": "Honda 冬季回廠保修享回饋",
+    "rules": [
+     {
+      "quote": "統一開放正卡人於活動次月5日早上10:00~次月20日23:59 於玉山銀行官網或玉山Wallet完成登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 5,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": null,
+       "day": 20,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "須於2027/1/5早上10:00~2027/1/20 23:59完成登錄",
+      "kind": "range",
+      "is_example": true,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 1,
+       "day": 5,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2027,
+       "month": 1,
+       "day": 20,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "當月活動須於次月完成登錄始符合回饋資格"
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "當月活動須於次月完成登錄始符合回饋資格"
+    },
+    "quota": {
+     "seats": 1500,
+     "quote": "每月限登錄1,500名"
+    }
+   },
+   {
+    "name": "【Honda車主專屬】新申辦玉山Unicard專屬首刷活動",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "Honda秋季回廠保修享回饋",
+    "rules": [
+     {
+      "quote": "統一開放正卡人於活動次月5日早上10:00~次月20日23:59 於玉山銀行官網或玉山Wallet完成登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 5,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": null,
+       "day": 20,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "須於2026/10/5早上10:00~2026/10/20 23:59完成登錄",
+      "kind": "range",
+      "is_example": true,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 10,
+       "day": 5,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 10,
+       "day": 20,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "當月活動須於次月完成登錄始符合回饋資格"
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "當月活動須於次月完成登錄始符合回饋資格"
+    },
+    "quota": {
+     "seats": 1000,
+     "quote": "每月限登錄1,000名"
+    }
+   }
+  ]
+ }
+}

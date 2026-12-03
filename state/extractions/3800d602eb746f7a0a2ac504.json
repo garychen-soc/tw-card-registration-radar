@@ -1,0 +1,22 @@
+{
+ "key": "3800d602eb746f7a0a2ac504",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:15:24+00:00",
+ "title": "kkday",
+ "duration_ms": 2960,
+ "cost_usd": 0.040136200000000004,
+ "usage": {
+  "input": 2,
+  "output": 220,
+  "cache_creation": 9371,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "請於訂單結帳前輸入優惠碼，結帳完畢後恕不受理。"
+  },
+  "subs": []
+ }
+}

@@ -1,5 +1,26 @@
 [
  {
+  "id": "dbs-145e865321",
+  "bank_id": "dbs",
+  "bank_name": "星展銀行",
+  "title": "特力屋2027 CNY活動",
+  "aliases": [],
+  "url": "https://www.dbs.com.tw/personal-zh/cards/offers/trplus/index.html",
+  "period_start": "2026-12-24",
+  "period_end": "2027-02-16",
+  "summary": "分期0%利率 滿額享電子折價券",
+  "category": "優享分期0%利率 再享最高10%回饋！",
+  "registration": "not_required",
+  "registration_quote": "每一正卡持卡人每天限現場兌換一次，恕不重複回饋",
+  "subs": [],
+  "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
+  "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
+  "review": [],
+  "content_hash": "fc65a4f8937a7073",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
   "id": "dbs-18ff16ece9",
   "bank_id": "dbs",
   "bank_name": "星展銀行",
@@ -47,7 +68,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "d4ad6a040b6ff3cc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -68,7 +89,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "d65cebcef6d70bac",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -131,7 +152,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "6396aeb2bab14aa9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -143,18 +164,18 @@
    "Coupang"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
-  "registration_quote": "並於指定期間內完成登錄，即可享",
+  "registration_quote": "需於指定期間至「星展Card+ 信用卡數位服務」進行登錄",
   "subs": [
    {
-    "name": "活動一【LINE Pay週五星展日】",
+    "name": "活動一【全月滿額】12/1~12/31",
     "slots": [
      {
-      "start": "2026-11-25T16:00:00+08:00",
+      "start": "2026-12-30T16:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -162,13 +183,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/25 16:00開始登錄",
+       "quote": "於2026/12/30 16:00開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/25 16:00開始登錄"
+     "於2026/12/30 16:00開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -179,109 +200,9 @@
     "review": []
    },
    {
-    "name": "活動二【全月滿額】",
-    "slots": [
-     {
-      "start": "2026-11-25T16:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/25 16:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html"
-      }
-     }
-    ],
-    "rules": [
-     "於2026/11/25 16:00開始登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "活動三【雙11】",
-    "slots": [
-     {
-      "start": "2026-11-25T16:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/25 16:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html"
-      }
-     }
-    ],
-    "rules": [
-     "於2026/11/25 16:00開始登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "活動四【雙11】",
-    "slots": [
-     {
-      "start": "2026-11-25T16:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/25 16:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html"
-      }
-     }
-    ],
-    "rules": [
-     "於2026/11/25 16:00開始登錄"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "活動五【3C類品項】",
-    "slots": [
-     {
-      "start": "2026-11-25T16:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/25 16:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_12.html"
-      }
-     }
-    ],
-    "rules": [
-     "於2026/11/25 16:00開始登錄"
-    ],
+    "name": "活動二【手機類品項】12/1~12/31",
+    "slots": [],
+    "rules": [],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
@@ -294,8 +215,8 @@
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "407e5004031d0a3c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "0cf8eaab8f8993b2",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -307,18 +228,18 @@
    "全國電子"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/elifemall/index.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "分期0%利率 滿額再享回饋 詳洽全臺門市現場",
   "category": "百貨/藥妝/購物優惠",
   "registration": "not_required",
-  "registration_quote": "現場享850點全國電子點數",
+  "registration_quote": "活動期間於全國電子刷星展信用卡分期0%利率，分期消費達指定門檻，即可享回饋",
   "subs": [],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "5358314d9e90e32d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "d3e4a72be22fa415",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -395,7 +316,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "d46796dddb251fd0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -416,7 +337,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "2b8080edbfa76734",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -437,7 +358,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "94827bb050c35a7c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -458,7 +379,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f0bf04ae290afa1b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -470,12 +391,12 @@
    "燦坤3C"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/tk3c/index.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "分期0%利率 滿額再享回饋 詳洽全臺門市現場",
   "category": "百貨/藥妝/購物優惠",
   "registration": "required",
-  "registration_quote": "刷星展銀行信用卡單筆分3、6、8期滿指定門檻，並完成登錄，享燦坤K幣回饋。",
+  "registration_quote": "活動三需於燦坤官網登錄，每位燦坤會員、每張信用卡，僅享1次回饋。",
   "subs": [
    {
     "name": "",
@@ -485,11 +406,10 @@
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
+    "quota": 3,
+    "quota_quote": "* 限量3名",
     "review": [
-     "子活動名稱不在原文中：活動一",
-     "子活動名稱不在原文中：活動四"
+     "子活動名稱不在原文中：活動三"
     ]
    }
   ],
@@ -498,8 +418,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "e511d6b92d1fea59",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "91539fac37dfab72",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -520,7 +440,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f7ee1032af585d46",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -541,26 +461,13 @@
   "period_start": "2026-10-01",
   "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
   "registration_quote": "本活動每月須至「星展Card+信用卡數位服務」進行登錄",
   "subs": [
    {
     "name": "【網購星精彩】10/1~12/31",
     "slots": [
-     {
-      "start": "2026-10-23T11:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動於10/23上午11點整開始登錄； 11月活動於11/23登錄上午11點整開始登錄； 12月活動於12/23上午11點整開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08.html"
-      }
-     },
      {
       "start": "2026-11-23T11:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -605,7 +512,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "a3aeb6bc48eb5f3b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -670,7 +577,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "2d8b9e6164afd3b2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -734,7 +641,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "e710f22e588db9a5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -755,7 +662,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "cb3b97c720a42a3e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -776,7 +683,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "2a9ff713dcfddaa3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -796,19 +703,6 @@
    {
     "name": "三大國旅通路滿額回饋活動",
     "slots": [
-     {
-      "start": "2026-10-01T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月:2026/10/1 14:00至2026/10/31 23:59",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/domestictravel/index.html"
-      }
-     },
      {
       "start": "2026-11-01T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -865,19 +759,6 @@
        "quote": "本活動須於2026/9/1 14:00至2026/12/31 23:59前至「星展Card+ 信用卡數位服務」登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/domestictravel/index.html"
       }
-     },
-     {
-      "start": null,
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "deadline",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "持卡人若欲參加9月/10月抽獎，需於2026/10/31 23:59前進行登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/domestictravel/index.html"
-      }
      }
     ],
     "rules": [
@@ -898,67 +779,75 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "78864df18df89ff9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
   "id": "dbs-52b25239a7",
   "bank_id": "dbs",
   "bank_name": "星展銀行",
-  "title": "DON DON DONKI 唐吉訶德 最高享10%回饋",
+  "title": "DON DON DONKI 唐吉訶德 最高享8%回饋",
   "aliases": [],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/donki/index.html",
-  "period_start": "2026-06-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2027-02-28",
   "summary": "於DON DON DONKI唐吉訶德全台店鋪刷星展信用卡，消費滿額享優惠！",
   "category": "百貨/藥妝/購物優惠",
   "registration": "required",
-  "registration_quote": "本活動須至「星展Card+信用卡數位服務」登錄",
+  "registration_quote": "本活動須至「星展Card+信用卡數位服務」登錄，當月活動限當月登錄",
   "subs": [
    {
     "name": "",
     "slots": [
      {
-      "start": "2026-10-29T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
+      "start": "2026-12-28T14:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
       "kind": "range",
-      "origin": "enumerated",
+      "origin": "explicit",
       "precision": "minute",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "6/29、7/29、8/28、9/29、10/29、11/27下午2點開放登錄",
+       "quote": "【12月】2026/12/28下午2:00至2026/12/31下午11:59",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/donki/index.html"
       }
      },
      {
-      "start": "2026-11-27T14:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
+      "start": "2027-01-28T14:00:00+08:00",
+      "end": "2027-01-31T23:59:00+08:00",
       "kind": "range",
-      "origin": "enumerated",
+      "origin": "explicit",
       "precision": "minute",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "6/29、7/29、8/28、9/29、10/29、11/27下午2點開放登錄",
+       "quote": "【1月】2027/1/28下午2:00至2027/1/31下午11:59",
+       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/donki/index.html"
+      }
+     },
+     {
+      "start": "2027-02-25T14:00:00+08:00",
+      "end": "2027-02-28T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "【2月】2027/2/25下午2:00至2027/2/28下午11:59",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/donki/index.html"
       }
      }
     ],
     "rules": [
-     "6/29、7/29、8/28、9/29、10/29、11/27下午2點開放登錄",
-     "【6月】2026/6/29下午2:00至2026/6/30下午11:59",
-     "【7月】2026/7/29下午2:00至2026/7/31下午11:59",
-     "【8月】2026/8/28下午2:00至2026/8/31下午11:59",
-     "【9月】2026/9/29下午2:00至2026/9/30下午11:59",
-     "【10月】2026/10/29下午2:00至2026/10/31下午11:59",
-     "【11月】2026/11/27下午2:00至2026/11/30下午11:59",
-     "當月消費須當月登錄"
+     "【12月】2026/12/28下午2:00至2026/12/31下午11:59",
+     "【1月】2027/1/28下午2:00至2027/1/31下午11:59",
+     "【2月】2027/2/25下午2:00至2027/2/28下午11:59"
     ],
     "reregister": "each_period",
-    "reregister_quote": "恕無法往前溯及未登錄之月份，亦非一次性登錄所有活動月份",
-    "order": "unknown",
-    "order_quote": "",
+    "reregister_quote": "亦非一次性登錄所有活動月份",
+    "order": "register_before_spend",
+    "order_quote": "當月消費須當月登錄（月月消費、始得月月皆享回饋）",
     "quota": null,
     "quota_quote": "",
     "review": []
@@ -967,8 +856,8 @@
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "62b5725ccca873c5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "1f9c2f62643c001b",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -989,7 +878,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "de4027a06a6ae1c9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1010,7 +899,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "ba9aa95bd9367075",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1022,18 +911,18 @@
    "東森購物"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_04.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
-  "registration_quote": "並於指定期間內完成登錄，即可享",
+  "registration_quote": "以上刷卡金活動須至「星展Card+信用卡數位服務」進行登錄",
   "subs": [
    {
-    "name": "活動一【全月滿額】11/1~11/30",
+    "name": "活動一【全月滿額】12/1~12/31",
     "slots": [
      {
-      "start": "2026-11-30T11:00:00+08:00",
+      "start": "2026-12-28T11:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -1041,14 +930,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "以上優惠活動11/30上午11:00於東森購物活動網站開放登錄",
+       "quote": "於12/28(一)上午11:00開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_04.html"
       }
      }
     ],
     "rules": [
-     "以上優惠活動11/30上午11:00於東森購物活動網站開放登錄",
-     "持卡人需於消費當月至指定活動網站完成登錄"
+     "於12/28(一)上午11:00開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -1059,10 +947,10 @@
     "review": []
    },
    {
-    "name": "活動二【週一星展日】11/2、11/9、11/16、11/23、11/30",
+    "name": "活動二【週一星展日】12/7、12/14、12/21、12/28",
     "slots": [
      {
-      "start": "2026-11-30T11:00:00+08:00",
+      "start": "2026-12-28T11:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -1070,29 +958,28 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "以上優惠活動11/30上午11:00於東森購物活動網站開放登錄",
+       "quote": "於12/28(一)上午11:00開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_04.html"
       }
      }
     ],
     "rules": [
-     "以上優惠活動11/30上午11:00於東森購物活動網站開放登錄",
-     "持卡人需於消費當月至指定活動網站完成登錄"
+     "於12/28(一)上午11:00開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 350,
-    "quota_quote": "（每月限量350份）",
+    "quota": null,
+    "quota_quote": "",
     "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "ba96f5054d52a015",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "084af994b572899e",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1107,26 +994,13 @@
   "period_start": "2026-10-01",
   "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
   "registration_quote": "本活動須至「星展Card+信用卡數位服務」進行登錄",
   "subs": [
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-27T15:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動於10/27 15:00開始登錄；11月活動於11/27 15:00開始登錄；12月活動於12/28 15:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08_6.html"
-      }
-     },
      {
       "start": "2026-11-27T15:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1171,7 +1045,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "a3c00e7da274f76c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1183,18 +1057,18 @@
    "Yahoo購物中心"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
-  "registration_quote": "並於指定期間內完成登錄，即可享",
+  "registration_quote": "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄",
   "subs": [
    {
-    "name": "活動一【全月】11/1~11/30",
+    "name": "活動一【全月】12/1~12/31",
     "slots": [
      {
-      "start": "2026-11-30T11:00:00+08:00",
+      "start": "2026-12-29T11:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -1202,69 +1076,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/11/30 11:00開始登錄。",
+       "quote": "於2026/12/29 11:00開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html"
       }
      }
     ],
     "rules": [
-     "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/11/30 11:00開始登錄。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 300,
-    "quota_quote": "（共300名）",
-    "review": []
-   },
-   {
-    "name": "活動二【機車活動】11/1~11/30",
-    "slots": [
-     {
-      "start": "2026-11-30T11:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/11/30 11:00開始登錄。",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html"
-      }
-     }
-    ],
-    "rules": [
-     "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/11/30 11:00開始登錄。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 50,
-    "quota_quote": "（共50名）",
-    "review": []
-   },
-   {
-    "name": "活動三【雙11】11/1~11/12",
-    "slots": [
-     {
-      "start": "2026-11-30T11:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/11/30 11:00開始登錄。",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html"
-      }
-     }
-    ],
-    "rules": [
-     "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/11/30 11:00開始登錄。"
+     "於2026/12/29 11:00開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -1275,10 +1093,10 @@
     "review": []
    },
    {
-    "name": "活動四【行動數位商品專屬】11/1~11/12",
+    "name": "活動二【機車活動】12/1~12/31",
     "slots": [
      {
-      "start": "2026-11-12T15:00:00+08:00",
+      "start": "2026-12-29T11:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -1286,28 +1104,56 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "行動數位商品活動須至「yahoo購物中心活動網頁」進行登錄；於2026/11/12 15:00開始登錄。",
+       "quote": "於2026/12/29 11:00開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html"
       }
      }
     ],
     "rules": [
-     "行動數位商品活動須至「yahoo購物中心活動網頁」進行登錄；於2026/11/12 15:00開始登錄。"
+     "於2026/12/29 11:00開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 50,
-    "quota_quote": "（共50名）",
+    "quota": 30,
+    "quota_quote": "（限30名）",
+    "review": []
+   },
+   {
+    "name": "活動三【APPLE品牌商品】12/1~12/31",
+    "slots": [
+     {
+      "start": "2026-12-29T11:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/29 11:00開始登錄",
+       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_03.html"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/29 11:00開始登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 30,
+    "quota_quote": "（限30名）",
     "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "5fc57a68aa92f65e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "9e8c2831e147e4dc",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1328,7 +1174,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "a3853435b0cf7f2d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1348,19 +1194,6 @@
    {
     "name": "【星願集刷｜集滿5筆，回饋升級】",
     "slots": [
-     {
-      "start": "2026-10-01T15:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動:2026/10/1 15:00 至2026/10/31 23:59",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026q3atl/index.html"
-      }
-     },
      {
       "start": "2026-11-01T15:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1417,19 +1250,6 @@
        "quote": "持卡人需於2026/9/1 15:00 – 2026/12/31 23:59前至「星展Card+ 信用卡數位服務」進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026q3atl/index.html"
       }
-     },
-     {
-      "start": null,
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "deadline",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "持卡人若欲參加9月/10月抽獎，需於2026/10/31 23:59前進行登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026q3atl/index.html"
-      }
      }
     ],
     "rules": [
@@ -1450,7 +1270,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "3ee180f6dc40947f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1471,7 +1291,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "77a66a2cf15efa32",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1491,19 +1311,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-23T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動於10/23登錄下午2點整開始登錄； 11月活動於11/24下午2點整開始登錄； 12月活動於12/24下午2點整開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_13.html"
-      }
-     },
      {
       "start": "2026-11-24T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1548,7 +1355,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "451b6ebcb586ff4c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1569,7 +1376,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "c5d579bbd51f6889",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1619,7 +1426,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "4407f6a791a931f0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1640,7 +1447,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "2624fe71edfeca86",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1661,7 +1468,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "e5053b754313790a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1744,7 +1551,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "4102b48d6917fa96",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1795,7 +1602,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "4830dda5162a1b9a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1921,7 +1728,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f882ec5a5da3fbe4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1936,7 +1743,7 @@
   "summary": "累積推薦點數自由兌換Apple精選好禮！",
   "category": "本月必看精選活動",
   "registration": "required",
-  "registration_quote": "註冊取得專屬推薦人連結",
+  "registration_quote": "註冊取得推薦人連結",
   "subs": [
    {
     "name": "",
@@ -1956,8 +1763,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "9ff947a94495b318",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "6fab846c998fa251",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1977,19 +1784,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T15:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動:2026/10/1 15:00 起至2026/10/31 23:59",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/20260912ovstravel/index.html"
-      }
-     },
      {
       "start": "2026-11-01T15:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -2036,7 +1830,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "6a9057a82ab93b26",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2086,7 +1880,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "82c4b72e51f49e6b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2107,7 +1901,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "6fc1c52f8f30b96d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2129,19 +1923,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T11:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "【10月活動】2026/10/1 11:00 起至2026/10/31 23:59",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/travel_world_elite_epp/index.html"
-      }
-     },
      {
       "start": "2026-11-01T11:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -2189,7 +1970,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "ea1c3a6e6a55f998",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2210,7 +1991,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "5ff2ddbe9023f66f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2222,18 +2003,18 @@
    "momo"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
-  "registration_quote": "請於活動指定期間至「星展Card+信用卡數位服務」進行登錄",
+  "registration_quote": "並於指定期間內完成登錄，即可享",
   "subs": [
    {
-    "name": "活動一【週二星展日】11/3、11/10、11/17、11/24",
+    "name": "活動一【週二】12/1、12/8、12/15、12/22、12/29",
     "slots": [
      {
-      "start": "2026-11-24T15:30:00+08:00",
+      "start": "2026-12-30T15:30:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -2241,27 +2022,27 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/24 15:30開始登錄",
+       "quote": "週二＆全月刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/12/30(三) 15:30開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/24 15:30開始登錄"
+     "週二＆全月刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/12/30(三) 15:30開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "共限1,000名登錄者",
+    "quota": 900,
+    "quota_quote": "（限900名）",
     "review": []
    },
    {
-    "name": "活動二【全月】11/1~11/30",
+    "name": "活動二【全月】12/1~12/31",
     "slots": [
      {
-      "start": "2026-11-30T15:30:00+08:00",
+      "start": "2026-12-30T15:30:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -2269,27 +2050,27 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/30 15:30開始登錄",
+       "quote": "週二＆全月刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/12/30(三) 15:30開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/30 15:30開始登錄"
+     "週二＆全月刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/12/30(三) 15:30開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 1500,
-    "quota_quote": "共限1,500名登錄者",
+    "quota": null,
+    "quota_quote": "",
     "review": []
    },
    {
-    "name": "活動二【雙11正檔】11/10~11/13",
+    "name": "活動二【雙12】12/1~12/14",
     "slots": [
      {
-      "start": "2026-11-16T15:30:00+08:00",
+      "start": "2026-12-16T15:30:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -2297,55 +2078,27 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/16 15:30開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html"
-      }
-     },
-     {
-      "start": "2026-11-17T15:30:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/17 15:30開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html"
-      }
-     },
-     {
-      "start": "2026-11-30T16:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "11/30 16:00於momo購物網活動網站開放登錄",
+       "quote": "雙12刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/12/16(三) 15:30開始登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/16 15:30開始登錄",
-     "於2026/11/17 15:30開始登錄",
-     "11/30 16:00於momo購物網活動網站開放登錄"
+     "雙12刷卡金活動須至「星展Card+信用卡數位服務」進行登錄；於2026/12/16(三) 15:30開始登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 350,
-    "quota_quote": "共限350名登錄者",
+    "quota": 150,
+    "quota_quote": "（限150名）",
     "review": []
    },
    {
-    "name": "活動三【全月機車館】11/1~11/30",
+    "name": "活動三【全月機車館】12/1~12/31",
     "slots": [
      {
-      "start": "2026-11-30T16:00:00+08:00",
+      "start": "2026-12-30T16:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -2353,28 +2106,28 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "11/30 16:00於momo購物網活動網站開放登錄",
+       "quote": "機車館活動（mo幣）2026/12/30(三) 16:00於momo購物網活動網站開放登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_02.html"
       }
      }
     ],
     "rules": [
-     "11/30 16:00於momo購物網活動網站開放登錄"
+     "機車館活動（mo幣）2026/12/30(三) 16:00於momo購物網活動網站開放登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "mo幣活動須消費滿額後才能登錄",
     "quota": 100,
-    "quota_quote": "共限100名登錄者",
+    "quota_quote": "（限100名）",
     "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "2807dd00dfc7b4e7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "7163b3211ceabe1f",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2395,7 +2148,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "a5296b50ceffa48d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2416,7 +2169,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "77c00e5a742b631e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2437,7 +2190,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "43d56ee410f9485f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2488,7 +2241,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "2ffed2c4218331d8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2508,19 +2261,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T15:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動:2026/10/1 15:00 起至2026/10/31 23:59",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/20260912ovsdining/index.html"
-      }
-     },
      {
       "start": "2026-11-01T15:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -2567,7 +2307,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "3ca4d97ac3022709",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2585,7 +2325,7 @@
   "registration_quote": "本活動須至「星展Card+信用卡數位服務」進行登錄",
   "subs": [
    {
-    "name": "SHOPLINE 10/1~12/31",
+    "name": "【SHOPLINE 10/1~12/31】",
     "slots": [
      {
       "start": "2026-11-24T15:00:00+08:00",
@@ -2629,7 +2369,7 @@
     "review": []
    },
    {
-    "name": "雙11優惠活動 11/1~11/15",
+    "name": "【雙11優惠活動 11/1~11/15】",
     "slots": [
      {
       "start": "2026-11-24T15:00:00+08:00",
@@ -2661,8 +2401,8 @@
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "47bad24027751b13",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "f696b96a6e1f38c5",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2682,19 +2422,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-02T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動:2026/10/2 14:00至2026/10/31 23:59",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/applepaytpmrt/default.html"
-      }
-     },
      {
       "start": "2026-11-02T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -2742,7 +2469,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "9ed9675f8979d0cf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2752,50 +2479,47 @@
   "title": "Honda",
   "aliases": [],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026honda/index.html",
-  "period_start": "2026-10-01",
-  "period_end": "2026-11-30",
-  "summary": "星展卡分期0%利率 滿額最高享刷卡金5%",
+  "period_start": "2026-12-01",
+  "period_end": "2027-02-20",
+  "summary": "星展卡分期0%利率 滿額最高享刷卡金2.5%",
   "category": "優享分期0%利率 再享最高10%回饋！",
   "registration": "required",
-  "registration_quote": "分期消費達指定門檻並完成活動登錄，即可享回饋",
+  "registration_quote": "刷卡金活動須於指定時間至「星展Card+信用卡數位服務」登錄（名額有限，額滿為止）",
   "subs": [
    {
     "name": "",
     "slots": [
      {
-      "start": "2026-11-16T15:00:00+08:00",
-      "end": "2026-11-25T23:59:00+08:00",
+      "start": "2027-02-15T15:00:00+08:00",
+      "end": "2027-02-25T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
       "precision": "minute",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "【10月活動】2026/11/16 15:00 起至2026/11/25 23:59",
+       "quote": "活動於2027/02/15 15:00~2027/02/25 23:59止登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026honda/index.html"
       }
      }
     ],
     "rules": [
-     "【10月活動】2026/11/16 15:00 起至2026/11/25 23:59",
-     "【11月活動】2026/12/15 15:00 起至2026/12/25 23:59"
+     "活動於2027/02/15 15:00~2027/02/25 23:59止登錄"
     ],
-    "reregister": "each_period",
-    "reregister_quote": "※當月消費須指定日期於「星展Card+信用卡數位服務」開放登錄",
-    "order": "retroactive_ok",
-    "order_quote": "※當月消費須指定日期於「星展Card+信用卡數位服務」開放登錄",
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
     "quota_quote": "",
-    "review": [
-     "登錄時點 2026/12/15 晚於活動結束日 2026/11/30"
-    ]
+    "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "b2cda660b4eabb1c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "6270f37f07da0dd0",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2921,7 +2645,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f3de98875a99b25b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2933,18 +2657,18 @@
    "PChome"
   ],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
-  "registration_quote": "於指定期間內完成登錄成功，即可享限量P幣回饋",
+  "registration_quote": "",
   "subs": [
    {
     "name": "活動一【週日星展日】",
     "slots": [
      {
-      "start": "2026-11-30T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -2952,13 +2676,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄",
+       "quote": "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html"
       }
      }
     ],
     "rules": [
-     "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄"
+     "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄"
     ],
     "reregister": "once",
     "reregister_quote": "每會員帳號每活動限登錄乙次",
@@ -2972,7 +2696,7 @@
     "name": "活動二【全月活動】",
     "slots": [
      {
-      "start": "2026-11-30T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -2980,13 +2704,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄",
+       "quote": "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html"
       }
      }
     ],
     "rules": [
-     "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄"
+     "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄"
     ],
     "reregister": "once",
     "reregister_quote": "每會員帳號每活動限登錄乙次",
@@ -2997,10 +2721,10 @@
     "review": []
    },
    {
-    "name": "活動三【雙11活動】",
+    "name": "活動三【雙12活動】",
     "slots": [
      {
-      "start": "2026-11-30T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -3008,13 +2732,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄",
+       "quote": "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html"
       }
      }
     ],
     "rules": [
-     "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄"
+     "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄"
     ],
     "reregister": "once",
     "reregister_quote": "每會員帳號每活動限登錄乙次",
@@ -3028,7 +2752,7 @@
     "name": "活動四【全月機車館】",
     "slots": [
      {
-      "start": "2026-11-30T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -3036,27 +2760,27 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄",
+       "quote": "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html"
       }
      }
     ],
     "rules": [
-     "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄"
+     "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄"
     ],
     "reregister": "once",
     "reregister_quote": "每會員帳號每活動限登錄乙次",
     "order": "retroactive_ok",
     "order_quote": "且須先消費滿額方可登錄",
-    "quota": 120,
-    "quota_quote": "（限120名）",
+    "quota": 100,
+    "quota_quote": "（限100名）",
     "review": []
    },
    {
-    "name": "活動五【全月APPLE旗鑑館】",
+    "name": "活動五【APPLE旗艦館】",
     "slots": [
      {
-      "start": "2026-11-30T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -3064,28 +2788,28 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄",
+       "quote": "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_01.html"
       }
      }
     ],
     "rules": [
-     "活動登錄日期:2026/11/30 15:00起至PChome活動網站進行登錄"
+     "活動登錄日期:2026/12/31 15:00起至PChome活動網站進行登錄"
     ],
     "reregister": "once",
     "reregister_quote": "每會員帳號每活動限登錄乙次",
     "order": "retroactive_ok",
     "order_quote": "且須先消費滿額方可登錄",
-    "quota": 500,
-    "quota_quote": "（限500名）",
+    "quota": 300,
+    "quota_quote": "（限300名）",
     "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "e2e60fc4ae4ea965",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "908bdedcdbc42f43",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3105,19 +2829,6 @@
    {
     "name": "活動一【全月活動】10/1~12/31",
     "slots": [
-     {
-      "start": "2026-10-30T15:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動於2026/10/30 15:00開始登錄；11月活動於2026/11/30 15:00開始登錄；12月活動於2026/12/31 15:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_07.html"
-      }
-     },
      {
       "start": "2026-11-30T15:00:00+08:00",
       "end": null,
@@ -3159,19 +2870,6 @@
    {
     "name": "活動二【週三星展日】10/7~12/30",
     "slots": [
-     {
-      "start": "2026-10-30T15:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月活動於2026/10/30 15:00開始登錄；11月活動於2026/11/30 15:00開始登錄；12月活動於2026/12/31 15:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_07.html"
-      }
-     },
      {
       "start": "2026-11-30T15:00:00+08:00",
       "end": null,
@@ -3215,7 +2913,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "e409fdf456018973",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3236,7 +2934,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "d8f1b8ff0b59eaea",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3478,7 +3176,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "88cacf24fc4d9256",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3598,7 +3296,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "8b57ad8a47be150d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3659,19 +3357,6 @@
        "quote": "持卡人需於2026/9/8 10:00 – 2026/12/31 23:59前至「星展Card+ 信用卡數位服務」進行登錄",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026eventsdining/index.html"
       }
-     },
-     {
-      "start": null,
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "deadline",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "持卡人若欲參加9月/10月抽獎，需於2026/10/31前進行登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026eventsdining/index.html"
-      }
      }
     ],
     "rules": [
@@ -3692,7 +3377,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "419a45e5e34a182a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3713,7 +3398,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "b229bd4dce486e00",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3876,7 +3561,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "eed559aaf5b3f3e6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3898,19 +3583,6 @@
    {
     "name": "單月活動",
     "slots": [
-     {
-      "start": "2026-10-20T11:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10/20、11/20、12/21上午11:00於",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/duty_free/index.html"
-      }
-     },
      {
       "start": "2026-11-20T11:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -3955,21 +3627,7 @@
    },
    {
     "name": "週年慶加碼活動",
-    "slots": [
-     {
-      "start": "2026-10-20T11:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "《活動二週年慶加碼活動》登錄時間:2026/10/20上午11:00至2026/10/31下午11:59。",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/duty_free/index.html"
-      }
-     }
-    ],
+    "slots": [],
     "rules": [
      "《活動二週年慶加碼活動》登錄時間:2026/10/20上午11:00至2026/10/31下午11:59。"
     ],
@@ -4014,7 +3672,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "8e0874f94315a98f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4035,7 +3693,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "74d14f3aa846191b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4056,7 +3714,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f644002849233ed5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4079,7 +3737,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "4f98861c718133f0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4100,7 +3758,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "6075a7bc10a19c9a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4121,7 +3779,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f2dd41a7794560af",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4142,7 +3800,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "dc7b43f64c155ffe",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4152,18 +3810,18 @@
   "title": "蝦皮購物",
   "aliases": [],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "分期0%利率 最高享NT$5,000刷卡金",
   "category": "優享分期0%利率 再享最高10%回饋！",
   "registration": "required",
-  "registration_quote": "並於指定期間內完成登錄，即可享",
+  "registration_quote": "於指定期間內完成登錄成功，即可享刷卡金回饋",
   "subs": [
    {
     "name": "活動一【全月活動】",
     "slots": [
      {
-      "start": "2026-11-26T15:00:00+08:00",
+      "start": "2026-12-28T11:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -4171,27 +3829,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/26 下午3:00開放登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html"
-      }
-     },
-     {
-      "start": "2026-11-26T16:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/26 下午4:00開始登錄",
+       "quote": "活動一於2026/12/28 上午11:00開放登錄。",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/26 下午3:00開放登錄",
-     "於2026/11/26 下午4:00開始登錄"
+     "活動一於2026/12/28 上午11:00開放登錄。"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -4202,10 +3846,10 @@
     "review": []
    },
    {
-    "name": "活動二【11.11 最強購物節】",
+    "name": "活動二【12.12 狂歡生日慶】",
     "slots": [
      {
-      "start": "2026-11-25T11:00:00+08:00",
+      "start": "2026-12-28T14:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -4213,27 +3857,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/25 上午11:00開始登錄",
-       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html"
-      }
-     },
-     {
-      "start": "2026-11-25T15:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "於2026/11/25 下午3:00開始登錄",
+       "quote": "活動二於2026/12/28 下午2:00開放登錄。",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/25 上午11:00開始登錄",
-     "於2026/11/25 下午3:00開始登錄"
+     "活動二於2026/12/28 下午2:00開放登錄。"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -4247,7 +3877,7 @@
     "name": "活動三【商城狂歡日】",
     "slots": [
      {
-      "start": "2026-11-26T15:00:00+08:00",
+      "start": "2026-12-28T16:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -4255,27 +3885,27 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/26 下午3:00開放登錄",
+       "quote": "活動三於2026/12/28 下午4:00開放登錄。",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/26 下午3:00開放登錄"
+     "活動三於2026/12/28 下午4:00開放登錄。"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 250,
-    "quota_quote": "（限250份）",
+    "quota": null,
+    "quota_quote": "",
     "review": []
    },
    {
     "name": "活動四【汽機車館活動】",
     "slots": [
      {
-      "start": "2026-11-26T16:00:00+08:00",
+      "start": "2026-12-28T16:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -4283,28 +3913,28 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/26下午4:00開始登錄",
+       "quote": "活動四於2026/12/28 下午4:00開放登錄。",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_06.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/26下午4:00開始登錄"
+     "活動四於2026/12/28 下午4:00開放登錄。"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 35,
-    "quota_quote": "（限35份）",
+    "quota": null,
+    "quota_quote": "",
     "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "fb0a89af15d534be",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "bfdf82b6ab3c51d7",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4325,7 +3955,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f75e5d9e73bec6ea",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4346,7 +3976,85 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "f79a986209783cfc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "dbs-eba57531ff",
+  "bank_id": "dbs",
+  "bank_name": "星展銀行",
+  "title": "VOLVO",
+  "aliases": [],
+  "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026volvo/index.html",
+  "period_start": "2026-12-01",
+  "period_end": "2027-01-31",
+  "summary": "星展卡愛護您的愛車！ 滿額最高享NT$1,200刷卡金",
+  "category": "優享分期0%利率 再享最高10%回饋！",
+  "registration": "required",
+  "registration_quote": "需於指定期間至「星展Card+ 信用卡數位服務」進行登錄，完成登錄後即可享有參加本活動之資格",
+  "subs": [
+   {
+    "name": "分期滿額禮",
+    "slots": [
+     {
+      "start": "2027-01-24T15:00:00+08:00",
+      "end": "2027-01-29T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "活動於2027/01/24 15:00~2027/01/29 23:59止登錄",
+       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026volvo/index.html"
+      }
+     }
+    ],
+    "rules": [
+     "活動於2027/01/24 15:00~2027/01/29 23:59止登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1500,
+    "quota_quote": "*限量1,500名",
+    "review": []
+   },
+   {
+    "name": "分期新戶專屬禮",
+    "slots": [
+     {
+      "start": "2027-01-24T15:00:00+08:00",
+      "end": "2027-01-29T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "活動於2027/01/24 15:00~2027/01/29 23:59止登錄",
+       "url": "https://www.dbs.com.tw/personal-zh/cards/offers/2026volvo/index.html"
+      }
+     }
+    ],
+    "rules": [
+     "活動於2027/01/24 15:00~2027/01/29 23:59止登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000,
+    "quota_quote": "限量1,000名",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
+  "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
+  "review": [],
+  "content_hash": "1ce0e18c7ab20602",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4356,18 +4064,18 @@
   "title": "taobao淘寶網",
   "aliases": [],
   "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_05.html",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "summary": "",
-  "category": "網購雙11狂歡購物節",
+  "category": "網購雙12星動購物節",
   "registration": "required",
-  "registration_quote": "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄:於2026/11/25 14:00開始登錄。",
+  "registration_quote": "刷卡金活動須至「星展Card+信用卡數位服務」進行登錄:於2026/12/29(二) 14:00開始登錄。",
   "subs": [
    {
     "name": "",
     "slots": [
      {
-      "start": "2026-11-25T14:00:00+08:00",
+      "start": "2026-12-29T14:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "explicit",
@@ -4375,28 +4083,28 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "於2026/11/25 14:00開始登錄",
+       "quote": "於2026/12/29(二) 14:00開始登錄。",
        "url": "https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_05.html"
       }
      }
     ],
     "rules": [
-     "於2026/11/25 14:00開始登錄"
+     "於2026/12/29(二) 14:00開始登錄。"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
     "quota": 500,
-    "quota_quote": "（限量500份）",
+    "quota_quote": "（限500名）",
     "review": []
    }
   ],
   "portal_url": "https://www.dbs.com.tw/personal-zh/digital-service/cardplus/deeplink/index.html?SERVICE_ID=camp_registration&source=pweb",
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
-  "content_hash": "960af7f4e9de2447",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "b05846ecdea44aef",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4417,7 +4125,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "adeb3f7bc7983a93",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4438,7 +4146,7 @@
   "portal_hint": "星展 Card+ App「活動登錄」（官網連結會導向 App）",
   "review": [],
   "content_hash": "a7c954355af0380a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4461,7 +4169,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "bf44b9a64cb0c98c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  }
 ]

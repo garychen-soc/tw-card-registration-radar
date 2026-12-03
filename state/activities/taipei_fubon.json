@@ -17,7 +17,28 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "31da61e882a8a6a1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "taipei_fubon-050c984031",
+  "bank_id": "taipei_fubon",
+  "bank_name": "台北富邦銀行",
+  "title": "2027搶先跟富邦飛",
+  "aliases": [],
+  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000335",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "【機票】滿$10,000折$700",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
+  "review": [],
+  "content_hash": "02d5f75a5bf79325",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -38,7 +59,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "f479b921ccc510b8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -59,7 +80,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e65de6ce2f27a860",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -80,7 +101,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "564d4820d37afbec",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -101,7 +122,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "a2144cc95aee586d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -122,7 +143,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "4f9f94c6f3f50bd4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -143,7 +164,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "0677df7b53105545",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -164,7 +185,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "a63f0630bf9c98a1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -185,7 +206,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "b49d9a1e8a4c3f93",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -206,7 +227,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "07718f5512aaf409",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -227,7 +248,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c8e67bacc0f0db1b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -248,7 +269,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "10e3fc8209e71c8e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -298,7 +319,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "6742623136b2c57a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -319,7 +340,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c80fe5edec348008",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -340,7 +361,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8dc5af570ba3b2c1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -360,19 +381,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-24T16:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月登錄2026/10/24 16:00起至2026/10/31 23:59，額滿為止。",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000039"
-      }
-     },
      {
       "start": "2026-11-24T16:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -418,7 +426,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "6f2ce691ec822079",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -439,7 +447,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "57065acd43016b8a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -459,19 +467,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-01T00:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 00:00~10/31 23:59",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000270"
-      }
-     },
      {
       "start": "2026-11-01T00:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -527,7 +522,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "88ef99a8c090d262",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -548,7 +543,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e07b17c586df81bb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -569,7 +564,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "bf2faa5f99ebed18",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -675,7 +670,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "514500e973c9e891",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -696,7 +691,28 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "ac0ecbd9bbea33de",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "taipei_fubon-24aa67c1c9",
+  "bank_id": "taipei_fubon",
+  "bank_name": "台北富邦銀行",
+  "title": "J卡LINE Pay優惠",
+  "aliases": [],
+  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000323",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-15",
+  "summary": "指定通路消費享5%回饋",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
+  "review": [],
+  "content_hash": "960d1940b3ebd1c5",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -746,7 +762,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "50b1fc119fb1e1b0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -767,7 +783,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "7a671dff8d1b8364",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -787,19 +803,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-22T16:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "每月22日下午16:00開放登錄至當月月底",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000183"
-      }
-     },
      {
       "start": "2026-11-22T16:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -849,7 +852,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "9c308c5b4d997521",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -870,7 +873,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "7b04db8c5a4037a1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -891,7 +894,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "ddc37b4000fc8546",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -912,7 +915,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "721aaeb0ab0f560f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -933,7 +936,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e1129634a5d4ff4f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -983,7 +986,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "3413b6c5e4cdfca6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1004,7 +1007,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "db92d52a425b5130",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1025,7 +1028,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "faede7d2dac57542",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1037,7 +1040,7 @@
   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000282",
   "period_start": "2026-01-01",
   "period_end": "2026-12-31",
-  "summary": "全卡友85折優惠",
+  "summary": "APP享6小時前機場接送預約",
   "category": "",
   "registration": "not_required",
   "registration_quote": "",
@@ -1045,8 +1048,31 @@
   "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
-  "content_hash": "fe0203c68d312675",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "350708e3dd3acf6b",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "taipei_fubon-3c2c520a39",
+  "bank_id": "taipei_fubon",
+  "bank_name": "台北富邦銀行",
+  "title": "myfone網路門市加碼",
+  "aliases": [],
+  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000326",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "Open Possible卡好好刷",
+  "category": "",
+  "registration": "required",
+  "registration_quote": "滿額登記抽iPhone Duo等大獎",
+  "subs": [],
+  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
+  "review": [
+   "需登錄但官方未寫登錄時點"
+  ],
+  "content_hash": "4b7694bf9d3c5100",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1067,7 +1093,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e3120de2d9070cc3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1088,7 +1114,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "d1ac15edafda84f5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1109,7 +1135,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "08bdf19e49a343e8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1130,7 +1156,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e6bf0aac363f21b7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1151,7 +1177,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "b11ca59aa7cb6f0b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1172,7 +1198,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "d6cb2a7204f5c774",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1193,7 +1219,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "655249825b7ed0e4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1214,7 +1240,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "db87ab65a8b5dbaa",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1320,7 +1346,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "04f27b7f89ed4fa4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1341,7 +1367,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "631f2f2dcb719ae1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1362,7 +1388,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e9c8eadca8ccd515",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1383,57 +1409,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e247f81b70462783",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-47b13c4b6e",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "【幸福長駐】保費滿額回饋",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000310",
-  "period_start": "2026-09-23",
-  "period_end": "2026-11-30",
-  "summary": "最高享3%回饋",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "若以富邦信用卡參加本活動，正卡持卡人需於指定期間內完成活動登錄方符合回饋資格",
-  "subs": [
-   {
-    "name": "",
-    "slots": [
-     {
-      "start": "2026-10-01T16:00:00+08:00",
-      "end": "2026-12-10T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登錄期間自2026/10/1 16:00~2026/12/10 23:59",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000310"
-      }
-     }
-    ],
-    "rules": [
-     "登錄期間自2026/10/1 16:00~2026/12/10 23:59"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "78caef93a79be04c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1454,7 +1430,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e2466e66de7e989a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1475,7 +1451,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "65c129c04f9a2b1b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1496,7 +1472,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "221daa894e2eb14d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1517,7 +1493,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "f79bc6997fb8d521",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1538,7 +1514,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "f0f6514ce19265c6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1559,7 +1535,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "7cbafa0ce009eeb4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1580,169 +1556,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "0a088f573cc90f92",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-4f323fe798",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "momo卡11月店內活動",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000318",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "雙11滿額最高送12,111",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "本活動需於Fubon+台北富邦行動銀行App登錄活動",
-  "subs": [
-   {
-    "name": "【雙11暖身加碼】",
-    "slots": [
-     {
-      "start": "2026-11-18T15:00:00+08:00",
-      "end": "2026-11-30T23:00:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:自2026/11/18 15點起，至2026/11/30 23時止，登錄額滿即截止。",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000318"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:自2026/11/18 15點起，至2026/11/30 23時止，登錄額滿即截止。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 2200,
-    "quota_quote": "登錄名額2,200名",
-    "review": []
-   },
-   {
-    "name": "【雙11正檔加碼】",
-    "slots": [
-     {
-      "start": "2026-11-19T15:00:00+08:00",
-      "end": "2026-11-30T23:00:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:自2026/11/19 15點起，至2026/11/30 23時止，登錄額滿即截止。",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000318"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:自2026/11/19 15點起，至2026/11/30 23時止，登錄額滿即截止。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1600,
-    "quota_quote": "登錄名額1,600名",
-    "review": []
-   },
-   {
-    "name": "【雙11卡友日加碼】",
-    "slots": [
-     {
-      "start": "2026-11-16T15:00:00+08:00",
-      "end": "2026-11-30T23:00:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:自2026/11/16 15點起，至2026/11/30 23時止，登錄額滿即截止。",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000318"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:自2026/11/16 15點起，至2026/11/30 23時止，登錄額滿即截止。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "登錄名額1,000名，2026/11/16",
-    "review": []
-   },
-   {
-    "name": "【雙11組隊加碼】",
-    "slots": [
-     {
-      "start": "2026-11-17T15:00:00+08:00",
-      "end": "2026-11-30T23:00:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:自2026/11/17 15點起，至2026/11/30 23時止，登錄額滿即截止。",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000318"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:自2026/11/17 15點起，至2026/11/30 23時止，登錄額滿即截止。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "登錄名額1,000名，2026/11/17",
-    "review": []
-   },
-   {
-    "name": "【全月分期送】",
-    "slots": [
-     {
-      "start": "2026-11-24T15:00:00+08:00",
-      "end": "2026-11-30T23:00:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:自2026/11/24 15點起，至2026/11/30 23時止，登錄額滿即截止。",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000318"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:自2026/11/24 15點起，至2026/11/30 23時止，登錄額滿即截止。"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1700,
-    "quota_quote": "登錄名額1,700名",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "fe7de0bfd497b7d2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1763,7 +1577,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "607819f0317a057e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1784,28 +1598,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "17c3192bed6b0df8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-539a0802da",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "肯德基 精選限定62折起",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000182",
-  "period_start": "2026-07-07",
-  "period_end": "2026-11-30",
-  "summary": "富邦卡專屬優惠券 指定商品享優惠",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "dfeed809dea4d101",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1845,7 +1638,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "a5c9582097425d28",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1866,7 +1659,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "da5d4bb562b59dd3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1887,7 +1680,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "908bafd4a03f2046",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1908,7 +1701,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "821ec583ee01f089",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -1958,57 +1751,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "55126079f85443fd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-58021e8b9d",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "myfone網路及門市加碼",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000095",
-  "period_start": "2026-09-01",
-  "period_end": "2026-11-30",
-  "summary": "買新手機就是要刷OP卡!",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "單筆滿萬加碼享500元刷卡金(需登錄，限量回饋400名)",
-  "subs": [
-   {
-    "name": "活動❷加碼500元刷卡金",
-    "slots": [
-     {
-      "start": "2026-11-01T14:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "活動❷登錄期間:2026/11/1 14:00起至2026/11/30 23:59止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000095"
-      }
-     }
-    ],
-    "rules": [
-     "活動❷登錄期間:2026/11/1 14:00起至2026/11/30 23:59止"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 400,
-    "quota_quote": "回饋名額上限400名",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "1d3a7e5733061a73",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2029,7 +1772,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "2b04b3e018daa5a3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2050,7 +1793,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "0c206823a1ad0344",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2100,7 +1843,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e63a0a63c50053f8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2121,7 +1864,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "1a539a4543f1ec2f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2142,7 +1885,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "81d34d158759617a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2163,57 +1906,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "7dd109adc162a294",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-5c9b1497d5",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "JCB卡繳納地價稅享刷卡金",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000100",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "享一次付清0.6%，分期付款1.2%",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "享刷卡金回饋(需登錄)",
-  "subs": [
-   {
-    "name": "",
-    "slots": [
-     {
-      "start": "2026-11-25T14:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "本活動登錄時間:2026/11/25 14:00~11/30 23:59止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=E000100"
-      }
-     }
-    ],
-    "rules": [
-     "本活動登錄時間:2026/11/25 14:00~11/30 23:59止"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "retroactive_ok",
-    "order_quote": "於活動期間2026/11/1~11/30，以本行JCB卡刷卡繳納地價稅(以消費日為準)，並完成活動登錄，始符合參加資格",
-    "quota": 5000,
-    "quota_quote": "限量5,000名，額滿為止",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "06c6f68ac5de7fef",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2234,7 +1927,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "ed99e15c7a93abf9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2255,7 +1948,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "5c66ac9520bb0a39",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2276,7 +1969,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c62f64fbdc538f99",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2296,19 +1989,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-19T16:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月:2026/10/19 16:00起至2026/10/31 23:59止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000306"
-      }
-     },
      {
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -2361,7 +2041,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "f62f6caa3c359dbf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2382,7 +2062,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "4931c95eb155a561",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2403,7 +2083,28 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "499fdfcc46385e8c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "taipei_fubon-6599c271c2",
+  "bank_id": "taipei_fubon",
+  "bank_name": "台北富邦銀行",
+  "title": "12月統一超商現折活動",
+  "aliases": [],
+  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=F000005",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-06",
+  "summary": "持富邦信用卡消費即享滿額現折優惠",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
+  "review": [],
+  "content_hash": "8f2d4e83fa7191bd",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2424,7 +2125,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8b9bd0dff97bcb0b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2445,7 +2146,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8471b68f06865a7f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2466,7 +2167,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "ca8dfdac444c2e0b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2487,7 +2188,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "91e097143ea412a0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2508,7 +2209,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8751f0ce769172d3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2529,7 +2230,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e21934726b962bb0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2550,7 +2251,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "1775b082f3bb27a0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2571,7 +2272,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "ac89f2e9120a7fdb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2592,7 +2293,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8d900da4065175ec",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2698,7 +2399,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "7fb1e088ab88b6bf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2719,7 +2420,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "76a67a2f4c1922c6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2740,7 +2441,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "03243612366db482",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2761,7 +2462,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "828c1a46626f5013",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2782,7 +2483,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "9585f33d74362526",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2803,7 +2504,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "402abf492cdca082",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2824,7 +2525,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "72c8bedd953c60db",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2845,7 +2546,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "a50a5d325cf0312b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2866,7 +2567,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c562d6bb226806b0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2916,7 +2617,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "1247484bece9e473",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2937,7 +2638,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "53e9f7aa9a7e1a47",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2958,7 +2659,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "f1e5a238df34b846",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -2979,7 +2680,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "175bfc5756586cf5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3017,7 +2718,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "25afeb80cf04a589",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3038,7 +2739,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c9045e7fa5423929",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3059,7 +2760,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "d2e5e0b5698c31c7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3080,7 +2781,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "479f7837a82fc3b3",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3100,19 +2801,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-18T16:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/18 16:00起至2026/10/31 23:59止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000305"
-      }
-     },
      {
       "start": "2026-11-18T16:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -3164,7 +2852,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "5727043fde395ed9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3185,7 +2873,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "70b8b24986ceb697",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3206,7 +2894,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "fac03817b6d52a10",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3227,7 +2915,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "5b88f01e9c80c3c6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3248,7 +2936,28 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "595028daa9d88017",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
+  "stale": false
+ },
+ {
+  "id": "taipei_fubon-96c4b01db7",
+  "bank_id": "taipei_fubon",
+  "bank_name": "台北富邦銀行",
+  "title": "Honda分期送好禮",
+  "aliases": [],
+  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325",
+  "period_start": "2026-12-01",
+  "period_end": "2027-02-20",
+  "summary": "保養維修分期滿額送好禮",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
+  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
+  "review": [],
+  "content_hash": "bcfc55e2a7585bf0",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3269,7 +2978,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "0853b85148178730",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3290,7 +2999,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "77ed9f80c6990297",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3343,7 +3052,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "54ab4e1f05e20ebb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3364,7 +3073,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "2f3537429af5e975",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3384,19 +3093,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-20T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000313"
-      }
-     },
      {
       "start": "2026-11-20T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -3442,7 +3138,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "db008aec7666e48e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3454,7 +3150,7 @@
   "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322",
   "period_start": "2026-11-17",
   "period_end": "2026-12-31",
-  "summary": "限時辦mo卡享店內最高10%",
+  "summary": "限時辦mo卡享店內消費最高10%",
   "category": "",
   "registration": "required",
   "registration_quote": "本活動需於Fubon+台北富邦行動銀行App登錄活動",
@@ -3462,19 +3158,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-11-17T15:00:00+08:00",
-      "end": "2027-01-10T23:00:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/17 15點起，2027/1/10 23點登錄截止，登錄名額無上限",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000322"
-      }
-     },
      {
       "start": "2026-11-17T15:00:00+08:00",
       "end": "2027-01-10T23:59:00+08:00",
@@ -3490,7 +3173,6 @@
      }
     ],
     "rules": [
-     "2026/11/17 15點起，2027/1/10 23點登錄截止，登錄名額無上限",
      "登記時間自2026/11/17 15:00起，至2027/1/10 23:59止，無名額上限。"
     ],
     "reregister": "unknown",
@@ -3505,8 +3187,8 @@
   "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
-  "content_hash": "3ec7a4874a98dd60",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "8d7874193ccda4ea",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3527,7 +3209,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "47d7231c56da9ddd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3548,7 +3230,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "31a33387456c9946",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3569,7 +3251,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "b50b2bd01e3ac288",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3590,7 +3272,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "2a9478f6e82f5d14",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3611,7 +3293,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "735d8a1f58d4b48a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3632,7 +3314,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "27477fa8819b8181",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3653,7 +3335,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "dfead91a65624f95",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3674,7 +3356,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c758bf9aacc97596",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3695,7 +3377,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "1a060fa9bc46eafd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3716,7 +3398,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "adfdc6ebe7f1b00e",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3737,7 +3419,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "b403fc6012591593",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3758,7 +3440,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "b4f7bf43ffff25d6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3779,7 +3461,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "487fa6cddcd0be02",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3800,7 +3482,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e9ec4003f9776f57",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3821,7 +3503,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c3ade0d14613299f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3842,7 +3524,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "1dbfc43c075791c5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3863,7 +3545,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "324c16bc973a5572",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3884,28 +3566,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "3c2162de08f52ac0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-b30f35f54f",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "必勝客 超值優惠38折起",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000184",
-  "period_start": "2026-07-01",
-  "period_end": "2026-11-30",
-  "summary": "富邦卡專屬優惠券 指定商品享優惠",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "9a0183f00df35e30",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3926,7 +3587,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "db41a5fc95f61ff6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3947,7 +3608,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "6c396d1e3dd32669",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3968,7 +3629,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8c5e2ab7a56eaa99",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -3989,7 +3650,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "7033955591965db7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4010,7 +3671,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "620010e1b654120b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4031,7 +3692,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "8d1ea56843df9c37",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4067,7 +3728,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "a4747a42e17427d5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4088,7 +3749,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "96a766b6d3fb06ff",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4109,7 +3770,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "822f788568297a75",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4130,7 +3791,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "3beee10b24e55aac",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4151,7 +3812,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e917d11f1fa19bfa",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4172,7 +3833,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "efb05c09734337c0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4193,7 +3854,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "612dd59f331a4837",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4214,7 +3875,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c96aa701c9bf6b0d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4235,7 +3896,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "2bcf56cf541d25f9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4256,7 +3917,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "946673c45a48dc37",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4277,7 +3938,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "204d9066c024824c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4327,7 +3988,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c7d1f71f9715c5ca",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4348,7 +4009,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "e886e46c450030cf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4368,19 +4029,6 @@
    {
     "name": "【活動一】",
     "slots": [
-     {
-      "start": "2026-10-20T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312"
-      }
-     },
      {
       "start": "2026-11-20T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -4424,19 +4072,6 @@
    {
     "name": "【活動二】",
     "slots": [
-     {
-      "start": "2026-10-20T14:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "第一波登錄時間2026/10/20 14:00起至2026/10/31 23:59，額滿為止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000312"
-      }
-     },
      {
       "start": "2026-11-20T14:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -4482,7 +4117,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "166966804693ef3f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4503,7 +4138,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "4753686e58735b0d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4524,7 +4159,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "cbf46859f4a05604",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4545,7 +4180,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "76a0c411b346bde5",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4582,7 +4217,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "d130c89284298ffd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4603,7 +4238,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "b1a59970abbe3ab8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4624,7 +4259,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "4798dbaa332110a6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4644,19 +4279,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-20T16:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "10月:2026/10/20 16:00起至2026/10/31 23:59(限量20,000名)",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000307"
-      }
-     },
      {
       "start": "2026-11-20T16:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -4708,7 +4330,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "3c7148fa6796495d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4729,7 +4351,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "9bee7993ce9ffcf7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4750,58 +4372,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "638b2dbbb81f7de6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-e9d180e220",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "購新機分期滿額回饋",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000296",
-  "period_start": "2026-09-01",
-  "period_end": "2026-11-30",
-  "summary": "指定電信通訊滿額最高送3000元",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "本活動須登錄並消費達檻方符合活動回饋資格",
-  "subs": [
-   {
-    "name": "",
-    "slots": [
-     {
-      "start": "2026-11-25T14:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "第二波登錄時間: 2026/11/25 14:00起至2026/11/30 23:59，額滿為止",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000296"
-      }
-     }
-    ],
-    "rules": [
-     "第一波登錄時間: 2026/10/21 14:00起至2026/10/25 23:59，額滿為止",
-     "第二波登錄時間: 2026/11/25 14:00起至2026/11/30 23:59，額滿為止"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "8a71480ef4ded7a0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4822,57 +4393,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "003a1a1565ef6888",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "taipei_fubon-eb21352929",
-  "bank_id": "taipei_fubon",
-  "bank_name": "台北富邦銀行",
-  "title": "3C家電滿額回饋",
-  "aliases": [],
-  "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000316",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "summary": "指定3C家電分期滿額最高送4000元",
-  "category": "",
-  "registration": "required",
-  "registration_quote": "未完成登錄者，則視同放棄參加資格",
-  "subs": [
-   {
-    "name": "",
-    "slots": [
-     {
-      "start": "2026-11-24T14:00:00+08:00",
-      "end": "2026-11-26T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登錄時間: 2026/11/24 14:00起至2026/11/26 23:59",
-       "url": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000316"
-      }
-     }
-    ],
-    "rules": [
-     "登錄時間: 2026/11/24 14:00起至2026/11/26 23:59"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html",
-  "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
-  "review": [],
-  "content_hash": "c7ca5334f626aa64",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4978,7 +4499,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "a99530702f513157",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -4999,7 +4520,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "a68106e246cb5f70",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5020,7 +4541,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "35efe67e742971bd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5041,7 +4562,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "f52617fdb4ed2af6",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5062,7 +4583,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "332bb63d3e4c43dc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5083,7 +4604,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "bf4e5f3d9c342913",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5104,7 +4625,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "789627c676e00e41",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5125,7 +4646,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "c9f6f798a5b0ede2",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5161,7 +4682,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "2f01854c0a4bfbc0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  },
  {
@@ -5182,7 +4703,7 @@
   "portal_hint": "台北富邦信用卡網路會員活動登錄頁；部分活動另指定於 Fubon+ App 登錄",
   "review": [],
   "content_hash": "9034de5be6ee9445",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-03T09:03:27+08:00",
   "stale": false
  }
 ]
