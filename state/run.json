@@ -1,30 +1,28 @@
 {
- "observed_at": "2026-12-03T09:03:27+08:00",
- "llm_calls": 120,
+ "observed_at": "2026-12-04T08:20:08+08:00",
+ "llm_calls": 6,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 120,
-  "input_tokens": 240,
-  "output_tokens": 130411,
-  "cache_creation_tokens": 984891,
-  "cache_read_tokens": 264438,
-  "total_tokens": 1379980,
-  "cost_usd": 5.297,
-  "llm_seconds": 1051.1
+  "calls": 6,
+  "input_tokens": 12,
+  "output_tokens": 8736,
+  "cache_creation_tokens": 53219,
+  "cache_read_tokens": 11205,
+  "total_tokens": 73172,
+  "cost_usd": 0.3025,
+  "llm_seconds": 73.9
  },
  "publishable": true,
- "messages": [
-  "LLM 待抽取 122 筆，超出本輪額度 120，其餘下輪處理"
- ],
+ "messages": [],
  "sources": [
   {
    "bank_id": "cathay",
    "bank_name": "國泰世華",
    "status": "ok",
    "entry_url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
-   "stubs": 139,
-   "activities": 135,
+   "stubs": 138,
+   "activities": 134,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -46,7 +44,7 @@
    "status": "ok",
    "entry_url": "https://www.ctbcbank.com/web/content/twrbo/setting/offerdata.offerdatalist.json",
    "stubs": 131,
-   "activities": 75,
+   "activities": 74,
    "detail_failures": 11,
    "message": "11 頁明細讀不到，這些活動未收錄",
    "carried": 0
@@ -78,8 +76,8 @@
    "bank_name": "第一銀行",
    "status": "ok",
    "entry_url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
-   "stubs": 179,
-   "activities": 176,
+   "stubs": 177,
+   "activities": 174,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -100,8 +98,8 @@
    "bank_name": "凱基銀行",
    "status": "ok",
    "entry_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
-   "stubs": 48,
-   "activities": 45,
+   "stubs": 47,
+   "activities": 44,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -156,7 +154,7 @@
    "status": "ok",
    "entry_url": "https://www.sunnybank.com.tw/net/Main/Page/6?onews=1",
    "stubs": 50,
-   "activities": 50,
+   "activities": 49,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -166,8 +164,8 @@
    "bank_name": "台北富邦銀行",
    "status": "ok",
    "entry_url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
-   "stubs": 174,
-   "activities": 171,
+   "stubs": 173,
+   "activities": 170,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -177,8 +175,8 @@
    "bank_name": "台新銀行",
    "status": "ok",
    "entry_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
-   "stubs": 209,
-   "activities": 207,
+   "stubs": 216,
+   "activities": 214,
    "detail_failures": 0,
    "message": "",
    "carried": 0

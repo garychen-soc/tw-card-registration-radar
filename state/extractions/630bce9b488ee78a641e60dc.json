@@ -1,0 +1,220 @@
+{
+ "key": "630bce9b488ee78a641e60dc",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-04T00:27:01+00:00",
+ "title": "12.12狂歡生日慶",
+ "duration_ms": 18670,
+ "cost_usd": 0.05162219999999999,
+ "usage": {
+  "input": 2,
+  "output": 2721,
+  "cache_creation": 5990,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "聯邦銀行信用卡持卡人且於指定期間完成登錄者"
+  },
+  "subs": [
+   {
+    "name": "12/12",
+    "rules": [
+     {
+      "quote": "11/26 00:00",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 11,
+       "day": 26,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "12/1-12/12",
+    "rules": [
+     {
+      "quote": "12/15下午3點至12/21",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 15,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 21,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "12/1-12/31",
+    "rules": [
+     {
+      "quote": "12/17下午3點至12/23",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 17,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 23,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "12/23下午3點至12/29",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 23,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 12,
+       "day": 29,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "12/18-12/25",
+    "rules": [
+     {
+      "quote": "12/29下午3點至1/4",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 29,
+       "hour": 15,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": 1,
+       "day": 4,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 1000,
+     "quote": "1,000名"
+    }
+   }
+  ]
+ }
+}
