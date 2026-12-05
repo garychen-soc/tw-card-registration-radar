@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-04T08:20:08+08:00",
- "llm_calls": 6,
+ "observed_at": "2026-12-05T08:20:05+08:00",
+ "llm_calls": 5,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 6,
-  "input_tokens": 12,
-  "output_tokens": 8736,
-  "cache_creation_tokens": 53219,
-  "cache_read_tokens": 11205,
-  "total_tokens": 73172,
-  "cost_usd": 0.3025,
-  "llm_seconds": 73.9
+  "calls": 5,
+  "input_tokens": 10,
+  "output_tokens": 3299,
+  "cache_creation_tokens": 42970,
+  "cache_read_tokens": 8964,
+  "total_tokens": 55243,
+  "cost_usd": 0.2067,
+  "llm_seconds": 36.5
  },
  "publishable": true,
  "messages": [],
@@ -65,8 +65,8 @@
    "bank_name": "玉山銀行",
    "status": "ok",
    "entry_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-   "stubs": 161,
-   "activities": 159,
+   "stubs": 162,
+   "activities": 160,
    "detail_failures": 1,
    "message": "1 頁明細讀不到，這些活動未收錄",
    "carried": 0
