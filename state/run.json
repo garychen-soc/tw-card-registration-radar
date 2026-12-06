@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-05T08:20:05+08:00",
- "llm_calls": 5,
+ "observed_at": "2026-12-06T08:20:08+08:00",
+ "llm_calls": 0,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 5,
-  "input_tokens": 10,
-  "output_tokens": 3299,
-  "cache_creation_tokens": 42970,
-  "cache_read_tokens": 8964,
-  "total_tokens": 55243,
-  "cost_usd": 0.2067,
-  "llm_seconds": 36.5
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cache_creation_tokens": 0,
+  "cache_read_tokens": 0,
+  "total_tokens": 0,
+  "cost_usd": 0.0,
+  "llm_seconds": 0.0
  },
  "publishable": true,
  "messages": [],
@@ -186,8 +186,8 @@
    "bank_name": "台中銀行",
    "status": "ok",
    "entry_url": "https://www.tcbbank.com.tw/creditcard/J_01.html",
-   "stubs": 27,
-   "activities": 27,
+   "stubs": 26,
+   "activities": 26,
    "detail_failures": 0,
    "message": "",
    "carried": 0
