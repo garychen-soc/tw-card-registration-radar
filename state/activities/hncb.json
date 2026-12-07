@@ -18,7 +18,7 @@
   "review": [],
   "content_hash": "acd3f77d67295922",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-332fb05d21",
@@ -39,7 +39,7 @@
   "review": [],
   "content_hash": "3af4d034420c7af6",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-4b3c28284a",
@@ -77,7 +77,7 @@
   "review": [],
   "content_hash": "de2887ebfa0c75e1",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-60f445208b",
@@ -159,7 +159,7 @@
   "review": [],
   "content_hash": "5dd3ca9c3e9459aa",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-61eb049929",
@@ -180,7 +180,7 @@
   "review": [],
   "content_hash": "b3b72f4abe012dc6",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-7698bb444e",
@@ -216,7 +216,7 @@
   ],
   "content_hash": "d1694bdcecdac024",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-f437ece335",
@@ -252,7 +252,7 @@
   ],
   "content_hash": "51730616947fb9c8",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "hncb-f5bdd1ef03",
@@ -273,6 +273,6 @@
   "review": [],
   "content_hash": "7d6d4d63b1a6732d",
   "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": false
+  "stale": true
  }
 ]

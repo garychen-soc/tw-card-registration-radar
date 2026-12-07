@@ -1,0 +1,22 @@
+{
+ "key": "d75b6e42bbf324eafc174d37",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-07T01:21:21+00:00",
+ "title": "燦坤加碼現折",
+ "duration_ms": 3738,
+ "cost_usd": 0.027954,
+ "usage": {
+  "input": 2,
+  "output": 225,
+  "cache_creation": 6425,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "subs": []
+ }
+}

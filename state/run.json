@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-06T08:20:08+08:00",
- "llm_calls": 0,
+ "observed_at": "2026-12-07T08:36:42+08:00",
+ "llm_calls": 2,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cache_creation_tokens": 0,
+  "calls": 2,
+  "input_tokens": 4,
+  "output_tokens": 729,
+  "cache_creation_tokens": 16307,
   "cache_read_tokens": 0,
-  "total_tokens": 0,
-  "cost_usd": 0.0,
-  "llm_seconds": 0.0
+  "total_tokens": 17040,
+  "cost_usd": 0.0725,
+  "llm_seconds": 8.9
  },
  "publishable": true,
  "messages": [],
@@ -19,57 +19,57 @@
   {
    "bank_id": "cathay",
    "bank_name": "國泰世華",
-   "status": "ok",
+   "status": "partial",
    "entry_url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
-   "stubs": 138,
-   "activities": 134,
-   "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "stubs": 137,
+   "activities": 133,
+   "detail_failures": 2,
+   "message": "2 頁明細讀不到，這些活動未收錄；沿用上一輪 2 筆（本輪讀取不完整）",
+   "carried": 2
   },
   {
    "bank_id": "chb",
    "bank_name": "彰化銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.bankchb.com/frontend/bonusDetail.jsp?id=3657",
-   "stubs": 64,
+   "stubs": 0,
    "activities": 63,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "FetchFailed: 抓取失敗 https://www.bankchb.com/frontend/bonusDetail.jsp?id=3646：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 63
   },
   {
    "bank_id": "ctbc",
    "bank_name": "中國信託",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.ctbcbank.com/web/content/twrbo/setting/offerdata.offerdatalist.json",
-   "stubs": 131,
+   "stubs": 0,
    "activities": 74,
-   "detail_failures": 11,
-   "message": "11 頁明細讀不到，這些活動未收錄",
-   "carried": 0
+   "detail_failures": 0,
+   "message": "FetchFailed: 抓取失敗 https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_fashion.html：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 74
   },
   {
    "bank_id": "dbs",
    "bank_name": "星展銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.dbs.com.tw/personal-zh/cards/cards-offers/default.page",
-   "stubs": 135,
+   "stubs": 0,
    "activities": 74,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "FetchFailed: 抓取失敗 https://www.dbs.com.tw/personal-zh/cards/cards-offers/default.page：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 74
   },
   {
    "bank_id": "esun",
    "bank_name": "玉山銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-   "stubs": 162,
+   "stubs": 0,
    "activities": 160,
-   "detail_failures": 1,
-   "message": "1 頁明細讀不到，這些活動未收錄",
-   "carried": 0
+   "detail_failures": 0,
+   "message": "FetchFailed: 抓取失敗 https://www.esunbank.com/api/client/CreditCardDiscount/DiscountSearchResult?sc_lang=zh-TW：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 160
   },
   {
    "bank_id": "first",
@@ -77,7 +77,7 @@
    "status": "ok",
    "entry_url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
    "stubs": 177,
-   "activities": 174,
+   "activities": 175,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -85,46 +85,46 @@
   {
    "bank_id": "hncb",
    "bank_name": "華南銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.hncb.com.tw/wps/portal/HNCB/card/?1dmy&urile=wcm%3apath%3a/wps/wcm/connect/hncb_v2/site_map/hncb/per_finance/service/public_item/best_offer",
-   "stubs": 14,
+   "stubs": 0,
    "activities": 8,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "FetchFailed: 抓取失敗 https://www.hncb.com.tw/wps/portal/HNCB/card/?1dmy&urile=wcm%3apath%3a/wps/wcm/connect/hncb_v2/site_map/hncb/per_finance/service/public_item/best_offer：[Errno 8] nodename nor servnam",
+   "carried": 8
   },
   {
    "bank_id": "kgi",
    "bank_name": "凱基銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign",
-   "stubs": 47,
+   "stubs": 0,
    "activities": 44,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "FetchFailed: 抓取失敗 https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 44
   },
   {
    "bank_id": "mega",
    "bank_name": "兆豐銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-   "stubs": 239,
+   "stubs": 0,
    "activities": 234,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "FetchFailed: 抓取失敗 https://www.megabank.com.tw/api/client/DiscountOverview/GetDiscount?sc_lang=zh-TW&sc_site=bank-zh-tw&dic_lang=zh-TW：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 234
   },
   {
    "bank_id": "obank",
    "bank_name": "王道銀行",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://www.o-bank.com/retail/event/event-compaign",
-   "stubs": 15,
+   "stubs": 0,
    "activities": 15,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0
+   "message": "FetchFailed: 抓取失敗 https://www.o-bank.com/retail/event/event-compaign：[Errno 8] nodename nor servname provided, or not known（已重試 3 次）",
+   "carried": 15
   },
   {
    "bank_id": "scsb",
@@ -164,8 +164,8 @@
    "bank_name": "台北富邦銀行",
    "status": "ok",
    "entry_url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
-   "stubs": 173,
-   "activities": 170,
+   "stubs": 168,
+   "activities": 165,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -197,8 +197,8 @@
    "bank_name": "聯邦銀行",
    "status": "ok",
    "entry_url": "https://card.ubot.com.tw/CardActivity",
-   "stubs": 93,
-   "activities": 90,
+   "stubs": 92,
+   "activities": 89,
    "detail_failures": 0,
    "message": "",
    "carried": 0
