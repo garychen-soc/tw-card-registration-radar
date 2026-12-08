@@ -61,8 +61,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "396982fbd4a92660",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-15d18b69cf",
@@ -112,8 +112,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6777ba22b0e2f36b",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-29d5235842",
@@ -177,22 +177,22 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b57e013f1e94b40d",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-34b17cd051",
   "bank_id": "obank",
   "bank_name": "王道銀行",
-  "title": "iPASS MONEY綁王道卡消費，樂享5%回饋(11月份活動已於11/09額滿)",
+  "title": "iPASS MONEY綁王道卡消費，樂享5%回饋(12月份活動已於12/07額滿)",
   "aliases": [],
   "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261231_3",
   "period_start": "2026-08-01",
   "period_end": "2026-12-31",
-  "summary": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告。 (11",
+  "summary": "活動期間 : 2026/08/01~2026/12/31 活動對象 : 本行簽帳金融卡持卡人 活動內容 : 活動期間使用iPASS MONEY綁王道銀行簽帳金融卡刷卡一般消費，享一卡通綠點額外加碼5%回饋，每人每月回饋上限100點，活動名額每月限量1,000名，依消費優先順序計算，額滿將提前於王道銀行官網公告。 (12",
   "category": "",
   "registration": "required",
-  "registration_quote": "須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，導致入點失敗，視為放棄獲點資格。",
+  "registration_quote": "須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點",
   "subs": [
    {
     "name": "",
@@ -204,17 +204,17 @@
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "活動名額每月限量1,000名",
+    "quota": null,
+    "quota_quote": "",
     "review": []
    }
   ],
   "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
-  "content_hash": "8cdeb68634f5b477",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "content_hash": "b01a205a699529b6",
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-3db18448ee",
@@ -278,8 +278,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c4701cfe89e38427",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-41393e5342",
@@ -299,8 +299,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "23e888a760076dfd",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-43c6d7985b",
@@ -320,8 +320,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "84b4aac930d2df7b",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-4f2a5f9b74",
@@ -385,8 +385,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "356e20889c80f1f3",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-5fb994aecd",
@@ -406,8 +406,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c1dcfccdaca8823c",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-60451a3b20",
@@ -427,8 +427,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "34b1cd11b849bfed",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-8956f1dacb",
@@ -492,8 +492,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "7a4a2d3b21df1d2b",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-c197ecb5a5",
@@ -513,8 +513,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "0dcc3f29c933554e",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-ef6e62e91f",
@@ -578,8 +578,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b78227d38edb8ab7",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-f988c394e1",
@@ -599,8 +599,8 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "241eb4225661d665",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "obank-fec677072d",
@@ -620,7 +620,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6d3b255b387e9cad",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  }
 ]

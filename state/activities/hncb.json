@@ -17,8 +17,8 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "acd3f77d67295922",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-332fb05d21",
@@ -38,8 +38,8 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "3af4d034420c7af6",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-4b3c28284a",
@@ -76,8 +76,8 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "de2887ebfa0c75e1",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-60f445208b",
@@ -158,8 +158,8 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "5dd3ca9c3e9459aa",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-61eb049929",
@@ -179,8 +179,8 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "b3b72f4abe012dc6",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-7698bb444e",
@@ -215,8 +215,8 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "d1694bdcecdac024",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-f437ece335",
@@ -251,8 +251,8 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "51730616947fb9c8",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  },
  {
   "id": "hncb-f5bdd1ef03",
@@ -272,7 +272,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "7d6d4d63b1a6732d",
-  "observed_at": "2026-12-06T08:20:08+08:00",
-  "stale": true
+  "observed_at": "2026-12-08T08:20:07+08:00",
+  "stale": false
  }
 ]

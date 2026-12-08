@@ -1,0 +1,55 @@
+{
+ "key": "f40f254b5c6b848c60d56945",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-08T00:28:28+00:00",
+ "title": "iPASS MONEY綁王道卡消費，樂享5%回饋(12月份活動已於12/07額滿)",
+ "duration_ms": 8063,
+ "cost_usd": 0.044558,
+ "usage": {
+  "input": 2,
+  "output": 861,
+  "cache_creation": 8986,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "請至遲於消費當月底點此同意加入一卡通綠點計畫",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": true
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
