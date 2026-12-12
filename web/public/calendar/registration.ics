@@ -1262,7 +1262,7 @@ UID:dbs-968e41dd60-0-20261201T030000Z@tw-card-registration-radar
 DTSTAMP:20261212T002002Z
 DTSTART:20261201T030000Z
 DURATION:PT15M
-SUMMARY:登錄｜星展銀行｜飛行世界之極卡友限定
+SUMMARY:登錄｜星展銀行｜飛行世界之極卡限定活動
 DESCRIPTION:原文：【12月活動】2026/12/1 11:00 起至2026/12/31 23:5
  9\n截止：2026-12-31 23:59\n活動頁：https://www.dbs.com.tw/personal-
  zh/cards/offers/travel_world_elite_epp/index.html\n登錄：https://www.db
@@ -1273,7 +1273,7 @@ URL:https://www.dbs.com.tw/personal-zh/cards/offers/travel_world_elite_epp/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10M
-DESCRIPTION:即將開放登錄：飛行世界之極卡友限定
+DESCRIPTION:即將開放登錄：飛行世界之極卡限定活動
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2354,7 +2354,7 @@ DTSTAMP:20261212T002002Z
 DTSTART:20261215T070000Z
 DURATION:PT15M
 SUMMARY:登錄｜星展銀行｜樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜分期新戶專屬禮
+ 利率 最高5%回饋！｜分期新戶專屬禮
 DESCRIPTION:原文：【11月活動】2026/12/15 15:00 起至2026/12/25 23:
  59\n截止：2026-12-25 23:59\n名額：1000\n活動頁：https://www.dbs.
  com.tw/personal-zh/cards/offers/epp-selective/index.html\n登錄：https:/
@@ -2366,7 +2366,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10M
 DESCRIPTION:即將開放登錄：樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜分期新戶專屬禮
+ 利率 最高5%回饋！｜分期新戶專屬禮
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2375,7 +2375,7 @@ DTSTAMP:20261212T002002Z
 DTSTART:20261215T070000Z
 DURATION:PT15M
 SUMMARY:登錄｜星展銀行｜樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜每月分期滿額禮
+ 利率 最高5%回饋！｜每月分期滿額禮
 DESCRIPTION:原文：【11月活動】2026/12/15 15:00 起至2026/12/25 23:
  59\n截止：2026-12-25 23:59\n活動頁：https://www.dbs.com.tw/personal
  -zh/cards/offers/epp-selective/index.html\n登錄：https://www.dbs.com.tw
@@ -2387,7 +2387,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10M
 DESCRIPTION:即將開放登錄：樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜每月分期滿額禮
+ 利率 最高5%回饋！｜每月分期滿額禮
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2396,7 +2396,7 @@ DTSTAMP:20261212T002002Z
 DTSTART:20261215T070000Z
 DURATION:PT15M
 SUMMARY:登錄｜星展銀行｜樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜星驚喜 · 加碼活動
+ 利率 最高5%回饋！｜星驚喜 · 加碼活動
 DESCRIPTION:原文：【11月活動】2026/12/15 15:00 起至2026/12/25 23:
  59\n截止：2026-12-25 23:59\n活動頁：https://www.dbs.com.tw/personal
  -zh/cards/offers/epp-selective/index.html\n登錄：https://www.dbs.com.tw
@@ -2408,7 +2408,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10M
 DESCRIPTION:即將開放登錄：樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜星驚喜 · 加碼活動
+ 利率 最高5%回饋！｜星驚喜 · 加碼活動
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -3791,8 +3791,8 @@ UID:dbs-36af01d79b-0-20261223T030000Z@tw-card-registration-radar
 DTSTAMP:20261212T002002Z
 DTSTART:20261223T030000Z
 DURATION:PT15M
-SUMMARY:登錄｜星展銀行｜遠傳friDay購物 等 8 個通路｜【網
- 購星精彩】10/1~12/31
+SUMMARY:登錄｜星展銀行｜遠傳friDay購物｜【網購星精彩】1
+ 0/1~12/31
 DESCRIPTION:原文：10月活動於10/23上午11點整開始登錄； 11月
  活動於11/23登錄上午11點整開始登錄； 12月活動於12/23上
  午11點整開始登錄\n截止：2026-12-31 23:59\n活動頁：https://ww
@@ -3803,8 +3803,8 @@ URL:https://www.dbs.com.tw/personal-zh/cards/offers/ce/mall_08.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10M
-DESCRIPTION:即將開放登錄：遠傳friDay購物 等 8 個通路｜【
- 網購星精彩】10/1~12/31
+DESCRIPTION:即將開放登錄：遠傳friDay購物｜【網購星精彩】
+ 10/1~12/31
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4336,7 +4336,7 @@ DTSTAMP:20261212T002002Z
 DTSTART:20261224T070000Z
 DURATION:PT15M
 SUMMARY:登錄｜星展銀行｜樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜三星指定通路專屬回饋
+ 利率 最高5%回饋！｜三星指定通路專屬回饋
 DESCRIPTION:原文：【12月活動】2026/12/24 15:00 起至2026/12/30 23:
  59\n截止：2026-12-30 23:59\n名額：150\n活動頁：https://www.dbs.c
  om.tw/personal-zh/cards/offers/epp-selective/index.html\n登錄：https://
@@ -4348,7 +4348,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10M
 DESCRIPTION:即將開放登錄：樂享星生活 家具家電享分期 0% 
- 利率 最高5%回饋！ 等 40 個通路｜三星指定通路專屬回饋
+ 利率 最高5%回饋！｜三星指定通路專屬回饋
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
