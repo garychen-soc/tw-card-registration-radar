@@ -18,7 +18,7 @@
   "review": [],
   "content_hash": "31da61e882a8a6a1",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-050c984031",
@@ -39,7 +39,7 @@
   "review": [],
   "content_hash": "02d5f75a5bf79325",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-0724ec5c5c",
@@ -60,7 +60,7 @@
   "review": [],
   "content_hash": "f479b921ccc510b8",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-0ce9521c2f",
@@ -81,7 +81,7 @@
   "review": [],
   "content_hash": "e65de6ce2f27a860",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-0d049ed126",
@@ -102,7 +102,7 @@
   "review": [],
   "content_hash": "564d4820d37afbec",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-0f4f8bbbd4",
@@ -123,7 +123,7 @@
   "review": [],
   "content_hash": "a2144cc95aee586d",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-10c0c313d3",
@@ -144,7 +144,7 @@
   "review": [],
   "content_hash": "4f9f94c6f3f50bd4",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-1232e7f86b",
@@ -165,7 +165,7 @@
   "review": [],
   "content_hash": "0677df7b53105545",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-12e90110ed",
@@ -186,7 +186,7 @@
   "review": [],
   "content_hash": "a63f0630bf9c98a1",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-131fe6ad5a",
@@ -207,7 +207,7 @@
   "review": [],
   "content_hash": "b49d9a1e8a4c3f93",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-15308a75de",
@@ -228,7 +228,7 @@
   "review": [],
   "content_hash": "07718f5512aaf409",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-1581c8921d",
@@ -249,7 +249,7 @@
   "review": [],
   "content_hash": "c8e67bacc0f0db1b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-15c6cbc640",
@@ -270,7 +270,7 @@
   "review": [],
   "content_hash": "10e3fc8209e71c8e",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-16ad5cec91",
@@ -320,7 +320,7 @@
   "review": [],
   "content_hash": "6742623136b2c57a",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-16f0114061",
@@ -341,7 +341,7 @@
   "review": [],
   "content_hash": "c80fe5edec348008",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-1a5adc1521",
@@ -406,7 +406,7 @@
   "review": [],
   "content_hash": "6f2ce691ec822079",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-1e692fa660",
@@ -427,7 +427,7 @@
   "review": [],
   "content_hash": "57065acd43016b8a",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-203b60cfa3",
@@ -502,7 +502,7 @@
   "review": [],
   "content_hash": "88ef99a8c090d262",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-20a84971cf",
@@ -523,7 +523,7 @@
   "review": [],
   "content_hash": "e07b17c586df81bb",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-20d6dabcc2",
@@ -544,7 +544,7 @@
   "review": [],
   "content_hash": "bf2faa5f99ebed18",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-21c9c1c08c",
@@ -650,7 +650,7 @@
   "review": [],
   "content_hash": "514500e973c9e891",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-241b690cae",
@@ -671,7 +671,7 @@
   "review": [],
   "content_hash": "ac0ecbd9bbea33de",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-24aa67c1c9",
@@ -692,7 +692,7 @@
   "review": [],
   "content_hash": "3c667c0bcee709a9",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2682328efd",
@@ -742,7 +742,7 @@
   "review": [],
   "content_hash": "50b1fc119fb1e1b0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-28b9e33447",
@@ -763,7 +763,7 @@
   "review": [],
   "content_hash": "bda5db3905eaa5ea",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2922e3d49b",
@@ -784,7 +784,7 @@
   "review": [],
   "content_hash": "7a671dff8d1b8364",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2995f8e211",
@@ -853,7 +853,7 @@
   "review": [],
   "content_hash": "9c308c5b4d997521",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2cf9b8553c",
@@ -874,7 +874,7 @@
   "review": [],
   "content_hash": "7b04db8c5a4037a1",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2dbc21e337",
@@ -895,7 +895,7 @@
   "review": [],
   "content_hash": "ddc37b4000fc8546",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2f661384dd",
@@ -916,7 +916,7 @@
   "review": [],
   "content_hash": "721aaeb0ab0f560f",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-2fa0a5b2ef",
@@ -937,7 +937,7 @@
   "review": [],
   "content_hash": "8674a48629b5f21c",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-32d7d6aac4",
@@ -958,7 +958,7 @@
   "review": [],
   "content_hash": "e1129634a5d4ff4f",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-34e5c009ea",
@@ -1008,7 +1008,7 @@
   "review": [],
   "content_hash": "3413b6c5e4cdfca6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-37154e9009",
@@ -1029,7 +1029,7 @@
   "review": [],
   "content_hash": "db92d52a425b5130",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-386f96dbf1",
@@ -1050,7 +1050,7 @@
   "review": [],
   "content_hash": "faede7d2dac57542",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-3bc1843a4f",
@@ -1071,7 +1071,7 @@
   "review": [],
   "content_hash": "350708e3dd3acf6b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-3c2c520a39",
@@ -1094,7 +1094,7 @@
   ],
   "content_hash": "4b7694bf9d3c5100",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-3e54f194c2",
@@ -1115,7 +1115,7 @@
   "review": [],
   "content_hash": "d1ac15edafda84f5",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-3e66266be2",
@@ -1136,7 +1136,7 @@
   "review": [],
   "content_hash": "08bdf19e49a343e8",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-40485382ae",
@@ -1157,7 +1157,7 @@
   "review": [],
   "content_hash": "e6bf0aac363f21b7",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4093bb4bbd",
@@ -1178,7 +1178,7 @@
   "review": [],
   "content_hash": "b11ca59aa7cb6f0b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-40fefcab80",
@@ -1199,7 +1199,7 @@
   "review": [],
   "content_hash": "d6cb2a7204f5c774",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-424732d766",
@@ -1220,7 +1220,7 @@
   "review": [],
   "content_hash": "655249825b7ed0e4",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4371bc3014",
@@ -1241,7 +1241,7 @@
   "review": [],
   "content_hash": "db87ab65a8b5dbaa",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-43a096fe89",
@@ -1347,7 +1347,7 @@
   "review": [],
   "content_hash": "04f27b7f89ed4fa4",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-43f80b0ff0",
@@ -1368,7 +1368,7 @@
   "review": [],
   "content_hash": "631f2f2dcb719ae1",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-45f404c1f8",
@@ -1389,7 +1389,7 @@
   "review": [],
   "content_hash": "e9c8eadca8ccd515",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-467545f428",
@@ -1410,7 +1410,7 @@
   "review": [],
   "content_hash": "e247f81b70462783",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-48fc3220d3",
@@ -1431,7 +1431,7 @@
   "review": [],
   "content_hash": "e2466e66de7e989a",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4b0d25afe1",
@@ -1452,7 +1452,7 @@
   "review": [],
   "content_hash": "65c129c04f9a2b1b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4b9320ec80",
@@ -1473,7 +1473,7 @@
   "review": [],
   "content_hash": "221daa894e2eb14d",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4bf3ed3ea1",
@@ -1494,7 +1494,7 @@
   "review": [],
   "content_hash": "f79bc6997fb8d521",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4efad197a6",
@@ -1515,7 +1515,7 @@
   "review": [],
   "content_hash": "7cbafa0ce009eeb4",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4f080d51ef",
@@ -1536,7 +1536,7 @@
   "review": [],
   "content_hash": "0a088f573cc90f92",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-4fd05d411f",
@@ -1557,7 +1557,7 @@
   "review": [],
   "content_hash": "607819f0317a057e",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5204e0797d",
@@ -1578,7 +1578,7 @@
   "review": [],
   "content_hash": "17c3192bed6b0df8",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-53b70f3282",
@@ -1618,7 +1618,7 @@
   "review": [],
   "content_hash": "a5c9582097425d28",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-54af2c0c5f",
@@ -1639,7 +1639,7 @@
   "review": [],
   "content_hash": "da5d4bb562b59dd3",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-55fb455ed6",
@@ -1660,7 +1660,7 @@
   "review": [],
   "content_hash": "908bafd4a03f2046",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-564edf5ded",
@@ -1681,7 +1681,7 @@
   "review": [],
   "content_hash": "821ec583ee01f089",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-57c7f6d83c",
@@ -1731,7 +1731,7 @@
   "review": [],
   "content_hash": "55126079f85443fd",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-59a5ab940e",
@@ -1752,7 +1752,7 @@
   "review": [],
   "content_hash": "2b04b3e018daa5a3",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5aafab94ac",
@@ -1773,7 +1773,7 @@
   "review": [],
   "content_hash": "0c206823a1ad0344",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5ab132f8cc",
@@ -1823,7 +1823,7 @@
   "review": [],
   "content_hash": "e63a0a63c50053f8",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5af899e88b",
@@ -1844,7 +1844,7 @@
   "review": [],
   "content_hash": "1a539a4543f1ec2f",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5bbe1ebbd3",
@@ -1865,7 +1865,7 @@
   "review": [],
   "content_hash": "81d34d158759617a",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5c78bad3db",
@@ -1886,7 +1886,7 @@
   "review": [],
   "content_hash": "7dd109adc162a294",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5c9e62e74d",
@@ -1907,7 +1907,7 @@
   "review": [],
   "content_hash": "ed99e15c7a93abf9",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5ccb9afd5c",
@@ -1928,7 +1928,7 @@
   "review": [],
   "content_hash": "5c66ac9520bb0a39",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-5f607cff4e",
@@ -1949,7 +1949,7 @@
   "review": [],
   "content_hash": "c62f64fbdc538f99",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-60dadffab7",
@@ -2021,7 +2021,7 @@
   "review": [],
   "content_hash": "f62f6caa3c359dbf",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-6185817870",
@@ -2042,7 +2042,7 @@
   "review": [],
   "content_hash": "4931c95eb155a561",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-654780ad21",
@@ -2063,7 +2063,7 @@
   "review": [],
   "content_hash": "499fdfcc46385e8c",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-6771067bac",
@@ -2084,7 +2084,7 @@
   "review": [],
   "content_hash": "8b9bd0dff97bcb0b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-69dbd1c222",
@@ -2105,7 +2105,7 @@
   "review": [],
   "content_hash": "8471b68f06865a7f",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-6cf402dc10",
@@ -2126,7 +2126,7 @@
   "review": [],
   "content_hash": "ca8dfdac444c2e0b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-703f881dd1",
@@ -2147,7 +2147,7 @@
   "review": [],
   "content_hash": "91e097143ea412a0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-706f15e7d4",
@@ -2168,7 +2168,7 @@
   "review": [],
   "content_hash": "8751f0ce769172d3",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-709f2b4636",
@@ -2189,7 +2189,7 @@
   "review": [],
   "content_hash": "e21934726b962bb0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-738a381a59",
@@ -2210,7 +2210,7 @@
   "review": [],
   "content_hash": "1775b082f3bb27a0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-73e5a10a35",
@@ -2231,7 +2231,7 @@
   "review": [],
   "content_hash": "ac89f2e9120a7fdb",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-748ba9b43e",
@@ -2252,7 +2252,7 @@
   "review": [],
   "content_hash": "8d900da4065175ec",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-7692c6ede3",
@@ -2358,7 +2358,7 @@
   "review": [],
   "content_hash": "7fb1e088ab88b6bf",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-77a8f8e762",
@@ -2379,7 +2379,7 @@
   "review": [],
   "content_hash": "76a67a2f4c1922c6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-7876d3e81b",
@@ -2400,7 +2400,7 @@
   "review": [],
   "content_hash": "03243612366db482",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-7c93b59f54",
@@ -2421,7 +2421,7 @@
   "review": [],
   "content_hash": "828c1a46626f5013",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-8155294777",
@@ -2442,7 +2442,7 @@
   "review": [],
   "content_hash": "9585f33d74362526",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-81a3d73c12",
@@ -2463,7 +2463,7 @@
   "review": [],
   "content_hash": "402abf492cdca082",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-81ce14377b",
@@ -2484,7 +2484,7 @@
   "review": [],
   "content_hash": "72c8bedd953c60db",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-849e645c30",
@@ -2505,7 +2505,7 @@
   "review": [],
   "content_hash": "356748e08335c7f0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-85840c9ce6",
@@ -2526,7 +2526,7 @@
   "review": [],
   "content_hash": "a50a5d325cf0312b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-86b98ff1c9",
@@ -2547,7 +2547,7 @@
   "review": [],
   "content_hash": "c562d6bb226806b0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-87f7ff98c9",
@@ -2597,7 +2597,7 @@
   "review": [],
   "content_hash": "1247484bece9e473",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-88ee3713a1",
@@ -2618,7 +2618,7 @@
   "review": [],
   "content_hash": "53e9f7aa9a7e1a47",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-8ad9208128",
@@ -2639,7 +2639,7 @@
   "review": [],
   "content_hash": "f1e5a238df34b846",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-8b7e1a49b9",
@@ -2660,7 +2660,7 @@
   "review": [],
   "content_hash": "175bfc5756586cf5",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-8f42abd60c",
@@ -2698,7 +2698,7 @@
   "review": [],
   "content_hash": "25afeb80cf04a589",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-8fede33f29",
@@ -2719,7 +2719,7 @@
   "review": [],
   "content_hash": "c9045e7fa5423929",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9049774fdd",
@@ -2740,7 +2740,7 @@
   "review": [],
   "content_hash": "d2e5e0b5698c31c7",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-92086c8930",
@@ -2761,7 +2761,7 @@
   "review": [],
   "content_hash": "479f7837a82fc3b3",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9219d2e98a",
@@ -2832,7 +2832,7 @@
   "review": [],
   "content_hash": "5727043fde395ed9",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-92a837f3b3",
@@ -2853,7 +2853,7 @@
   "review": [],
   "content_hash": "70b8b24986ceb697",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-92f069ebb3",
@@ -2874,7 +2874,7 @@
   "review": [],
   "content_hash": "fac03817b6d52a10",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-95127148b1",
@@ -2895,7 +2895,7 @@
   "review": [],
   "content_hash": "5b88f01e9c80c3c6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-96b8a1afa4",
@@ -2916,7 +2916,7 @@
   "review": [],
   "content_hash": "595028daa9d88017",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-96c4b01db7",
@@ -2937,7 +2937,7 @@
   "review": [],
   "content_hash": "bcfc55e2a7585bf0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-99a7ae5ac2",
@@ -2958,7 +2958,7 @@
   "review": [],
   "content_hash": "0853b85148178730",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9a076adb72",
@@ -2979,7 +2979,7 @@
   "review": [],
   "content_hash": "77ed9f80c6990297",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9d7cfdb03f",
@@ -3032,7 +3032,7 @@
   "review": [],
   "content_hash": "54ab4e1f05e20ebb",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9dab2d5489",
@@ -3053,7 +3053,7 @@
   "review": [],
   "content_hash": "2f3537429af5e975",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9dccb5ff4c",
@@ -3118,7 +3118,7 @@
   "review": [],
   "content_hash": "db008aec7666e48e",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-9f2e4cac53",
@@ -3168,7 +3168,7 @@
   "review": [],
   "content_hash": "8d7874193ccda4ea",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a01712d439",
@@ -3189,7 +3189,7 @@
   "review": [],
   "content_hash": "47d7231c56da9ddd",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a02663bce4",
@@ -3210,7 +3210,7 @@
   "review": [],
   "content_hash": "31a33387456c9946",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a2b89f65a2",
@@ -3231,7 +3231,7 @@
   "review": [],
   "content_hash": "2a9478f6e82f5d14",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a38eadcf5f",
@@ -3252,7 +3252,7 @@
   "review": [],
   "content_hash": "735d8a1f58d4b48a",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a5134f5a21",
@@ -3303,7 +3303,7 @@
   "review": [],
   "content_hash": "c46712c8611f0db8",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a5d848800a",
@@ -3324,7 +3324,7 @@
   "review": [],
   "content_hash": "27477fa8819b8181",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a796940e5b",
@@ -3345,7 +3345,7 @@
   "review": [],
   "content_hash": "dfead91a65624f95",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a8a31fc69a",
@@ -3366,7 +3366,7 @@
   "review": [],
   "content_hash": "c758bf9aacc97596",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a92c4a76a7",
@@ -3387,7 +3387,7 @@
   "review": [],
   "content_hash": "adfdc6ebe7f1b00e",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-a9c577fb23",
@@ -3408,7 +3408,7 @@
   "review": [],
   "content_hash": "b403fc6012591593",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-aa4810060e",
@@ -3429,7 +3429,7 @@
   "review": [],
   "content_hash": "b4f7bf43ffff25d6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ac17a4a9fe",
@@ -3450,7 +3450,7 @@
   "review": [],
   "content_hash": "487fa6cddcd0be02",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ac3c636036",
@@ -3471,7 +3471,7 @@
   "review": [],
   "content_hash": "e9ec4003f9776f57",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ae2d54e0e9",
@@ -3492,7 +3492,7 @@
   "review": [],
   "content_hash": "c3ade0d14613299f",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b0542053e3",
@@ -3513,7 +3513,7 @@
   "review": [],
   "content_hash": "1dbfc43c075791c5",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b0701c4e7c",
@@ -3534,7 +3534,7 @@
   "review": [],
   "content_hash": "324c16bc973a5572",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b1e084be7c",
@@ -3555,7 +3555,7 @@
   "review": [],
   "content_hash": "3c2162de08f52ac0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b3fcba778f",
@@ -3576,7 +3576,7 @@
   "review": [],
   "content_hash": "db41a5fc95f61ff6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b55a9f2262",
@@ -3597,7 +3597,7 @@
   "review": [],
   "content_hash": "6c396d1e3dd32669",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b6370f8406",
@@ -3618,7 +3618,7 @@
   "review": [],
   "content_hash": "8c5e2ab7a56eaa99",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b647727d8d",
@@ -3639,7 +3639,7 @@
   "review": [],
   "content_hash": "7033955591965db7",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-b9d63fcfe6",
@@ -3660,7 +3660,7 @@
   "review": [],
   "content_hash": "620010e1b654120b",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ba8f95ca74",
@@ -3681,7 +3681,7 @@
   "review": [],
   "content_hash": "8d1ea56843df9c37",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-bb660a0343",
@@ -3717,7 +3717,7 @@
   ],
   "content_hash": "a4747a42e17427d5",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-bdd29a3254",
@@ -3738,7 +3738,7 @@
   "review": [],
   "content_hash": "96a766b6d3fb06ff",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-be5efc8be7",
@@ -3759,7 +3759,7 @@
   "review": [],
   "content_hash": "822f788568297a75",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-bf03c914ae",
@@ -3780,7 +3780,7 @@
   "review": [],
   "content_hash": "3beee10b24e55aac",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-bfd7aba4b1",
@@ -3801,7 +3801,7 @@
   "review": [],
   "content_hash": "e917d11f1fa19bfa",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-c03334f114",
@@ -3822,7 +3822,7 @@
   "review": [],
   "content_hash": "efb05c09734337c0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-c7129bd81b",
@@ -3843,7 +3843,7 @@
   "review": [],
   "content_hash": "612dd59f331a4837",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ca60bb5bdc",
@@ -3864,7 +3864,7 @@
   "review": [],
   "content_hash": "c96aa701c9bf6b0d",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-cb8ff2d59c",
@@ -3885,7 +3885,7 @@
   "review": [],
   "content_hash": "2bcf56cf541d25f9",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-cb9502c725",
@@ -3906,7 +3906,7 @@
   "review": [],
   "content_hash": "946673c45a48dc37",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-cf160b26a8",
@@ -3927,7 +3927,7 @@
   "review": [],
   "content_hash": "204d9066c024824c",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d3b58442d6",
@@ -3977,7 +3977,7 @@
   "review": [],
   "content_hash": "c7d1f71f9715c5ca",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d3dd5a731b",
@@ -3998,7 +3998,7 @@
   "review": [],
   "content_hash": "e886e46c450030cf",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d3e4ab756e",
@@ -4106,7 +4106,7 @@
   "review": [],
   "content_hash": "166966804693ef3f",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d42e3fca7e",
@@ -4127,7 +4127,7 @@
   "review": [],
   "content_hash": "4753686e58735b0d",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d51882b81a",
@@ -4148,7 +4148,7 @@
   "review": [],
   "content_hash": "cbf46859f4a05604",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d623506d34",
@@ -4169,7 +4169,7 @@
   "review": [],
   "content_hash": "76a0c411b346bde5",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-d9379004f2",
@@ -4206,7 +4206,7 @@
   "review": [],
   "content_hash": "d130c89284298ffd",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ded03c810e",
@@ -4227,7 +4227,7 @@
   "review": [],
   "content_hash": "4798dbaa332110a6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-e396b8d742",
@@ -4298,7 +4298,7 @@
   "review": [],
   "content_hash": "3c7148fa6796495d",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-e76ca8edd0",
@@ -4319,7 +4319,7 @@
   "review": [],
   "content_hash": "9bee7993ce9ffcf7",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-e7ae622c06",
@@ -4340,7 +4340,7 @@
   "review": [],
   "content_hash": "638b2dbbb81f7de6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-ea9635137c",
@@ -4361,7 +4361,7 @@
   "review": [],
   "content_hash": "003a1a1565ef6888",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-f25cdd80ff",
@@ -4467,7 +4467,7 @@
   "review": [],
   "content_hash": "a99530702f513157",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-f660ea888f",
@@ -4488,7 +4488,7 @@
   "review": [],
   "content_hash": "a68106e246cb5f70",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-f7b2560a2a",
@@ -4509,7 +4509,7 @@
   "review": [],
   "content_hash": "35efe67e742971bd",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-f9694b2e50",
@@ -4530,7 +4530,7 @@
   "review": [],
   "content_hash": "f52617fdb4ed2af6",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-fab66946fa",
@@ -4551,7 +4551,7 @@
   "review": [],
   "content_hash": "332bb63d3e4c43dc",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-fb8057ba60",
@@ -4572,7 +4572,7 @@
   "review": [],
   "content_hash": "bf4e5f3d9c342913",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-fbc3a9d5fa",
@@ -4593,7 +4593,7 @@
   "review": [],
   "content_hash": "789627c676e00e41",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-fbd9a6ffe8",
@@ -4614,7 +4614,7 @@
   "review": [],
   "content_hash": "c9f6f798a5b0ede2",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-fc8ba4421b",
@@ -4650,7 +4650,7 @@
   "review": [],
   "content_hash": "2f01854c0a4bfbc0",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "taipei_fubon-fff4105ddd",
@@ -4671,6 +4671,6 @@
   "review": [],
   "content_hash": "9034de5be6ee9445",
   "observed_at": "2026-12-14T09:25:15+08:00",
-  "stale": false
+  "stale": true
  }
 ]
