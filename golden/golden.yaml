@@ -2,8 +2,8 @@
 #
 # 依據：每筆只以官方頁面原文為準（不抄 v1 / Codex / 本管線輸出）。原文快照存於
 #   var/golden_src/<id>.txt（只留本機，不進版控；golden/check.py 預設讀這裡）。
-#   本批換新日 2026-11-11（台北，原文取自當日 var/docs），窗口 2026-12-01~2027-01-31；
-#   沿用上批的條目已用當日原文重新核對（verified_at 皆為 2026-11-11）。
+#   本批換新日 2026-12-15（台北，原文取自當日 var/docs），窗口 2027-01-01~2027-02-28；
+#   沿用上批的條目已用當日原文重新核對（verified_at 皆為 2026-12-15）。
 # 範圍：golden/window.json 所列兩個月內的登錄時點。換新流程見 golden/RENEWAL.md。
 #
 # 記法約定（與任務說明一致，補充本檔另外採用的幾條）：
@@ -20,725 +20,631 @@
 #   - registration 值：required（有可落地的時點）／not_required（不需登錄）／
 #     unspecified_time（需登錄但官方沒寫具體時點，slots 為空）。
 
-- id: obank-shopee
-  bank: obank
-  url: https://www.o-bank.com/retail/event/event-announce/debit_20261231_9
-  title: 王道購物節！刷蝦皮購物享最高新台幣1,088元現金回饋
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T12:00+08:00', end: '2026-12-31T23:59+08:00', note: 12/1 週二為營業日，與列舉「12月01日」一致；截止原文無時刻}
-    quotes: ['本活動於每月01日中午12:00起開放登錄(遇假日順延至次一營業日)', '(登錄日期如: 10月01日、11月02日、12月01日)', 持卡人須於刷卡消費之當月月底前完成活動登錄，始符合回饋資格。]
-  difficulty: [monthly, holiday_shift, enumerated_dates, quota]
-  verified_at: '2026-11-11'
 
-- id: obank-insurance
-  bank: obank
-  url: https://www.o-bank.com/retail/event/event-announce/debit_20261231_4
-  title: 王道刷保費 最高享3.5%現金回饋
-  registration: required
-  period: [2026-09-10, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-10T12:00+08:00', end: '2026-12-31T23:59+08:00', note: 12/10 週四為營業日，與列舉「12月：12/10」一致；截止原文無時刻}
-    quotes: ['本活動於每月10日中午12 : 00起開放登錄。若遇假日提前至前一營業日。', '11月 : 11/10、12月：12/10', 持卡人須於保費實際扣繳日之當月月底前完成活動登錄，始符合回饋資格。]
-  difficulty: [monthly, holiday_advance, enumerated_dates, quota]
-  verified_at: '2026-11-11'
-
-- id: obank-overseas
-  bank: obank
-  url: https://www.o-bank.com/retail/event/event-announce/debit_20261231_7
-  title: 出國、海外網購刷王道！最高享新台幣1,500元現金回饋！
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T12:00+08:00', end: '2026-12-31T23:59+08:00', note: 截止原文無時刻}
-    quotes: ['本活動於每月第一個營業日中午12:00起開放登錄，遇假日順延至次一營業日。', (登錄日期如：10月1日、11月2日、12月1日), 持卡人須於刷卡消費之當月月底前完成活動登錄，始符合回饋資格。]
-  difficulty: [monthly, first_business_day, holiday_shift, enumerated_dates, quota]
-  verified_at: '2026-11-11'
-
-- id: ubot-phone
-  bank: ubot
-  url: https://activity.ubot.com.tw/aws_act/2026/202609phone/index.htm
-  title: Apple輕鬆買
-  registration: required
-  period: [2026-09-01, 2026-12-31]
-  subs:
-  - name: Apple直營
-    slots:
-    - {start: '2026-11-01T00:00+08:00', end: '2026-12-31T23:59+08:00', note: '第二波「活動暨登錄期間」115/11/1-12/31；原文無時刻；總限量2,000名額滿提前關閉'}
-    quotes: [活動暨登錄期間：115/9/1-10/31，優惠延長第二波115/11/1-12/31]
-  - name: 指定電信
-    slots:
-    - {start: '2026-12-15T15:00+08:00', end: '2026-12-31T23:59+08:00', note: 截止原文無時刻}
-    quotes: [登錄時間：每月15日下午3點開放登錄至當月月底，額滿為止。, 活動期間：115/9/1-12/31。]
-  - name: 三星摺疊星上市
-    slots:
-    - {start: '2026-11-01T00:00+08:00', end: '2026-12-31T23:59+08:00', note: 原文無時刻；總限量回饋300名}
-    quotes: [活動暨登錄期間：115/11/1-12/31。]
-  difficulty: [multi_sub, monthly, month_end, quota, holiday_no_shift]
-  verified_at: '2026-11-11'
-
-- id: ubot-everrich
-  bank: ubot
-  url: https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm
-  title: 昇恆昌免稅店
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T15:00+08:00', end: '2026-12-31T23:59+08:00', note: 截止原文無時刻}
-    quotes: [活動期間每月1日下午3點開放登錄至當月底，每一正卡持卡人登錄乙次即享活動資格，無需每月登錄。, 活動暨登錄期間：115/10/1-12/31。]
-  difficulty: [monthly, month_end, example_sentence, holiday_no_shift, register_once]
-  verified_at: '2026-11-11'
-
-- id: ubot-supermarket
-  bank: ubot
-  url: https://activity.ubot.com.tw/aws_act/2026/202607supermarket/index.htm
-  title: 指定通路刷聯邦
-  registration: required
-  period: [2026-07-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-20T11:00+08:00', end: '2026-12-31T23:59+08:00', note: 12/20 週日，條款無順延；截止原文無時刻}
-    quotes: [本活動於每月20日上午11點開放登錄至當月月底，參加本活動之持卡人須於消費當月完成登錄始符合當月活動資格, 活動時間：115/7/1-12/31。]
-  difficulty: [monthly, month_end, quota, holiday_no_shift]
-  verified_at: '2026-11-11'
-
-- id: first-easycard-autoload
-  bank: first
-  url: https://card.firstbank.com.tw/sites/card/zh_TW/1565691116102
-  title: 悠遊卡自動加值享回饋
-  registration: required
-  period: [2026-01-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T09:00+08:00', end: '2026-12-05T18:00+08:00'}
-    - {start: '2026-12-11T09:00+08:00', end: '2026-12-15T18:00+08:00'}
-    - {start: '2026-12-21T09:00+08:00', end: '2026-12-25T18:00+08:00', note: 截止日 12/25 為行憲紀念日，條款無順延，照原日期}
-    quotes: ['登錄時間：活動期間內，每月1日、11日、21日早上9點開放當月登錄，每次開放登錄期間限量12,500卡，每月活動總限量37,500卡', 每月 1日早上9點至每月 5日下午6點止, 每月11日早上9點至每月15日下午6點止, 每月21日早上9點至每月25日下午6點止]
-  difficulty: [monthly, multi_slot_per_month, example_sentence, quota, holiday_no_shift]
-  verified_at: '2026-11-11'
-
-- id: first-food-delivery
-  bank: first
-  url: https://card.firstbank.com.tw/sites/card/zh_TW/1565705058441
-  title: 美食外送筆筆5%回饋
-  registration: required
-  period: [2026-07-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-11-22T10:00+08:00', end: null, note: 11/22 週日，條款無順延；原文只寫「起」，額滿即關閉}
-    - {start: '2026-12-22T10:00+08:00', end: null, note: 原文只寫「起」，額滿即關閉}
-    quotes: [每月22日上午10點起(逐月登錄，額滿即關閉), 活動登錄：每月22日上午10時起開放登錄，需每月登錄，額滿關閉活動登錄功能。]
-  difficulty: [monthly, quota, holiday_no_shift, open_end]
-  verified_at: '2026-11-11'
-
-- id: first-tigerair
-  bank: first
-  url: https://card.firstbank.com.tw/sites/card/zh_TW/1565701714561
-  title: 台灣虎航優惠
-  registration: not_required
-  period: [2026-01-01, 2026-12-31]
-  note: 「每月1日10:00 起（遇例假日順延）」是訂位優惠名額開放時點，不是登錄；全頁無登錄要求
-  subs:
-  - name: ''
-    slots: []
-    quotes: ['每月自1日10:00AM起(遇例假日順延至次一營業日)依結帳順序前500組訂位有機會享有折扣']
-  difficulty: [negative, holiday_shift_trap, not_registration]
-  verified_at: '2026-11-11'
-
-- id: chb-mypay
-  bank: chb
-  url: https://www.bankchb.com/frontend/bonusDetail.jsp?id=3384
-  title: 【行動支付】行動支付刷My樂 筆筆皆有禮
-  registration: required
-  period: [2026-07-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T08:00+08:00', end: '2026-12-02T00:00+08:00', note: '原文「24：00」記為次日 00:00'}
-    quotes: [持卡人需於每月1日08：00─24：00，至彰化銀行官網之活動登錄專區登錄, 活動期間：115/7/1-12/31]
-  difficulty: [monthly, single_day_window, holiday_no_shift, midnight_2400]
-  verified_at: '2026-11-11'
-
-- id: chb-insurance
-  bank: chb
-  url: https://www.bankchb.com/frontend/bonusDetail.jsp?id=3399
-  title: 【保險/稅費】刷卡繳保費超划算 回饋分期自由選
-  registration: required
-  period: [2026-01-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-01-01T00:00+08:00', end: '2026-12-31T23:59+08:00', note: 登錄期間＝活動期間 115/1/1-12/31，原文無時刻；活動期間僅需登錄一次}
-    quotes: [持卡人需於活動期間至彰化銀行官網之活動登錄專區登錄, 活動期間僅需登錄一次, 115年1月1日至115年12月31日]
-  difficulty: [reg_equals_period, register_once, window_crosses_range]
-  verified_at: '2026-11-11'
-
-- id: chb-hsr-infinite
-  bank: chb
-  url: https://www.bankchb.com/frontend/bonusDetail.jsp?id=3529
-  title: 【交通/加油】搭高鐵刷彰銀Visa無限卡，享最高10%回饋！
-  registration: unspecified_time
-  period: [2026-05-12, 2026-12-31]
-  note: 提到「活動登錄期間」但頁面未定義任何日期或時刻
-  subs:
-  - name: ''
-    slots: []
-    quotes: [持Visa無限卡於每月新增一筆一般消費，並於彰銀官網完成登錄, 本活動限正卡持卡人於活動登錄期間至彰化銀行]
-  difficulty: [negative, unspecified_time, monthly]
-  verified_at: '2026-11-11'
-
-- id: chb-coupang
-  bank: chb
-  url: https://www.bankchb.com/frontend/bonusDetail.jsp?id=3581
-  title: 【線上購物】Coupang 酷澎刷彰銀最好購
-  registration: not_required
-  period: [2026-01-01, 2026-12-31]
-  note: 活動內容與注意事項無登錄要求；頁面「登錄」只在導覽列（優惠訊息/登錄、活動登錄）
-  subs:
-  - name: ''
-    slots: []
-    quotes: [於Coupang酷澎刷My購卡當月消費享6%現金回饋]
-  difficulty: [negative, nav_keyword_trap]
-  verified_at: '2026-11-11'
-
-- id: esun-icashpay
-  bank: esun
-  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8023
-  title: 玉山信用卡綁定icash Pay 精選通路享多重優惠！
-  registration: required
-  period: [2026-07-01, 2026-12-31]
-  note: 「每月10日(含)後的週五至週日」是消費日，不是登錄時點
-  subs:
-  - name: 綁定玉山卡於萬家福、樂家康、萬家福線上購物 (含家速配)、Mia C'bon消費，登錄最高享5%回饋
-    slots:
-    - {start: '2026-12-15T10:00+08:00', end: '2026-12-31T23:59+08:00'}
-    quotes: ['開放登錄時間：當月15日早上10:00:00~當月最後一日23:59:59止。', 活動期間：2026/9/10~2026/12/31，每月10日 (含) 後的週五至週日]
-  - name: 綁定玉山U Bear信用卡/玉山icash聯名卡至7-ELEVEN消費登錄最高享6%回饋
-    slots:
-    - {start: '2026-12-15T10:00+08:00', end: '2026-12-31T23:59+08:00'}
-    quotes: ['開放登錄時間：當月15日早上10:00:00 ~ 當月最後一日23:59:59止']
-  - name: 【icash Pay享鑽生活11%活動】首次綁定玉山卡於指定通路消費滿額最高享11%回饋
-    registration: not_required
-    slots: []
-    quotes: ['活動期間使用icash Pay首次綁定玉山信用卡 (全卡別)，於指定通路累計消費5,000元 (含) 以上，加碼贈11% OPENPOINT點數回饋']
-  difficulty: [multi_sub, monthly, month_end, consumption_day_trap, mixed_not_required, holiday_no_shift]
-  verified_at: '2026-11-11'
-
-- id: hncb-bearq-mitsui
-  bank: hncb
-  url: https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/cash_feedback_card/BearQcard2026
-  title: 熊Q卡
-  registration: unspecified_time
-  period: [2026-10-01, 2026-12-31]
-  note: 本筆只收錄子活動「【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋」：需每月登錄但未載開放時點；同頁其他子活動未納入
-  subs:
-  - name: 【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋
-    slots: []
-    quotes: ['※本活動需於活動期間每月至華南銀行網站登錄活動，每月限量5,500名，額滿為止。', 115年10月1日~115年12月31日止]
-  difficulty: [negative, unspecified_time, monthly]
-  verified_at: '2026-11-11'
-
-- id: kgi-eslite
-  bank: kgi
-  url: https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a
-  title: 誠品生活分店&線上購物樂 享最高7%
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  note: 同頁分店滿額禮（現場兌換）不需登錄，只有線上購物刷卡金需登錄
-  subs:
-  - name: 誠品線上單筆分期滿6,000元享100元刷卡金 (限100份)
-    slots:
-    - {start: '2026-12-23T16:00+08:00', end: '2026-12-31T23:59+08:00', note: 登錄期間晚於活動起日（115/10/1）；名額額滿提前關閉}
-    quotes: ['登錄期間115/12/23 16:00~115/12/31 23:59，若登錄名額額滿，將提前關閉', 活動期間：115/10/1~115/12/31]
-  difficulty: [reg_period_differs, reg_after_spend, quota, roc_year]
-  verified_at: '2026-11-11'
-
-- id: kgi-bonbons
-  bank: kgi
-  url: https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bonbons
-  title: Bonbons甜點 享95折優惠
-  registration: not_required
-  period: [2026-02-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots: []
-    quotes: [本活動免登錄]
-  difficulty: [negative, explicit_no_registration]
-  verified_at: '2026-11-11'
-
-- id: mega-birthday
-  bank: mega
-  url: https://www.megabank.com.tw/personal/credit-card/event/overview/megabirthday
-  title: 生日刷兆豐卡享好利！消費享最高10%回饋
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  note: 2026-11-11 更正：原文已無「活動期間：115/10/1~12/31」一句，改引「生日當月」定義作為期間依據；登錄時點條款不變
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T10:30+08:00', end: '2026-12-31T23:59+08:00', note: 12/1 週二為營業日；截止原文無時刻}
-    quotes: ['本行分別於每月第一個銀行營業日上午10:30開放登錄', 各月壽星須於其生日當月內完成登錄並達成指定條件, 「生日當月」係指2026年10月至12月正卡持卡人之生日月份]
-  difficulty: [monthly, first_business_day, holiday_shift, quota]
-  verified_at: '2026-11-11'
-
-- id: mega-q4ftc
-  bank: mega
-  url: https://www.megabank.com.tw/personal/credit-card/event/overview/115q4ftc
-  title: 優惠自由選加碼１％
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  note: 注意事項「舉例：小峰…於115年10月15日成功登錄」是舉例句
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-11-02T10:00+08:00', end: null, note: '每通路每月限登錄2,500名，額滿提前關閉'}
-    - {start: '2026-12-02T10:00+08:00', end: null}
-    quotes: ['※指定通路每月限擇一登錄，115/10/2、115/11/2、115/12/2 10:00 開放正卡持卡人登錄，每通路每月限登錄2,500名。', 本活動每月2號上午10時開放登錄]
-  difficulty: [monthly, enumerated_dates, example_sentence, quota, roc_year]
-  verified_at: '2026-11-11'
-
-- id: mega-lido-foreign
-  bank: mega
-  url: https://www.megabank.com.tw/personal/credit-card/event/overview/2026h1lidoforeign
-  title: 「利多御璽卡」國外消費最高3.1%回饋
-  registration: unspecified_time
-  period: [2026-07-01, 2026-12-31]
-  note: 加碼0.1%需登錄乙次，頁面未載登錄開放時點或期限
-  subs:
-  - name: ''
-    slots: []
-    quotes: [國外「再加碼0.1%現金回饋」活動需由正卡持卡人成功登錄, 活動期間利多御璽卡正卡人僅需登錄乙次即可]
-  difficulty: [negative, unspecified_time, register_once]
-  verified_at: '2026-11-11'
-
-- id: scsb-applepay-travel
-  bank: scsb
-  url: https://www.scsb.com.tw/content/card/hotPage/4604
-  title: ApplePay綁上海商銀信用卡，日韓消費最高加碼10%回饋
-  registration: required
-  period: [2026-07-01, 2026-12-31]
-  note: 「每月25日(含)前已完成登錄者」是回饋計算批次的截點，不是開放時點
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-07-01T00:00+08:00', end: '2026-12-31T23:59+08:00', note: 登錄期間同活動期間，原文無時刻；活動期間僅需登錄一次}
-    quotes: [本活動登錄期間同活動期間, 活動期間僅需登錄一次, 活動期間：2026/7/1~2026/12/31, 係依每月25日(含)前已完成登錄者]
-  difficulty: [reg_equals_period, window_crosses_range, monthly_cutoff_trap]
-  verified_at: '2026-11-11'
-
-- id: scsb-hsr-upgrade
-  bank: scsb
-  url: https://www.scsb.com.tw/content/card/news_081126sh3.html
-  title: 2026年刷世界卡尊享高鐵免費升等，全卡友享優惠價升等
-  registration: not_required
-  period: [2026-01-01, 2026-12-31]
-  note: 活動內容無登錄要求；頁面「登錄」只在導覽列
-  subs:
-  - name: ''
-    slots: []
-    quotes: [持傳富理財世界商務卡訂票，每月不限消費門檻，可享免費升等2張。, 活動期間：115/1/1 ~ 115/12/31]
-  difficulty: [negative, nav_keyword_trap]
-  verified_at: '2026-11-11'
-
-- id: sinopac-travel
-  bank: sinopac
-  url: https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html
-  title: 旅遊消費首選永豐
-  registration: required
-  period: [2026-10-01, 2026-12-31]
-  note: 登錄日未寫年份，依活動期間 2026/10/1-2026/12/31 補 2026；範例「小永於活動期間內之11/15完成登錄」是舉例；同頁 itf 旅展現場兌換活動不需登錄，未列入
-  subs:
-  - name: 環遊全球任你行，為今年畫下精彩句點
-    slots:
-    - {start: '2026-11-15T15:00+08:00', end: null, note: '11/15 週日，條款無順延；每月限量3,000名'}
-    - {start: '2026-12-15T15:00+08:00', end: null}
-    quotes: ['10/15、11/15、12/15的15:00開放登錄，每月限量登錄3,000名，共9,000名。活動期間內任一月份完成登錄，且有單月達消費門檻者，即享活動資格，無須重複登錄。']
-  - name: 海外消費隨你刷，回饋升級一路拿
-    slots:
-    - {start: '2026-11-15T15:00+08:00', end: null}
-    - {start: '2026-12-15T15:00+08:00', end: null}
-    quotes: ['四、登錄時間&名額：10/15、11/15、12/15的15:00開放登錄，每月限量登錄3,000名，共9,000名。']
-  - name: 生日之旅！海外餐廳消費加碼10%，再享旅遊專屬優惠碼!
-    slots:
-    - {start: '2026-12-15T15:00+08:00', end: '2026-12-31T23:59+08:00'}
-    quotes: ['登錄時間&名額：10/15、11/15、12/15的15:00開放登錄至當月月底，每月限量登錄1,000名，共3,000名。']
-  difficulty: [multi_sub, enumerated_dates, example_sentence, year_inferred, month_end, quota, holiday_no_shift]
-  verified_at: '2026-11-11'
-
-- id: sinopac-autopay
-  bank: sinopac
-  url: https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/020616393.html
-  title: 永豐帳戶扣繳卡費活動
-  registration: unspecified_time
-  period: [2026-01-01, 2026-12-31]
-  note: 截止為個人化相對期限（首次扣繳成功之次月底），無固定開放時點；例句中的 8月/9月、2026/9/13 不是時點
-  subs:
-  - name: ''
-    slots: []
-    quotes: ['需於成功自動扣繳之次月底前登錄（例：8月成功扣繳卡費，9月底前須登錄），限量登錄50,000名']
-  difficulty: [negative, unspecified_time, relative_deadline, example_sentence]
-  verified_at: '2026-11-11'
-
-- id: sunny-world-firstswipe
-  bank: sunny
-  url: https://www.sunnybank.com.tw/creditcard/wcardinfo/
-  title: 新卡首刷禮「陽信領航‧禮遇起航」
-  registration: not_required
-  period: [2026-07-01, 2026-12-31]
-  note: 陽信多數活動頁（activityevent/*、ActNewsView/*）內容為圖片，無可引用文字；本頁為鑫世界商務卡權益頁，首刷禮無登錄要求
-  subs:
-  - name: 新卡首刷禮「陽信領航‧禮遇起航」
-    slots: []
-    quotes: ['活動期間: 自115/7/1起~115/12/31止，且於116/1/31前核卡成功者', '活動內容:活動期間申辦本行『鑫世界商務卡』之新卡戶，核卡後60天內一般消費累積達新臺幣8萬元(含)以上，即贈現金紅利點數 2,000點']
-  difficulty: [negative, first_swipe]
-  verified_at: '2026-11-11'
-
-- id: taipei_fubon-hawks-5pct
-  bank: taipei_fubon
-  url: https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=A000183
-  title: 悍勇卡精選通路5%回饋
-  registration: required
-  period: [2026-07-02, 2026-12-31]
-  note: 每季只需登錄一次，但每月 22 日仍開放；「ex.7月登錄成功…」為舉例
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-22T16:00+08:00', end: '2026-12-31T23:59+08:00'}
-    quotes: ['※登錄時間：每月22日下午16:00開放登錄至當月月底，每季限量15,000名', ※此活動每季僅需登錄一次即符合當季活動資格，不需每月重覆登錄]
-  difficulty: [monthly, per_quarter, month_end, example_sentence, quota, holiday_no_shift]
-  verified_at: '2026-11-11'
-
-- id: taipei_fubon-costco-travel
-  bank: taipei_fubon
-  url: https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000270
-  title: 精選海外旅遊最高回饋5%
-  registration: required
-  period: [2026-01-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-01T00:00+08:00', end: '2026-12-31T23:59+08:00'}
-    quotes: ['※每月1日00:00開放登錄，每月登錄名額共5萬名，限登錄正卡人資料。', '2026/11/1 00:00~11/30 23:59', '2026/12/1 00:00~12/31 23:59']
-  difficulty: [monthly, midnight_open, quota, holiday_no_shift, open_end]
-  verified_at: '2026-11-11'
-
-- id: taipei_fubon-jcard-asia
-  bank: taipei_fubon
-  url: https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=C000306
-  title: J卡亞洲精選最高享6%
-  registration: required
-  period: [2026-04-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-19T16:00+08:00', end: '2026-12-31T23:59+08:00', note: 12/19 週六，條款無順延}
-    quotes: ['※每月19日16:00開放登錄，每月登錄名額限量10,000名，每戶每月限回饋乙張。', '11月:2026/11/19 16:00起至2026/11/30 23:59止', '12月:2026/12/19 16:00起至2026/12/31 23:59止']
-  difficulty: [monthly, quota, holiday_no_shift, open_end]
-  verified_at: '2026-11-11'
-
-- id: taipei_fubon-pxpay-firstbind
-  bank: taipei_fubon
-  url: https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000278
-  title: 首綁全支付，滿額送50全點
-  registration: unspecified_time
-  period: [2026-06-29, 2027-01-03]
-  note: 需每月於消費前在全支付 App 登錄，頁面未載開放時點；「每週限量」是回饋名額，不是登錄時點
-  subs:
-  - name: ''
-    slots: []
-    quotes: [※限量且每月需於消費前至全支付App登錄]
-  difficulty: [negative, unspecified_time, partner_app, weekly_quota_trap]
-  verified_at: '2026-11-11'
-
-- id: taishin-insurance-installment
-  bank: taishin
-  url: https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260929134706445
-  title: 【保費神卡超給利】保險新戶最高8%，Richart卡假日刷
-  registration: required
-  period: [2026-11-01, 2026-12-31]
-  note: 頁面活動期間 2026-11-01~12-31，但保費分期的登錄窗口自 6/10 起；同頁保險新戶回饋為領券制，未列入
-  subs:
-  - name: 2026年7-12月保費分期
-    slots:
-    - {start: '2026-06-10T10:00+08:00', end: '2026-12-31T23:59+08:00', note: 窗口跨越範圍起點}
-    quotes: ['※登錄期間：2026/6/10(三) 10:00-2026/12/31(四) 23:59，本活動僅適用於2026/7/1-12/31完成保險費扣繳之交易。']
-  difficulty: [reg_period_differs, window_crosses_range]
-  verified_at: '2026-11-11'
-
-- id: taishin-pxmart-anniv
-  bank: taishin
-  url: https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260907090737422
-  title: 全聯週年慶，最高回饋6%！
-  registration: not_required
-  period: [2026-09-28, 2027-01-03]
-  note: 每週六日消費日與「第N週」限量區間都不是登錄時點；頁面「登錄」只在導覽列
-  subs:
-  - name: ''
-    slots: []
-    quotes: [2026/10/30-2026/12/3，每週六、日，於全臺「全聯」實體門市(不含大全聯), '*活動期間每週每全支付會員回饋乙次，不累贈']
-  difficulty: [negative, weekly_date_trap, nav_keyword_trap]
-  verified_at: '2026-11-11'
-
-- id: tcbbank-world-card
-  bank: tcbbank
-  url: https://www.tcbbank.com.tw/CreditCard/J_Credit_World/index.html
-  title: MasterCard世界卡
-  registration: not_required
-  period: null
-  note: 「每月1日上午10:00開放索取」是至 johoo777 網站購買索取優惠，非信用卡活動登錄；道路救援「登錄」是車籍登記，無時點。台中銀行其他活動頁（Promotion/Info.html）內容為 base64 圖片，無可引用文字
-  subs:
-  - name: ''
-    slots: []
-    quotes: ['每月1日上午10:00開放索取，每月限量優惠名額，如索取已滿，請於下月提早索取。', 需於本行網站下載申請表填寫後，以郵寄或傳真方式申辦道路救援服務登錄。]
-  difficulty: [negative, claim_not_registration, monthly_trap]
-  verified_at: '2026-11-11'
-
-- id: yuanta-applepay-20pct
-  bank: yuanta
-  url: https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6ae9eccdb90000053f09
-  title: 綁定 Apple Pay 筆筆20%回饋，最高享200元刷卡金
-  registration: required
-  period: [2026-08-18, 2026-12-31]
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-08-18T14:00+08:00', end: '2026-12-31T23:59+08:00', note: '窗口跨越範圍起點；限量40,000名贈完即止'}
-    quotes: ['*登錄期間：2026/8/18 14:00~2026/12/31 23:59止']
-  difficulty: [window_crosses_range, quota]
-  verified_at: '2026-11-11'
-
-- id: yuanta-easycard-autoload
-  bank: yuanta
-  url: https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a100c82d80000053d3a
-  title: 元大悠遊聯名卡自動加值享20%
-  registration: required
-  period: [2026-09-01, 2026-12-31]
-  note: 子活動1 主文寫「於指定時間內完成登錄」，截止時間藏在注意事項；子活動2 無登錄要求（11-05 更正：原標 unspecified_time 是漏看注意事項）
-  subs:
-  - name: 1.【自動加值享10%刷卡金回饋】
-    slots:
-    - {start: null, end: '2026-12-31T23:59+08:00', note: 主文只寫「指定時間內」，截止時間在注意事項 2)}
-    quotes: [並於指定時間內完成登錄，自動加值享10%刷卡金回饋, '並於2026年12月31日 23:59前至登錄網址完成登錄（尚未核卡前亦可登錄）']
-  - name: 2.【悠遊卡加碼10%刷卡金回饋】
-    registration: not_required
-    slots: []
-    quotes: [持元大悠遊聯名卡首次自動加值享10%刷卡金回饋]
-  difficulty: [deadline_in_notes, mixed_not_required]
-  verified_at: '2026-11-11'
-
-- id: yuanta-mastercard-linepay
-  bank: yuanta
-  url: https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6a1fbabf830000046e91
-  title: 申辦Mastercard信用卡綁定LINE Pay支付享10%回饋
-  registration: not_required
-  period: [2026-07-01, 2026-12-31]
-  subs:
-  - name: ''
-    slots: []
-    quotes: [(本活動不須登錄)]
-  difficulty: [negative, explicit_no_registration]
-  verified_at: '2026-11-11'
-
-- id: cathay-apple
+- id: cathay-shopee-dec1
   bank: cathay
-  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202609/apple
-  title: Apple直營店/Apple Store購新機消費1+1回饋雙重送
+  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1
+  title: 蝦皮購物12月購物嘉年華 (12/01~12/15)
   registration: required
-  period: ['2026-09-01', '2026-12-31']
+  period: ['2026-12-01', '2026-12-15']
+  note: 同頁其餘登錄窗口（本行官網 12/24 16:00~12/31 23:59、活動二~四 12/13~12/26）皆在新窗口前，不列；活動期間僅到 12/15 但登錄在其後
   subs:
-  - name: 活動一 刷卡金(分期)
+  - name: 活動一 12月蝦皮商城汽機車商品加碼（至蝦皮購物登錄）
     slots:
-    - {start: '2026-12-29T16:00+08:00', end: '2026-12-31T23:59+08:00', note: '第二波；第一波 10/29 16:00~10/31 23:59 在窗口外；每波限量登錄8,000名、額滿提前關閉'}
-    quotes: ['第二波 2026/12/29 16:00 至 2026/12/31 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格', '每波段各限量登錄 8,000 名']
-  - name: 活動二 CASETiFY滿額贈點
-    slots:
-    - {start: '2026-09-01T16:00+08:00', end: '2026-12-31T23:59+08:00', note: '登錄期間從活動起日 9/1 16:00 開始，跨越窗口起點；不限名額'}
-    quotes: ['須於 2026/09/01 16:00 至 2026/12/31 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格']
-  difficulty: [multi_sub, multi_batch, quota, window_crosses_range_start]
-  verified_at: '2026-11-11'
-
-- id: cathay-casetify
+    - {start: '2026-12-31T12:00+08:00', end: '2027-01-01T12:00+08:00', note: 登錄期間跨越 2027-01-01；原文年份完整寫出}
+    quotes: ['12/01-12/31 以國泰世華銀行信用卡消費蝦皮商城汽機車商品/車用商品，單筆(含一次付清或分期)滿NT$60,000且於指定期間至蝦皮汽機車館完成登錄，即可享加碼回饋8,000蝦幣 (名額有限)', '登錄期間:2026/12/31 12:00 ~ 2027/01/01 12:00']
+  difficulty: [multi_sub, window_crosses_range, reg_period_differs, quota]
+  verified_at: '2026-12-15'
+- id: cathay-kidsbonus
   bank: cathay
-  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202609/appleCASETiFY
-  title: CASETiFY台灣官網消費滿額 Apple直營/線上商店任一筆
+  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/bonus/202610/2026Q4kidsbonus
+  title: 【童樂匯專屬】期間限定！童樂匯通路 領券再加碼3%回饋
   registration: required
-  period: ['2026-09-01', '2026-12-31']
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-09-01T16:00+08:00', end: '2026-12-31T23:59+08:00', note: '登錄期間 9/1 16:00 起，跨越窗口起點；本活動不限名額登錄'}
-    quotes: ['須於 2026/09/01 16:00 至 2026/12/31 23:59 於本行官網登錄專區或國泰優惠 CUBE Rewards App 完成活動登錄始符合資格', 本活動不限名額登錄]
-  difficulty: [window_crosses_range_start, reg_period_differs]
-  verified_at: '2026-11-11'
-
-- id: cathay-shopee-travel
-  bank: cathay
-  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202506/sp-travel
-  title: 蝦皮卡指定外送、交通、旅遊最高7%
-  registration: required
-  period: ['2026-07-01', '2026-12-31']
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-22T16:00+08:00', end: '2026-12-24T23:59+08:00', note: '第二波（活動期間 10/1~12/31）的登錄窗口 12/22 16:00~12/24 23:59；第一波 9/22~9/24 在窗口外；每波限量10,000名額滿即關閉'}
-    quotes: ['第二波:2026/10/1~2026/12/31。於2026/12/22 16:00至2026/12/24 23:59開放登錄。', '每波限量登錄10,000名，額滿即關閉']
-  difficulty: [multi_batch, quota, reg_period_differs]
-  verified_at: '2026-11-11'
-
-- id: ctbc-linepay-shopee
-  bank: ctbc
-  url: https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html#lightbox_shopee
-  title: 蝦皮購物（中國信託LINE Pay卡加碼）
-  registration: required
-  period: ['2026-07-01', '2026-12-31']
-  subs:
-  - name: ''
-    slots:
-    - {start: '2026-12-06T10:00+08:00', end: null, note: '12/6 週日，條款無順延，照原日期；每月限量8,000名，登錄額滿即關閉，原文無截止時點；每季登錄一次(Q4 需重新登錄)'}
-    quotes: ['本活動每月限量登錄8,000名(每月6號10:00開放登錄)', '本活動每季登錄一次(舉例:7月登錄活動僅能參加7-9月活動，欲參加10-12月活動需重新登錄)']
-  difficulty: [monthly, quota, holiday_no_shift, per_quarter, example_sentence]
-  verified_at: '2026-11-11'
-
-- id: ctbc-linepay-overseas
-  bank: ctbc
-  url: https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html#lightbox_overseas
-  title: 不限國別國外實體店（中國信託LINE Pay信用卡）
-  registration: unspecified_time
   period: ['2026-10-01', '2026-12-31']
-  note: 原文只寫「每週二開放3,000名登錄名額」，沒有開放時刻也沒有截止時點，無法落成具體時點，故記 unspecified_time
+  note: 把 CUBE App「領取優惠券」視為登錄動作（需人複核口徑）；10月符合者 11/6~12/5 與 1月符合者 2/6 起皆在窗口外或原文未列
+  subs:
+  - name: ''
+    slots:
+    - {start: '2026-12-06T00:00+08:00', end: '2027-01-05T23:59+08:00', note: 11月符合者的領券期間；原文無時刻（記整日）}
+    - {start: '2027-01-06T00:00+08:00', end: '2027-02-05T23:59+08:00', note: 12月符合者的領券期間；原文無時刻（記整日）}
+    quotes: [11月符合活動對象 → 2026/12/6~2027/1/5 領券, 12月符合活動對象 → 2027/1/6~2027/2/5 領券, '例:10月符合活動對象，將於11/6~12/5領券，優惠券使用期限至12/5，以此類推。']
+  difficulty: [monthly, enumerated_dates, example_sentence, reg_period_differs, window_crosses_range, claim_as_registration]
+  verified_at: '2026-12-15'
+- id: cathay-okinawa
+  bank: cathay
+  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202610/jcbokinawa
+  title: 玩沖繩刷 CUBE JCB 信用卡指定商家限時獨家10%回饋！
+  registration: not_required
+  period: ['2026-10-01', '2027-03-31']
+  note: 「JCB冬日遊」是權益方案切換（2026.12.01–12.31），不是登錄；沖繩活動明寫免登錄
   subs:
   - name: ''
     slots: []
-    quotes: ['每週二開放3,000名登錄名額']
-  difficulty: [unspecified_time, weekly, quota]
-  verified_at: '2026-11-11'
-
-- id: dbs-dining
-  bank: dbs
-  url: https://www.dbs.com.tw/personal-zh/cards/offers/2026q4dining/index.html
-  title: 聚餐用星刷 筆筆享最高12%回饋
-  registration: required
-  period: ['2026-09-01', '2026-12-31']
+    quotes: [本活動免登錄，限直接使用國泰世華CUBE JCB信用卡刷卡]
+  difficulty: [negative, explicit_no_registration, switch_plan_trap]
+  verified_at: '2026-12-15'
+- id: cathay-wowprime-hotpot
+  bank: cathay
+  url: https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/dining/202612/wowprimehotpot2026
+  title: 強鍋季期間於王品集團旗下聚 日式鍋物、和牛涮日式鍋物放題、青花驕麻辣鍋適用餐廳/通路，使用王品瘋美食 App 內電子錢包「瘋Pay」綁定國泰世華信用卡(不含商務卡)結帳，即享平日最高 11.3% 回饋，週末享最高 6.3% 回饋!
+  registration: not_required
+  period: ['2026-12-01', '2027-01-31']
+  note: 全頁無登錄要求；唯一「登記」是「特約商店所在地登記為國外」；「綁定瘋Pay」是付款綁定非活動登錄
   subs:
   - name: ''
-    slots:
-    - {start: '2026-09-01T13:00+08:00', end: '2026-12-31T23:59+08:00', note: '官方以「登錄期間」整段表示，括號註明需月月登錄；依官方寫法記整段，跨越窗口起點；登錄名額無上限，回饋每月限量3,600名'}
-    quotes: ['登錄期間:2026/9/1 13:00 ~ 2026/12/31 23:59', 需月月登錄、依登錄月份計算當月消費回饋]
-  difficulty: [window_crosses_range_start, monthly_trap, quota]
-  verified_at: '2026-11-11'
-
-- id: dbs-domestictravel
-  bank: dbs
-  url: https://www.dbs.com.tw/personal-zh/cards/offers/domestictravel/index.html
-  title: 摘星假期 星級享受 國內旅遊享最高5%回饋
-  registration: required
-  period: ['2026-09-01', '2026-12-31']
-  subs:
-  - name: 三大旅遊通路回饋(每月須分別登錄)
-    slots:
-    - {start: '2026-12-01T14:00+08:00', end: '2026-12-31T23:59+08:00', note: '2026-11-14 更正：初稿記 unspecified_time，漏看下方逐月登錄時間表'}
-    quotes: ['登錄期間: 每月須分別登錄 （依登錄月份計算當月消費回饋）', '12月:2026/12/1 14:00至2026/12/31 23:59']
-  - name: 抽萬元住宿券加碼
-    slots:
-    - {start: '2026-09-01T14:00+08:00', end: '2026-12-31T23:59+08:00', note: 登錄期間整段，跨越窗口起點}
-    quotes: ['登錄期間:2026/9/1 14:00~ 2026/12/31 23:59']
-  difficulty: [multi_sub, unspecified_time, window_crosses_range_start, monthly_trap]
-  verified_at: '2026-11-11'
-
-- id: dbs-dutyfree
-  bank: dbs
-  url: https://www.dbs.com.tw/personal-zh/cards/offers/duty_free/index.html
-  title: 昇恆昌免稅店 刷星展信用卡 分期0%利率 加碼最高回饋5%
-  registration: required
-  period: ['2026-10-01', '2027-01-11']
-  subs:
-  - name: 單月活動
-    slots:
-    - {start: '2026-12-21T11:00+08:00', end: '2026-12-31T23:59+08:00', note: '12/21 為週一；10/20、11/20 在窗口外；「當月消費需當月登錄」故截止為當月月底，原文無時刻；名額有限額滿為止。2026-11-11 更正：初稿誤記 end=null，重讀原文「當月消費需當月登錄」後改為 12/31 23:59'}
-    quotes: ['當月消費需當月登錄', '10/20、11/20、12/21上午11:00於 「星展Card+信用卡數位服務」 開放登錄（名額有限，額滿為止）', '活動期間:2026/10/01~2026/12/31']
-  - name: 聖誕節加碼活動
-    slots:
-    - {start: '2026-12-21T11:00+08:00', end: '2026-12-31T23:59+08:00', note: '活動期間 12/1~1/11；2026-11-14 更正：注意事項明載登錄時間至 12/31 下午11:59，初稿誤記 end=null'}
-    quotes: ['12/21上午11:00於 「星展Card+信用卡數位服務」 開放登錄（名額有限，額滿為止）', '活動期間:2026/12/01~2027/01/11', '《活動三聖誕節加碼活動》登錄時間:2026/12/21上午11:00至2026/12/31下午11:59。']
-  difficulty: [multi_sub, enumerated_dates, reg_period_differs, quota]
-  verified_at: '2026-11-11'
-
+    slots: []
+    quotes: [使用王品瘋美食 App 內電子錢包「瘋Pay」綁定國泰世華信用卡, 凡特約商店所在地登記為國外者]
+  difficulty: [negative, keyword_trap_other_meaning, bind_not_register]
+  verified_at: '2026-12-15'
 - id: dbs-tesla
   bank: dbs
   url: https://www.dbs.com.tw/personal-zh/cards/offers/2026Tesla/index.html
-  title: TESLA 服務中心及自營鈑噴中心｜刷星展卡3期0%利率 滿額最高享4%回饋
+  title: TESLA
   registration: required
   period: ['2026-11-01', '2027-02-28']
+  note: 條款無順延，照原日期（2027.csv：1/15、2/15 皆為營業日）
   subs:
   - name: ''
     slots:
-    - {start: '2026-12-15T15:00+08:00', end: '2026-12-25T23:59+08:00', note: 【11月活動】的登錄窗口}
-    - {start: '2027-01-15T15:00+08:00', end: '2027-01-25T23:59+08:00', note: 【12月活動】的登錄窗口；【01月活動】2/15 起、【02月活動】3/15 起皆在窗口外}
-    quotes: ['【11月活動】2026/12/15 15:00 起至2026/12/25 23:59', '【12月活動】2027/1/15 15:00 起至2027/1/25 23:59']
-  difficulty: [enumerated_dates, reg_after_spend, monthly, multi_slot_per_month, window_crosses_range]
-  verified_at: '2026-11-11'
-
-- id: esun-pxpay
-  bank: esun
-  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053
-  title: 玉山信用卡綁定全盈+PAY
+    - {start: '2027-01-15T15:00+08:00', end: '2027-01-25T23:59+08:00', note: 【12月活動】的登錄窗口；【11月活動】12/15~12/25 在窗口前、【02月活動】3/15 起在窗口後}
+    - {start: '2027-02-15T15:00+08:00', end: '2027-02-25T23:59+08:00', note: 【01月活動】的登錄窗口}
+    quotes: ['【12月活動】2027/1/15 15:00 起至2027/1/25 23:59', '【01月活動】2027/2/15 15:00 起至2027/2/25 23:59']
+  difficulty: [enumerated_dates, reg_after_spend, monthly, multi_slot_per_month, quota]
+  verified_at: '2026-12-15'
+- id: dbs-donki
+  bank: dbs
+  url: https://www.dbs.com.tw/personal-zh/cards/offers/donki/index.html
+  title: DON DON DONKI 唐吉訶德 最高享8%回饋
   registration: required
-  period: ['2026-10-01', '2026-12-31']
-  note: 頁面首段期間 2026/11/4~12/31 只涵蓋「全場域加碼6%」；首綁、Unicard 各自期間 10/1~12/31；繳費專屬回饋不需登錄（無登錄字樣）故不列
+  period: ['2026-12-01', '2027-02-28']
+  note: 條款無順延；每月限量登錄 1,000 名／500 名
   subs:
-  - name: 全場域加碼6%
+  - name: ''
     slots:
-    - {start: '2026-12-01T10:00+08:00', end: '2026-12-31T23:59+08:00', note: '12月登錄；當月最後一日截止，原文無時刻；每月限量20,000名'}
-    quotes: ['12月於12/1上午10:00起開放登錄活動，於當月最後一日截止登錄', '12月登錄 (2026/12/1 10:00開放)']
-  - name: 首綁滿額禮
+    - {start: '2027-01-28T14:00+08:00', end: '2027-01-31T23:59+08:00', note: 【1月】；12/28 那段在窗口前}
+    - {start: '2027-02-25T14:00+08:00', end: '2027-02-28T23:59+08:00', note: 【2月】，終點即窗口終點 2/28}
+    quotes: ['【1月】2027/1/28下午2:00至2027/1/31下午11:59', '【2月】2027/2/25下午2:00至2027/2/28下午11:59', 當月活動限當月登錄]
+  difficulty: [monthly, month_end, enumerated_dates, quota]
+  verified_at: '2026-12-15'
+- id: dbs-honda
+  bank: dbs
+  url: https://www.dbs.com.tw/personal-zh/cards/offers/2026honda/index.html
+  title: Honda
+  registration: required
+  period: ['2026-12-01', '2027-02-20']
+  note: 登錄「起日」原文只在注意事項以「~…止登錄」寫出，未單獨標示開始；咖啡券子活動頁面無登錄字樣，判 not_required（需複核）
+  subs:
+  - name: 刷卡消費滿額禮（7-11咖啡券）
+    registration: not_required
+    slots: []
+    quotes: [限量1200名（每組四張）詳門市現場]
+  - name: 刷卡金活動（需登錄）
     slots:
-    - {start: '2026-10-01T10:00+08:00', end: '2026-12-31T23:59+08:00', note: '登錄期間整段跨越窗口起點；限量30,000名'}
-    quotes: ['2026/10/1上午10:00起開放登錄活動，於活動最後一日2026/12/31 23:59截止登錄']
-  - name: 玉山Unicard專屬全家加碼5%
+    - {start: '2027-02-15T15:00+08:00', end: '2027-02-25T23:59+08:00', note: 登錄截止 2/25 晚於活動期間結束 2/20}
+    quotes: ['活動於2027/02/15 15:00~2027/02/25 23:59止登錄', 分期消費達指定門檻並完成活動登錄，即可享回饋]
+  difficulty: [multi_sub, mixed_not_required, reg_period_differs, quota]
+  verified_at: '2026-12-15'
+- id: dbs-epp-selective
+  bank: dbs
+  url: https://www.dbs.com.tw/personal-zh/cards/offers/epp-selective/index.html
+  title: Apple Store
+  registration: required
+  period: ['2026-09-01', '2026-12-31']
+  note: 同頁「三星指定通路專屬回饋」登錄窗口 11/25~11/30、12/24~12/30 皆在窗口前，不列；頁面另有 40+ 個商店子頁共用同一份條款（本筆只收一頁）
+  subs:
+  - name: 精選商店分期滿額（每月分別登錄）
     slots:
-    - {start: '2026-12-01T10:00+08:00', end: '2026-12-31T23:59+08:00', note: '每月1日 10:00 起；12/1 週二；當月最後一日截止，原文無時刻；每月限量15,000名'}
-    quotes: ['每月於當月1日上午10:00起開放登錄活動，於當月最後一日截止登錄']
-  difficulty: [multi_sub, monthly, month_end, quota, window_crosses_range_start, enumerated_dates]
-  verified_at: '2026-11-11'
-
+    - {start: '2027-01-15T15:00+08:00', end: '2027-01-25T23:59+08:00', note: 【12月活動】的登錄窗口，晚於活動期間結束 12/31；【11月活動】12/15~12/25 在窗口前}
+    quotes: ['【12月活動】2027/1/15 15:00 起至2027/1/25 23:59', 當月消費須於指定時間至「星展Card+信用卡數位服務」登錄]
+  difficulty: [reg_after_spend, monthly, reg_period_differs, multi_sub, quota]
+  verified_at: '2026-12-15'
+- id: ubot-shopee1212
+  bank: ubot
+  url: https://activity.ubot.com.tw/aws_act/2026/20261201shopee/index.htm
+  title: 12.12狂歡生日慶
+  registration: required
+  period: ['2026-12-01', '2026-12-31']
+  note: 同頁其餘登錄時段（12/15下午3點至12/21、12/17下午3點至12/23、12/23下午3點至12/29）皆在窗口前
+  subs:
+  - name: 12/18-12/25 累積滿15,000元 刷卡金800元（限量1,000名）
+    slots:
+    - {start: '2026-12-29T15:00+08:00', end: '2027-01-04T23:59+08:00', note: 原文「12/29下午3點至1/4」未寫年份，依上下文推為 2026-12-29 ~ 2027-01-04；截止原文無時刻}
+    quotes: [12/29下午3點至1/4, 需於指定登錄開放期間完成登錄始符合活動參與資格]
+  difficulty: [window_crosses_range, year_inferred, reg_period_differs, multi_tier, quota]
+  verified_at: '2026-12-15'
+- id: ubot-visa-metro
+  bank: ubot
+  url: https://activity.ubot.com.tw/aws_act/2026/2026visa_offers/tpemetro/index.htm
+  title: 全臺捷運及指定海外大眾運
+  registration: unspecified_time
+  period: ['2026-10-01', '2027-03-31']
+  note: 原文用「報名／註冊」而非「登錄」；需報名但未寫報名開放時點（只有活動期間 2026/10/1-2027/3/31）。是否視為登錄請人複核
+  subs:
+  - name: ''
+    slots: []
+    quotes: [持卡人在Visa活動頁面進行報名，報名成功後方可參與本活動, 活動期間內持Visa卡，並成功完成 Visa Select 優選回饋註冊及活動報名]
+  difficulty: [unspecified_time, signup_wording_variant]
+  verified_at: '2026-12-15'
+- id: ubot-hilife
+  bank: ubot
+  url: https://activity.ubot.com.tw/aws_act/2026/20261111hilife/index.htm
+  title: 萊爾富翻翻樂送好禮
+  registration: not_required
+  period: ['2026-11-11', '2027-01-05']
+  note: 消費即享翻翻樂抽獎，全頁無登錄／登記字樣
+  subs:
+  - name: ''
+    slots: []
+    quotes: [享『聯邦翻翻樂』遊戲機會乙次, '每卡上限10筆，總限量66,666筆，贈品以實物為準，兌換期限至2027/1/26']
+  difficulty: [negative, no_registration_mention, window_crosses_range]
+  verified_at: '2026-12-15'
+- id: obank-samsung
+  bank: obank
+  url: https://www.o-bank.com/retail/event/event-announce/debit_20261231_14
+  title: 王道卡綁Samsung Wallet任刷爽拿新台幣100元現金回饋
+  registration: not_required
+  period: ['2026-11-16', '2027-02-28']
+  note: 全頁無登錄要求（綁定 Samsung Wallet 後刷卡即得）；唯一「登記」是「商業登記地址」
+  subs:
+  - name: ''
+    slots: []
+    quotes: [活動期間以本行簽帳金融卡首次成功綁定Samsung Wallet，再以Samsung Wallet使用本行簽帳金融卡任刷一筆一般消費即可獲得新台幣100元現金回饋, 商業登記地址或營業執照於上述國家之消費]
+  difficulty: [negative, keyword_trap_other_meaning, bind_not_register]
+  verified_at: '2026-12-15'
+- id: esun-winter-travel
+  bank: esun
+  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3005
+  title: 出發吧！冬日旅行季
+  registration: required
+  period: ['2026-12-01', '2027-02-28']
+  note: 頁面另有「活動期間:2026/10/1~2026/12/31」屬環球賞（不同活動）；本冬日旅行季登錄始點原文僅寫活動期間起日 12/1，無時刻
+  subs:
+  - name: 活動一（日本、韓國、香港、泰國、越南、新加坡）
+    slots:
+    - {start: '2026-12-01T00:00+08:00', end: '2027-02-28T23:59+08:00', note: start 取活動期間起日、原文無時刻；截止原文無時刻}
+    quotes: [活動期間登錄並於指定國家實體商店消費刷玉山信用卡, 本活動須於2027/2/28前由正卡人完成活動登錄始符合回饋資格。]
+  - name: 活動二（美國、加拿大、紐西蘭、澳洲、英國）
+    slots:
+    - {start: '2026-12-01T00:00+08:00', end: '2027-02-28T23:59+08:00', note: 同活動一；須分別登錄}
+    quotes: [若欲參加活動一及活動二，須分別完成活動登錄始具回饋資格。]
+  difficulty: [multi_sub, window_crosses_range, reg_equals_period, example_sentence]
+  verified_at: '2026-12-15'
+- id: esun-ebill
+  bank: esun
+  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8073
+  title: 帳單e化享回饋 生活簡單多e點
+  registration: required
+  period: ['2026-12-01', '2027-01-31']
+  note: 第二階段；兩個子活動登錄時段相同（僅限活動期間登錄）；活動一限量1,000名
+  subs:
+  - name: 活動一 首次申辦贈66點
+    slots:
+    - {start: '2026-12-01T00:00+08:00', end: '2027-01-31T23:59+08:00', note: '原文無時刻；截止原文無時刻；限量登錄1,000名'}
+    quotes: ['【活動一】首次申辦:贈66點玉山e point (每階段限量登錄1,000名)。', 僅限於活動期間登錄活動]
+  - name: 活動二 抽10,000點
+    slots:
+    - {start: '2026-12-01T00:00+08:00', end: '2027-01-31T23:59+08:00', note: 原文無時刻；登錄不限名額}
+    quotes: [登錄名額不限]
+  difficulty: [multi_sub, quota, window_crosses_range, reg_equals_period]
+  verified_at: '2026-12-15'
+- id: esun-volvo
+  bank: esun
+  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7021
+  title: VOLVO 專屬尊榮購車刷卡優惠
+  registration: required
+  period: ['2026-12-01', '2027-01-31']
+  note: 每月消費於次月5日10:00~20日23:59登錄；新窗口內：12月消費→1月登錄、1月消費→2月登錄；2/5 為除夕但條款無順延
+  subs:
+  - name: 12月登錄
+    slots:
+    - {start: '2027-01-05T10:00+08:00', end: '2027-01-20T23:59+08:00', note: '12月消費的登錄窗口；1/5 週二營業日；每月限1,200名'}
+    quotes: ['統一開放正卡人於活動次月5日早上10:00~次月20日23:59 於玉山銀行官網或玉山Wallet完成登錄', '例:2026/12/1~2026/12/31之活動須於2027/1/5早上10:00~2027/1/20 23:59完成登錄']
+  - name: 1月登錄
+    slots:
+    - {start: '2027-02-05T10:00+08:00', end: '2027-02-20T23:59+08:00', note: 1月消費的登錄窗口，依同一規則推得；2/5 週五為除夕假日，條款無順延}
+    quotes: [當月活動須於次月完成登錄始符合回饋資格, '每月限登錄1,200名，額滿為止']
+  difficulty: [monthly, multi_sub, quota, example_sentence, holiday_no_shift, reg_after_spend]
+  verified_at: '2026-12-15'
+- id: esun-honda
+  bank: esun
+  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7008
+  title: Honda 回廠保修享回饋
+  registration: required
+  period: ['2026-12-01', '2027-02-20']
+  note: 頁面另含已結束的 9/1~11/30 舊期（12/5 等）及 Unicard 新戶活動，不收；2月登錄的登錄窗口在 3/5~3/20，窗口外；2/5 除夕條款無順延
+  subs:
+  - name: 12月登錄
+    slots:
+    - {start: '2027-01-05T10:00+08:00', end: '2027-01-20T23:59+08:00', note: '12月消費的登錄窗口；每月限1,500名'}
+    quotes: ['登錄辦法:活動期間每月限登錄1,500名，統一開放正卡人於活動次月5日早上10:00~次月20日23:59 於玉山銀行官網或玉山Wallet完成登錄', '例:2026/12/1~2026/12/31之活動須於2027/1/5早上10:00~2027/1/20 23:59完成登錄']
+  - name: 1月登錄
+    slots:
+    - {start: '2027-02-05T10:00+08:00', end: '2027-02-20T23:59+08:00', note: 1月消費的登錄窗口，依同一規則推得；2/5 除夕條款無順延}
+    quotes: [當月活動須於次月完成登錄始符合回饋資格]
+  difficulty: [monthly, multi_sub, quota, example_sentence, holiday_no_shift, reg_after_spend]
+  verified_at: '2026-12-15'
 - id: esun-gogoro
   bank: esun
   url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=7017
   title: Gogoro購車享優惠
   registration: required
   period: ['2026-11-01', '2027-03-31']
+  note: 沿用舊條目；新窗口內：12月消費→1月登錄、1月消費→2月登錄；2/5 除夕條款無順延
   subs:
   - name: ''
     slots:
-    - {start: '2026-12-05T10:00+08:00', end: '2026-12-20T23:59+08:00', note: '11月消費的登錄窗口；12/5 週六，條款無順延；原文以 11 月為例，其餘月份依「活動次月5日10:00~次月20日23:59」推得；每月限登錄1,200名額滿為止'}
-    - {start: '2027-01-05T10:00+08:00', end: '2027-01-20T23:59+08:00', note: 12月消費的登錄窗口，依同一規則推得；2/5 起在窗口外}
+    - {start: '2027-01-05T10:00+08:00', end: '2027-01-20T23:59+08:00', note: 12月消費的登錄窗口，依規則推得；1/5 週二}
+    - {start: '2027-02-05T10:00+08:00', end: '2027-02-20T23:59+08:00', note: '1月消費的登錄窗口；2/5 為除夕，條款無順延；每月限登錄1,200名'}
     quotes: ['統一開放正卡人於活動次月5日早上10:00~次月20日23:59 於玉山銀行官網或玉山Wallet完成登錄', '例:2026/11/1~2026/11/30之活動須於2026/12/5早上10:00~2026/12/20 23:59完成登錄']
   difficulty: [monthly, reg_after_spend, holiday_no_shift, quota, example_sentence, window_crosses_range]
-  verified_at: '2026-11-11'
-
-- id: hncb-twpay
-  bank: hncb
-  url: https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/115TWPAY_ALL
-  title: 台灣Pay信用卡華南同樂會
-  registration: unspecified_time
-  period: ['2026-01-01', '2026-12-31']
-  note: 活動採登錄制、每月限量5,000戶，但原文沒有開放登錄的日期時刻也沒有截止，只說依2026年1月1日起的登錄先後排序，故記 unspecified_time
+  verified_at: '2026-12-15'
+- id: esun-xiaomi
+  bank: esun
+  url: https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0008
+  title: 台灣小米之家
+  registration: required
+  period: ['2026-11-25', '2027-01-03']
+  note: 登錄 12/15 12:00 起開放（今天起），須於活動期間內登錄；截止取活動期間末日 1/3，原文無明寫登錄截止時刻
+  subs:
+  - name: 分期滿額贈
+    slots:
+    - {start: '2026-12-15T12:00+08:00', end: '2027-01-03T23:59+08:00', note: '窗口跨越範圍起點；截止取活動期間末日（原文僅寫「需於活動期間內登錄成功」）；限量登錄1,000名額滿為止'}
+    quotes: ['登錄辦法:2026/12/15 12:00起統一開放正卡人於玉山銀行官網或玉山Wallet登錄活動，限量登錄1,000名，額滿為止。', 分期滿額贈活動需於活動期間內以正卡人資料登錄成功，始符合回饋資格]
+  difficulty: [window_crosses_range, quota, reg_period_differs, open_end]
+  verified_at: '2026-12-15'
+- id: yuanta-newcard-777
+  bank: yuanta
+  url: https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=4c11f3af6e000002bf89
+  title: 新戶申辦鑽金智富卡或分享黑啤卡消費達檻登錄享刷卡金新臺幣777元
+  registration: required
+  period: ['2026-10-01', '2026-12-31']
+  note: 活動期間止於 12/31，但登錄期限延至 2027/1/31 23:59；開放起點原文僅寫「指定時間內」，尚未核卡前亦可登錄
+  subs:
+  - name: ''
+    slots:
+    - {start: null, end: '2027-01-31T23:59+08:00', note: 主文只寫「指定時間內」，起點未載；截止在注意事項2}
+    quotes: ['登錄期限至2027/1/31 23:59止', '持卡人須於2027/1/31 23:59前至活動登錄專區完成登錄']
+  difficulty: [reg_period_differs, deadline_in_notes, window_crosses_range]
+  verified_at: '2026-12-15'
+- id: yuanta-poya
+  bank: yuanta
+  url: https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=5f5d1b56460000063396
+  title: 【寶雅】POYA Pay單筆消費滿699元贈寶雅會員點數20,000點
+  registration: not_required
+  period: ['2026-07-01', '2027-06-30']
+  note: 每月限量400名但明寫免登錄，贈完為止
   subs:
   - name: ''
     slots: []
-    quotes: ['活動採登錄制（登錄請按此），每月回饋限量5,000戶（依2026年1月1日起之活動登錄先後排序）。']
-  difficulty: [unspecified_time, quota]
-  verified_at: '2026-11-11'
-
+    quotes: [每月限量400名，免登錄，贈完為止]
+  difficulty: [negative, explicit_no_registration, monthly, quota]
+  verified_at: '2026-12-15'
+- id: yuanta-biccamera
+  bank: yuanta
+  url: https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=50cd6ed0da0000032abe
+  title: 日本BicCamera 最高享17%優惠
+  registration: not_required
+  period: ['2026-11-01', '2027-04-30']
+  note: 「免稅登錄」是在日本店內辦免稅手續，不是信用卡活動登錄；憑電子條碼優惠券現場掃描
+  subs:
+  - name: ''
+    slots: []
+    quotes: [免稅登錄說明, 出示電子條碼優惠券供門市結帳人員現場掃描]
+  difficulty: [negative, nav_keyword_trap]
+  verified_at: '2026-12-15'
+- id: tcbbank-world-card
+  bank: tcbbank
+  url: https://www.tcbbank.com.tw/CreditCard/J_Credit_World/index.html
+  title: MasterCard世界卡
+  registration: not_required
+  period: null
+  note: 沿用舊條目並以今天原文重核：「每月1日上午10:00開放索取」是至 johoo777 網站購買索取優惠，非信用卡活動登錄；道路救援「登錄」是車籍登記，無時點；頁內各優惠期間止於 2026/12/31，索取條款本身無截止。台中銀行其他活動頁多為圖片無文字
+  subs:
+  - name: ''
+    slots: []
+    quotes: ['每月1日上午10:00開放索取，每月限量優惠名額，如索取已滿，請於下月提早索取。', 需於本行網站下載申請表填寫後，以郵寄或傳真方式申辦道路救援服務登錄。]
+  difficulty: [negative, claim_not_registration, monthly_trap]
+  verified_at: '2026-12-15'
+- id: sunny-mizhao
+  bank: sunny
+  url: https://www.sunnybank.com.tw/net/Prg/ActNewsView/1909
+  title: 美兆健康管理刷陽信卡 卡友健檢優惠專案服務
+  registration: not_required
+  period: ['2026-04-01', '2027-03-31']
+  note: 「營業登記項目」是個資告知條款用語，非活動登錄；本頁是購買健檢專案的刷卡優惠價，無登錄要求
+  subs:
+  - name: ''
+    slots: []
+    quotes: ['活動日期: 2026年4月1日~2027年3月31日。', 為提供訂購、客戶管理或其他合於營業登記項目之目的]
+  difficulty: [negative, nav_keyword_trap]
+  verified_at: '2026-12-15'
+- id: kgi-clean
+  bank: kgi
+  url: https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/clean
+  title: 居家煥新 清爽生活
+  registration: not_required
+  period: ['2026-11-01', '2027-10-31']
+  note: 「每月一日」是領折扣碼（至55688平台輸入）而非登錄；頁面明寫免登錄；年終大掃除加碼 2027/1/1~2/10 是消費期間
+  subs:
+  - name: ''
+    slots: []
+    quotes: [本活動免登錄，須以凱基信用卡或指定卡別消費方可享有優惠。, 每月一日，點選下方, '年終大掃除加碼回饋:2027/1/1~2/10期間']
+  difficulty: [negative, explicit_no_registration, monthly_trap]
+  verified_at: '2026-12-15'
+- id: mega-mitsui
+  bank: mega
+  url: https://www.megabank.com.tw/personal/credit-card/event/overview/mitsuioutlet11512
+  title: MITSUI OUTLET PARK冬季好物節
+  registration: required
+  period: [2026-12-04, 2027-01-03]
+  note: 登錄 2026-12-17 14:00 開放（早於新窗口），原文未寫登錄截止、額滿即止，視為持續開放到新窗口內；活動期間至 2027-01-03
+  subs:
+  - name: ''
+    slots:
+    - {start: '2026-12-17T14:00+08:00', end: null, note: 12/17 週四；額滿即止，無登錄截止；活動期間 2026-12-04~2027-01-03 橫跨窗口起點}
+    quotes: ['活動將於2026/12/17 14:00開放登錄，限正卡持卡人登錄，數量有限，額滿即止。', 正卡持卡人須於活動登錄期間內完成登錄，始取得活動參與資格]
+  difficulty: [window_crosses_range, open_end, quota]
+  verified_at: '2026-12-15'
+- id: mega-cki
+  bank: mega
+  url: https://www.megabank.com.tw/personal/credit-card/event/overview/2026cki
+  title: 網路投保好划算 滿額最高10%回饋！
+  registration: required
+  period: [2026-02-20, 2027-02-19]
+  note: 括號「2026/2/20~3/31投保合併於2026/3/15登錄」是舉例性的合併說明，不是新窗口時點；條款無順延，1/15 週五、2/15 週一皆為營業日；同頁「金秋兆豐收」抽獎只憑保單號，不需登錄
+  subs:
+  - name: ''
+    slots:
+    - {start: '2027-01-15T14:00+08:00', end: null, note: 每月限量200名，登錄額滿即關閉；條款無順延}
+    - {start: '2027-02-15T14:00+08:00', end: null, note: 2/15 週一為營業日（春節假期已結束）；條款無順延}
+    quotes: ['活動將於每月15日14:00分別開放登錄', 登錄額滿即關閉, 每月限量登錄200名]
+  difficulty: [monthly, quota, open_end, example_sentence, holiday_no_shift]
+  verified_at: '2026-12-15'
+- id: mega-bt21
+  bank: mega
+  url: https://www.megabank.com.tw/personal/credit-card/event/overview/bt21welcomegift2026h1
+  title: 宇宙明星BT21信用卡新戶首刷禮
+  registration: required
+  period: [2026-01-01, 2026-12-31]
+  note: 登錄窗口 2026-01-12 10:00 起至 2027-01-08，期間(申辦期)與登錄窗口不同，登錄窗口橫跨新窗口起點；「2027/1/15 前請款」是消費請款入帳期限，不是登錄時點
+  subs:
+  - name: ''
+    slots:
+    - {start: '2026-01-12T10:00+08:00', end: '2027-01-08T23:59+08:00', note: 1/8 截止原文無時刻；若額滿將提前關閉}
+    quotes: [登錄時間自2026/1/12 上午10時起開放登錄至2027/1/8, 參加本活動之持卡人需於2027/1/8前至本行網站完成登錄, 若額滿將提前關閉不另行通知]
+  difficulty: [window_crosses_range, reg_period_differs, quota]
+  verified_at: '2026-12-15'
+- id: mega-hakka
+  bank: mega
+  url: https://www.megabank.com.tw/personal/credit-card/event/overview/11512hakkacoin
+  title: 客家幣2.0 加碼抽數位券50元
+  registration: not_required
+  period: [2026-12-15, 2027-03-31]
+  note: 頁面只有「領取客家幣」「使用完畢」「抽獎」，沒有任何登錄要求；領取是向客委會的台灣行動支付APP領幣，不是向兆豐登錄
+  subs:
+  - name: ''
+    slots: []
+    quotes: ['活動期間:2026/12/15~2027/3/31', '活動期間使用「台灣行動支付」APP完成領取客家幣且於2027/3/31 23:59前「使用完畢」者，即符合「客家幣」加碼數位券']
+  difficulty: [negative]
+  verified_at: '2026-12-15'
+- id: mega-twpay-mibaba
+  bank: mega
+  url: https://www.megabank.com.tw/personal/credit-card/event/overview/twpaymibaba
+  title: It’s「米」Time！刷台灣Pay享20%回饋
+  registration: not_required
+  period: [2026-09-25, 2027-03-31]
+  note: 頁尾「台灣Pay信用卡掃碼購物享1.5%回饋（需登錄）」是另一檔推薦活動的連結，不是本活動條件；本活動掃碼消費即回饋，無登錄
+  subs:
+  - name: ''
+    slots: []
+    quotes: [用戶於活動地點單筆消費不限金額可享20%現金回饋, 台灣Pay信用卡掃碼購物享1.5%回饋（需登錄）]
+  difficulty: [negative, nav_keyword_trap]
+  verified_at: '2026-12-15'
+- id: mega-twpay-pchome
+  bank: mega
+  url: https://www.megabank.com.tw/personal/credit-card/event/overview/twppchome202611
+  title: 台灣Pay×PChome 24h購物．最高享10%P幣歡樂送
+  registration: not_required
+  period: [2026-11-06, 2027-01-31]
+  note: 頁尾「（需登錄）」屬推薦的另一活動；本活動只要求 PChome24h 會員以台灣Pay金融卡/帳戶付款，無登錄
+  subs:
+  - name: ''
+    slots: []
+    quotes: [活動期間內用戶於PChome24h購物網站或以PChome24h購物APP消費, 台灣Pay信用卡掃碼購物享1.5%回饋（需登錄）]
+  difficulty: [negative, nav_keyword_trap]
+  verified_at: '2026-12-15'
+- id: scsb-jcb-japan
+  bank: scsb
+  url: https://www.scsb.com.tw/content/card/news_230320.html
+  title: 暢遊日本！百貨、家電、藥粧刷上海商銀JCB卡享回饋
+  registration: not_required
+  period: [2026-04-01, 2027-04-30]
+  note: 頁面唯一的「登錄」是 LUUP APP 內「優惠券登錄畫面」輸入優惠碼，屬第三方 APP，不是銀行活動登錄；其餘各子優惠為出示優惠券／頁面即享，無登錄
+  subs:
+  - name: ''
+    slots: []
+    quotes: [優惠券登錄畫面, '活動時間:2026/03/01~2027/02/28', 結帳出示本活動頁面，可享現折1千日圓優惠]
+  difficulty: [negative, nav_keyword_trap]
+  verified_at: '2026-12-15'
+- id: hncb-poya
+  bank: hncb
+  url: https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/11511+PAY
+  title: 寶雅POYA購物x台灣Pay享萬點回饋！
+  registration: not_required
+  period: [2026-12-03, 2027-02-02]
+  note: 活動對象需為寶雅會員並出示會員資格，但全文沒有登錄／登記要求；回饋總額度額滿為止
+  subs:
+  - name: ''
+    slots: []
+    quotes: [自2026年12月3日起至2027年2月2日止。, 用戶於結帳時請出示會員資格證明, 本活動回饋總金額上限115萬元，額滿為止]
+  difficulty: [negative, quota]
+  verified_at: '2026-12-15'
+- id: sinopac-lion
+  bank: sinopac
+  url: https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/814407078.html
+  title: 旅遊優惠輕鬆享（雄獅旅遊 2026/12/1-2027/3/31 兩檔）
+  registration: not_required
+  period: [2026-12-01, 2027-03-31]
+  note: 本筆只收錄同頁在新窗口仍有效的兩檔雄獅旅遊優惠（折扣碼／告知業務人員），皆無登錄；同頁其餘需登錄活動（10/15、11/15、12/15 15:00 開放者）活動期間皆止於 2026-12-31，不在新窗口；「需登錄，請點選上方圖片」屬上一檔「國外交易單筆分期」
+  subs:
+  - name: 雄獅旅遊 國外機加酒，分期滿額最高享現折800元
+    slots: []
+    quotes: ['活動期間:2026/12/1-2027/3/31 (如活動額滿將提前結束)', 每會員限領乙組折扣碼]
+  - name: 雄獅旅遊 分期買團體行程，滿額最高折2,000元
+    slots: []
+    quotes: [持卡人需於刷卡前主動告知雄獅旅遊業務人員欲使用永豐卡分期優惠]
+  difficulty: [negative, multi_sub, nav_keyword_trap]
+  verified_at: '2026-12-15'
+- id: chb-yijin
+  bank: chb
+  url: https://www.bankchb.com/frontend/bonusDetail.jsp?id=3742
+  title: 【其他優惠】億進寢具『億進買好眠，彰銀送好禮』
+  registration: required
+  period: [2026-11-01, 2027-02-28]
+  note: 活動一（現場滿額贈禮券）免登錄；只有活動二（綁定台灣Pay信用卡）需登錄，每月 1 號 10:00 開放至當月月底
+  subs:
+  - name: 活動一 單筆滿額現場贈新光三越禮券
+    registration: not_required
+    slots: []
+    quotes: ['單筆消費達5,000元(含)以上，現場送『新光三越禮券100元』乙份']
+  - name: 活動二 綁定台灣PAY信用卡，單筆消費滿額贈
+    registration: required
+    slots:
+    - {start: '2027-01-01T10:00+08:00', end: '2027-01-31T23:59+08:00', note: 1/1 為開國紀念日（假日）但條款無順延，照原日期；截止「當月月底」原文無時刻}
+    - {start: '2027-02-01T10:00+08:00', end: '2027-02-28T23:59+08:00', note: 2/1 週一為營業日；截止「當月月底」原文無時刻（2/28 為和平紀念日，條款無順延）}
+    quotes: ['當月活動於當月1號10:00(以本行電腦系統時間為準)開放登錄至當月月底', '活動期間:2026年11月1日至2027年02月28日']
+  difficulty: [multi_sub, monthly, month_end, quota, holiday_no_shift]
+  verified_at: '2026-12-15'
+- id: chb-nagoya-jcb
+  bank: chb
+  url: https://www.bankchb.com/frontend/bonusDetail.jsp?id=3671
+  title: 【其它優惠】刷彰銀JCB卡暢遊愛知縣名古屋享獨家優惠！
+  registration: not_required
+  period: [2026-08-01, 2027-03-31]
+  note: 頁面含「指定登錄」類字眼以外的多段活動期間（含 2027/1/1 起第二階段），但明寫活動免登錄
+  subs:
+  - name: ''
+    slots: []
+    quotes: [活動免登錄。, '②第二階段:2027年1月1日起至2027年3月31日止。']
+  difficulty: [negative, multi_sub, window_crosses_range]
+  verified_at: '2026-12-15'
+- id: first-icash-jp
+  bank: first
+  url: https://card.firstbank.com.tw/sites/card/zh_TW/1565705367638
+  title: 新卡友日韓消費5%回饋
+  registration: required
+  period: [2026-07-01, 2026-12-31]
+  note: 活動期間止於 2026.12.31，但登錄期間延至 2027.1.31；例1~例3 的日期為舉例
+  subs:
+  - name: ''
+    slots:
+    - {start: '2026-07-01T00:00+08:00', end: '2027-01-31T23:59+08:00', note: 登錄期間原文僅寫日期，起訖無時刻；限量 1 萬名額滿即關閉}
+    quotes: [登錄期間 2026.7.1~2027.1.31, 限量登錄1萬名，額滿即關閉登錄系統]
+  difficulty: [reg_period_differs, window_crosses_range, quota, example_sentence]
+  verified_at: '2026-12-15'
+- id: first-yearend-party
+  bank: first
+  url: https://card.firstbank.com.tw/sites/card/zh_TW/1565696424839
+  title: 尾牙春酒刷一銀卡 滿額贈3,888元紅包
+  registration: required
+  period: [2026-12-01, 2027-03-20]
+  subs:
+  - name: ''
+    slots:
+    - {start: '2026-12-01T00:00+08:00', end: '2027-03-20T23:59+08:00', note: 登錄期間原文僅寫日期，起訖無時刻；活動限量 200 筆}
+    quotes: [登錄期間 2026.12.1~2027.3.20, 本活動需登錄，活動期間限量200筆，額滿將於本活動頁公告。]
+  difficulty: [reg_equals_period, window_crosses_range, quota]
+  verified_at: '2026-12-15'
+- id: first-chanfeng
+  bank: first
+  url: https://card.firstbank.com.tw/sites/card/zh_TW/1565714658816
+  title: 禪風茶樓刷卡優惠 滿額現折300元
+  registration: not_required
+  period: [2027-01-01, 2027-12-31]
+  note: 全頁無登錄要求；只有結帳時告知使用優惠
+  subs:
+  - name: ''
+    slots: []
+    quotes: [結帳時請告知使用第一銀行信用卡優惠並刷卡支付全額方享優惠，離櫃之後不予補贈。]
+  difficulty: [negative]
+  verified_at: '2026-12-15'
+- id: taishin-sunrise-dutyfree
+  bank: taishin
+  url: https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260903141803056
+  title: 昇恆昌免稅店刷聯名卡，滿額贈20吋雙開式行李箱、刷卡金2千元
+  registration: required
+  period: [2026-09-22, 2027-01-11]
+  note: 頁面含三段登錄（9/22-10/31、10/1-12/31、12/1-2027/1/11），只有聖誕節加碼這段與新窗口有交集
+  subs:
+  - name: 聖誕節加碼 滿額登錄贈2,000元刷卡金
+    slots:
+    - {start: '2026-12-01T10:00+08:00', end: '2027-01-11T23:59+08:00', note: 登錄期間 12/1 起跨入新窗口，至 2027/1/11 止；總限量 100 份}
+    quotes: ['登錄期間:2026/12/1(10:00) – 2027/01/11 (23:59)', '滿15萬元，登錄贈「刷卡金2,000元」乙份 (總限量100份)']
+  difficulty: [multi_sub, window_crosses_range, quota]
+  verified_at: '2026-12-15'
+- id: taishin-overseas-installment
+  bank: taishin
+  url: https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20260630112228562
+  title: 海外/航空、旅行社消費分期享3.88%起優惠利率
+  registration: required
+  period: [2026-10-01, 2027-03-31]
+  note: 原文只寫「活動期間登錄本活動」，登錄期間視同活動期間，無額外時刻
+  subs:
+  - name: ''
+    slots:
+    - {start: '2026-10-01T00:00+08:00', end: '2027-03-31T23:59+08:00', note: 登錄期間＝活動期間，原文無時刻}
+    quotes: [活動期間登錄本活動「分3期享3.88%利率」後, '享以下分期優惠利率(需登錄):']
+  difficulty: [reg_equals_period, window_crosses_range]
+  verified_at: '2026-12-15'
+- id: taishin-ogs-presale
+  bank: taishin
+  url: https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261210174144656
+  title: 台新銀行頑童OGS台北大巨蛋演唱會 Richart卡優先購
+  registration: unspecified_time
+  period: [2027-01-15, 2027-03-21]
+  note: 須先完成本色會員註冊與拓元會員，但註冊期間原文只說 12/17 看公告；1/15 12:00-18:00 是優先購票時段不是登錄時點
+  subs:
+  - name: ''
+    slots: []
+    quotes: ['本色會員註冊期間:請於2026/12/17關注本色官方網站公告', '台新Richart卡友優先購:2027/1/15(五) 12:00 - 18:00']
+  difficulty: [unspecified_time, example_sentence]
+  verified_at: '2026-12-15'
+- id: taishin-womenrun
+  bank: taishin
+  url: https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261028162053153
+  title: 2027台新女子路跑，刷台新卡報名最高8折
+  registration: not_required
+  period: [2026-11-10, 2027-02-25]
+  note: 「報名期間」是賽事報名，不是信用卡活動登錄；全頁無登錄要求
+  subs:
+  - name: ''
+    slots: []
+    quotes: ['報名期間2026/11/10 16:00~2027/2/25 17:00止', 本活動僅限線上報名使用台新卡(含簽帳金融卡)全卡友支付全額款始得享有]
+  difficulty: [negative, quota, window_crosses_range]
+  verified_at: '2026-12-15'
+- id: dbs-volvo
+  bank: dbs
+  url: https://www.dbs.com.tw/personal-zh/cards/offers/2026volvo/index.html
+  title: VOLVO
+  registration: required
+  period: [2026-12-01, 2027-01-31]
+  note: 活動期間 12/1 起，但登錄窗口只有單一時段（晚於活動起日）
+  subs:
+  - name: ''
+    slots:
+    - {start: '2027-01-24T15:00+08:00', end: '2027-01-29T23:59+08:00'}
+    quotes: ['活動於2027/01/24 15:00~2027/01/29 23:59止登錄，登錄名額有限，額滿即止。']
+  difficulty: [reg_period_differs, window_crosses_range, quota]
+  verified_at: '2026-12-15'
+- id: taipei_fubon-honda
+  bank: taipei_fubon
+  url: https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000325
+  title: Honda分期送好禮
+  registration: not_required
+  period: [2026-12-01, 2027-02-20]
+  subs:
+  - name: ''
+    slots: []
+    quotes: ['另單筆分期滿NT$7,000(含)以上， 送『掌廚可樂膳 輕量不銹鋼防燙馬克杯』乙份(限量2,000份)']
+  difficulty: [negative, quota, window_crosses_range]
+  verified_at: '2026-12-15'
