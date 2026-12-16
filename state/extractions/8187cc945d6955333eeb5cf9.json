@@ -1,0 +1,22 @@
+{
+ "key": "8187cc945d6955333eeb5cf9",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-16T01:40:18+00:00",
+ "title": "CUBE慶生月Q1活動",
+ "duration_ms": 11913,
+ "cost_usd": 0.057682,
+ "usage": {
+  "input": 2,
+  "output": 511,
+  "cache_creation": 13142,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": "活動對象得自行創建團隊或透過邀請連結加入團隊，惟同時僅能加入一個團隊。"
+  },
+  "subs": []
+ }
+}

@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-15T09:26:44+08:00",
- "llm_calls": 3,
+ "observed_at": "2026-12-16T09:24:31+08:00",
+ "llm_calls": 11,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 3,
-  "input_tokens": 6,
-  "output_tokens": 2380,
-  "cache_creation_tokens": 28202,
-  "cache_read_tokens": 2241,
-  "total_tokens": 32829,
-  "cost_usd": 0.1371,
-  "llm_seconds": 21.7
+  "calls": 11,
+  "input_tokens": 22,
+  "output_tokens": 9148,
+  "cache_creation_tokens": 88691,
+  "cache_read_tokens": 17928,
+  "total_tokens": 115789,
+  "cost_usd": 0.4499,
+  "llm_seconds": 113.5
  },
  "publishable": true,
  "messages": [],
@@ -21,8 +21,8 @@
    "bank_name": "國泰世華",
    "status": "ok",
    "entry_url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
-   "stubs": 134,
-   "activities": 126,
+   "stubs": 135,
+   "activities": 124,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -65,8 +65,8 @@
    "bank_name": "玉山銀行",
    "status": "ok",
    "entry_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-   "stubs": 155,
-   "activities": 150,
+   "stubs": 153,
+   "activities": 148,
    "detail_failures": 1,
    "message": "1 頁明細讀不到，這些活動未收錄",
    "carried": 0
@@ -76,8 +76,8 @@
    "bank_name": "第一銀行",
    "status": "ok",
    "entry_url": "https://card.firstbank.com.tw/sites/card/touch/1565690686288",
-   "stubs": 180,
-   "activities": 177,
+   "stubs": 182,
+   "activities": 179,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -162,13 +162,13 @@
   {
    "bank_id": "taipei_fubon",
    "bank_name": "台北富邦銀行",
-   "status": "partial",
+   "status": "ok",
    "entry_url": "https://cardpromote.taipeifubon.com.tw/promotion/Result",
    "stubs": 9,
-   "activities": 168,
+   "activities": 9,
    "detail_failures": 0,
-   "message": "筆數由 168 掉到 9（超過 40%），沿用上一輪資料",
-   "carried": 168
+   "message": "",
+   "carried": 0
   },
   {
    "bank_id": "taishin",

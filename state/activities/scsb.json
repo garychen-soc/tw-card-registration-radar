@@ -50,7 +50,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "82b86514044e61ff",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -71,7 +71,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "483cd3e00b764c1e",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -119,44 +119,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "a31d399ccb2d4205",
-  "observed_at": "2026-12-15T09:26:44+08:00",
-  "stale": false
- },
- {
-  "id": "scsb-0f56cc5d8d",
-  "bank_id": "scsb",
-  "bank_name": "上海商銀",
-  "title": "生活小確幸!一般消費滿額 7-11、全家指定支付最高享5%",
-  "aliases": [],
-  "url": "https://www.scsb.com.tw/content/card/hotPage/4704",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "&nbsp; 生活小確幸!一般消費滿額 ...",
-  "category": "卡片優惠",
-  "registration": "required",
-  "registration_quote": "本行信用卡正卡持卡人(下稱持卡人)須至本行網站完成登錄",
-  "subs": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [
-     "須於當月完成登錄始可參加當月活動",
-     "惟須於當月月底前完成登錄"
-    ],
-    "reregister": "once",
-    "reregister_quote": "活動期間登錄一次即可",
-    "order": "retroactive_ok",
-    "order_quote": "例:吳小姐於2026/7/31完成登錄活動，8月底將計算商店交易日為2026/7/1-7/31之交易",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
-  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
-  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
-  "review": [],
-  "content_hash": "8648e7b8af63ee64",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -194,7 +157,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "9415b0a7e029e203",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -215,7 +178,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "ac2a41f5f66e5403",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -236,7 +199,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "89a1eaa976aaf900",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -257,7 +220,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "ba727baf3d2e2c2b",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -278,7 +241,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "6bcdae4768d9ef35",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -299,7 +262,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "384c9a384ca98a6f",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -320,7 +283,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "dc789e6837fb8640",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -386,7 +349,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "f9b4a247603f0f6c",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -407,7 +370,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "68a3775f1c16462e",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -430,7 +393,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "b4ff6ce3e42ab704",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -451,7 +414,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "5d42d59d005f2757",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -465,14 +428,14 @@
   "period_end": "2027-04-30",
   "summary": "",
   "category": "卡片優惠",
-  "registration": "not_required",
-  "registration_quote": "結帳出示本活動頁面，可享現折1千日圓優惠。",
+  "registration": "unknown",
+  "registration_quote": "",
   "subs": [],
   "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
-  "content_hash": "baeda81c11d64f21",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "content_hash": "a8caa4e731b27d22",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -493,7 +456,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "40a839a562352daf",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -514,7 +477,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "da62e90733fa6d1f",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -580,7 +543,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "78904cb0d10d3706",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -601,7 +564,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "42914c20f786da38",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -622,7 +585,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "ebba8e5bd118449a",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  },
  {
@@ -643,7 +606,43 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "25c97814734e50d2",
-  "observed_at": "2026-12-15T09:26:44+08:00",
+  "observed_at": "2026-12-16T09:24:31+08:00",
+  "stale": false
+ },
+ {
+  "id": "scsb-ee7d5a761b",
+  "bank_id": "scsb",
+  "bank_name": "上海商銀",
+  "title": "生活小確幸!一般消費滿額 7-11、全家指定支付最高享5%",
+  "aliases": [],
+  "url": "https://www.scsb.com.tw/content/card/hotPage/6001",
+  "period_start": "2026-07-01",
+  "period_end": "2026-12-31",
+  "summary": "生活小確幸!一般消費滿額 7-11、全家指...",
+  "category": "卡片優惠",
+  "registration": "required",
+  "registration_quote": "本行信用卡正卡持卡人(下稱持卡人)須至本行網站完成登錄",
+  "subs": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [
+     "須於當月完成登錄始可參加當月活動"
+    ],
+    "reregister": "once",
+    "reregister_quote": "活動期間登錄一次即可",
+    "order": "retroactive_ok",
+    "order_quote": "例:吳小姐於2026/7/31完成登錄活動，8月底將計算商店交易日為2026/7/1-7/31之交易",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
+  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
+  "review": [],
+  "content_hash": "78760884e6f4784d",
+  "observed_at": "2026-12-16T09:24:31+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,22 @@
+{
+ "key": "7576886f1537e8006c4d2195",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-16T01:40:18+00:00",
+ "title": "CUBE信用卡，美味與回饋上桌！",
+ "duration_ms": 11914,
+ "cost_usd": 0.049766000000000005,
+ "usage": {
+  "input": 2,
+  "output": 265,
+  "cache_creation": 11778,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "完成任務後，本行預計於次月10日內將匯入專屬優惠券"
+  },
+  "subs": []
+ }
+}

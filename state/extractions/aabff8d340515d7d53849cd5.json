@@ -1,0 +1,73 @@
+{
+ "key": "aabff8d340515d7d53849cd5",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-16T01:40:38+00:00",
+ "title": "iLEO數位帳戶開戶加碼禮",
+ "duration_ms": 10354,
+ "cost_usd": 0.0320522,
+ "usage": {
+  "input": 2,
+  "output": 1110,
+  "cache_creation": 5125,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "透過活動網頁登錄成功並完成當月(每月1號~月底日)刷卡消費"
+  },
+  "subs": [
+   {
+    "name": "【iLEO數位帳戶開戶加碼禮】",
+    "rules": [
+     {
+      "quote": "每月1日開放當月份登錄",
+      "kind": "monthly",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [
+       1
+      ],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "每月1日開放當月份登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 700,
+     "quote": "依登錄順序每月限量700名"
+    }
+   },
+   {
+    "name": "【數存新戶綁定台灣Pay】",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

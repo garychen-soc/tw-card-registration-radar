@@ -1,0 +1,71 @@
+{
+ "key": "640e0f7688d0f7c0b0edccab",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-16T01:41:18+00:00",
+ "title": "MaiCoin聯名卡",
+ "duration_ms": 12287,
+ "cost_usd": 0.0646322,
+ "usage": {
+  "input": 2,
+  "output": 1014,
+  "cache_creation": 13510,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "指定通路刷聯邦MaiCoin聯名卡\n完成登錄享筆筆3%刷卡金。"
+  },
+  "subs": [
+   {
+    "name": "Uber Eats、foodpanda",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 6000,
+     "quote": "限量登錄6,000名/月"
+    }
+   },
+   {
+    "name": "聯邦陪您輕鬆玩世界",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 12000,
+     "quote": "限量登錄12,000名/月"
+    }
+   },
+   {
+    "name": "一卡通多重活動(消費滿額)",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "須先同意加入一卡通綠點回饋後，方可獲得本次活動回饋點數並開始累積一卡通綠點"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
