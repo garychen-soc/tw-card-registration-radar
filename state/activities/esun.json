@@ -110,7 +110,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "141553fe46e45d87",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -160,7 +160,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "03892baae9de56a9",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -181,7 +181,28 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "76f89d2a6db313ad",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "esun-028ced0f1d",
+  "bank_id": "esun",
+  "bank_name": "玉山銀行",
+  "title": "遠東百貨 週年慶",
+  "aliases": [],
+  "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1002",
+  "period_start": "2027-01-01",
+  "period_end": "2027-01-20",
+  "summary": "滿額最高贈5,000元商品券!",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+  "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
+  "review": [],
+  "content_hash": "5c31622a156f773b",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -247,7 +268,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "1772cc4d33edc23a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -285,7 +306,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d83db03df7273265",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -306,7 +327,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "c47f5f5e54fb57e1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -327,7 +348,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "ba821df18a89008d",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -348,7 +369,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "aad268c7d456f8f2",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -369,7 +390,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "98c6a46077f118fd",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -390,7 +411,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "518ec6732d762fb3",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -411,7 +432,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "f87af31f288d3d27",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -432,7 +453,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "87a1e309d247d6ed",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -453,7 +474,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b2119fe79e26d801",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -474,7 +495,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "4ac672305cb614c6",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -495,7 +516,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "53d71cc88c76543a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -516,7 +537,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "ee72997740118e05",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -537,7 +558,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "2ce2231387ed98c3",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -557,19 +578,6 @@
    {
     "name": "活動一、單筆滿額最高贈玉山e point 200點",
     "slots": [
-     {
-      "start": "2026-11-15T17:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登錄時間:2026/10/15、2026/11/15、2026/12/15 17:00 起",
-       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015"
-      }
-     },
      {
       "start": "2026-12-15T17:00:00+08:00",
       "end": null,
@@ -598,19 +606,6 @@
    {
     "name": "活動二、單筆保費達10,000元，再加碼贈玉山e point 50點",
     "slots": [
-     {
-      "start": "2026-11-15T17:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "enumerated",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登錄時間:2026/10/15、2026/11/15、2026/12/15 17:00 起",
-       "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10015"
-      }
-     },
      {
       "start": "2026-12-15T17:00:00+08:00",
       "end": null,
@@ -641,7 +636,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "7aba93b470cc4923",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -662,7 +657,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "c622f2786ea7d3d2",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -824,7 +819,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b547b8b6a190e362",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -902,7 +897,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "a4f65589575064f0",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -923,7 +918,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "50461a596d6d9238",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1012,7 +1007,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "7cf93e96c5cd802f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1077,7 +1072,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "89db526a4b36591d",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1125,7 +1120,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "3ff4559af976bd80",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1187,7 +1182,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "dbef7dd4f098800a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1208,7 +1203,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "044aadd01f1ac58a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1229,7 +1224,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "6b6446e3b35c761e",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1250,7 +1245,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b6d32ef0445916b9",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1312,7 +1307,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d621f25b093a00f1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1333,7 +1328,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "bde5e82797c6c2fe",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1354,7 +1349,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e347a3526512132a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1375,7 +1370,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b5b2dace66f216e9",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1396,7 +1391,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "3ca57b31b9e8c881",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1417,7 +1412,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "39a9fecc320d8726",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1438,7 +1433,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d7bb2be9f846e30c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1459,7 +1454,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "16cfc8e50d9501fa",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1480,7 +1475,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "9e6dfb0fe2a003c5",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1501,7 +1496,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "3c029307f6adda74",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1551,7 +1546,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "40f534fc4ce1667e",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1572,30 +1567,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b07a0a95fb9fbbef",
-  "observed_at": "2026-12-16T09:24:31+08:00",
-  "stale": false
- },
- {
-  "id": "esun-3dfb943bbd",
-  "bank_id": "esun",
-  "bank_name": "玉山銀行",
-  "title": "百貨週年慶",
-  "aliases": [],
-  "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=10011",
-  "period_start": null,
-  "period_end": null,
-  "summary": "刷玉山卡享好禮，開啟「本月推薦」解鎖專屬回饋!",
-  "category": "",
-  "registration": "unknown",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
-  "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
-  "review": [
-   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
-  ],
-  "content_hash": "55636e3ebc50121b",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1672,7 +1644,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "cda91aeda588156f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1693,7 +1665,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "103e00a25da0c11c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1879,7 +1851,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "bbd4b13b791d55da",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1900,7 +1872,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "82957dadc41ff420",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1964,7 +1936,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "8241b3b2888e2662",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1985,7 +1957,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "da7726c94229f2d5",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2006,7 +1978,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "aad5da8cb30aa70e",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2027,7 +1999,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "760dfde3f1debffc",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2048,7 +2020,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "21f9b7c5188d48ec",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2069,7 +2041,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "37e57907f23e0b03",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2090,7 +2062,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "2e6c43fd9908b56f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2111,7 +2083,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "a9c9955658febcd3",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2132,7 +2104,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e7d150110f111200",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2153,7 +2125,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "de81a616c44ecd0c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2174,7 +2146,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "557cd565973f9d6a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2224,7 +2196,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "15b5552883d49c9c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2245,7 +2217,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "965125798a2721c1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2266,7 +2238,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "ab3095f0ff4072d7",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2344,7 +2316,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "518a673c3abf4b6f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2365,7 +2337,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "ec2aa869881f6b8d",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2386,7 +2358,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "5a717739a75180c9",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2407,7 +2379,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "95467bfcb132256b",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2428,7 +2400,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "32a5953abd716cd4",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2466,7 +2438,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "31428a8de549f381",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2487,7 +2459,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "f364c61aa6fdfcce",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2508,7 +2480,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "0db680479a1d5651",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2529,7 +2501,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e81255e685e3f875",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2607,7 +2579,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "cd309be473682cdc",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2643,7 +2615,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "626af24b4e810ede",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2664,7 +2636,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e753791a5c32ca02",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2685,7 +2657,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b1767dede84444da",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2706,7 +2678,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "efbf1a61867fbd1c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2783,7 +2755,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "dbb0e4e3e7f5ab73",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2833,7 +2805,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "0db35c3d304d1f41",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2854,7 +2826,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "3737fadcedc27b71",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2875,7 +2847,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "927f0e942bcb58f2",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2896,7 +2868,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "73d98cc55e3cce66",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2917,7 +2889,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "9dceb794137309c1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2938,7 +2910,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "9437bcf4b02676ad",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2959,7 +2931,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "3267b82610813d76",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3013,7 +2985,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e1b864659185d710",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3034,7 +3006,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "6c616283474e9b99",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3055,7 +3027,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d3fc622b6e9f1872",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3076,7 +3048,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b9eda9ae0ddcfd50",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3155,7 +3127,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e064117743734d71",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3191,7 +3163,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "3dc59f62d2e873ca",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3258,7 +3230,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "666b98dcc84f2e0c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3279,7 +3251,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "886f1d1283bca334",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3300,7 +3272,28 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "548d2bc9302e7a0a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "esun-957e44bdf4",
+  "bank_id": "esun",
+  "bank_name": "玉山銀行",
+  "title": "麗寶OUTLET MALL",
+  "aliases": [],
+  "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=1063",
+  "period_start": "2026-12-18",
+  "period_end": "2027-01-03",
+  "summary": "聖誕跨年活動",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+  "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
+  "review": [],
+  "content_hash": "081891cdcc626dac",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3338,7 +3331,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "37ded9148f7307b1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3359,7 +3352,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "720e8a9b7c4b7170",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3380,7 +3373,28 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "27bce0270c0c091a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "esun-9e5f4b3bc8",
+  "bank_id": "esun",
+  "bank_name": "玉山銀行",
+  "title": "Apple Rewards Store",
+  "aliases": [],
+  "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0017",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-31",
+  "summary": "開台慶優惠 享限時回饋與多重好禮",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
+  "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
+  "review": [],
+  "content_hash": "bd510a3e0a9f7c3a",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3401,7 +3415,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "97981a8e96ae922f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3543,7 +3557,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "1db54269ea530936",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3564,7 +3578,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "ba648db94e18a0ce",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3585,7 +3599,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "443507789b1bb39f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3606,7 +3620,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "0b1b20e96fe37a08",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3627,7 +3641,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "98a92cb2cc3bd107",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3677,7 +3691,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "c380262698b65f9f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3698,7 +3712,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "f26177ca9d79eaf7",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3719,7 +3733,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "4331edcae2bfd4df",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3740,7 +3754,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "a2b5ce2fbe60b949",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3761,7 +3775,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "99d64ed9ff3e28f1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3782,7 +3796,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "34a74ad6e967d98c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3803,7 +3817,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "108e85a3b955e2c4",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3851,7 +3865,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e0ed6ee670c73751",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -3872,7 +3886,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "cf5ba27ccc3639a2",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4132,7 +4146,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "6ec199bfeeab919d",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4197,7 +4211,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d9350ab7487132f2",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4218,7 +4232,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "84b30b93e22e8b61",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4239,7 +4253,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d1c196f21eb3eaf3",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4260,7 +4274,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "d043504029376ffe",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4323,7 +4337,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "c0e3942ceb449ab6",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4344,7 +4358,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "538549ea0ecce988",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4365,7 +4379,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "2aaefb382a6ebc34",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4386,7 +4400,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "963ef8a005c61956",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4448,7 +4462,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b9a880fa4c2c1380",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4526,7 +4540,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "1cae13f2033d07f4",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4576,7 +4590,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "f00dbe04e0796e18",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4597,7 +4611,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "baf7f82935623570",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4647,7 +4661,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "4ed0a94a4ce65b8c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4685,7 +4699,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e1b8ca5330370ec4",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4706,7 +4720,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "3e9bbfbf6c6504cb",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4784,7 +4798,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "b11168a39aed417c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4805,7 +4819,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "8adf2fb502084cf7",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4841,7 +4855,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e3a3ea26655a9e0f",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4862,7 +4876,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e7fd6c9e2ce38f52",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4882,8 +4896,8 @@
   "portal_url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shops",
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
-  "content_hash": "9f25ef4b1b371173",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "content_hash": "84d85e4ffbeb70fd",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4904,7 +4918,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "6e568a3d98743bd0",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4925,7 +4939,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "fc92f03a695c2829",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4946,7 +4960,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "df0ddd0aec406de1",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4967,7 +4981,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "63592c629abb9cd9",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -4988,7 +5002,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "5856454cb845704c",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5121,7 +5135,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "0a75247ae46bac4a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5255,7 +5269,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "e64b64fb4b969d0a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5276,7 +5290,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "84c1aaae68608dc0",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5299,7 +5313,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "4cf9f208bc0d566b",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5376,7 +5390,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "eaa1a573dccb9d39",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5397,7 +5411,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "51b25461f95a7b78",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5418,7 +5432,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "25eaf1c9ed1d8504",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5439,7 +5453,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "89306334c8da09f8",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5460,7 +5474,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "65f8f24d0b29e26a",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5537,7 +5551,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "990954e2bf816478",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5560,7 +5574,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "e6481977d4f21c92",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5581,7 +5595,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "820e4a8d8c200324",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -5697,7 +5711,7 @@
   "portal_hint": "玉山信用卡刷卡優惠專區的「活動登錄」，或玉山 Wallet App 登錄",
   "review": [],
   "content_hash": "f49563388b031d8d",
-  "observed_at": "2026-12-16T09:24:31+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  }
 ]

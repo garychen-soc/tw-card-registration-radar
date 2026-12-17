@@ -1,0 +1,22 @@
+{
+ "key": "5db2b442b922220120b4d56e",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-17T01:31:52+00:00",
+ "title": "玉山Wallet e起購",
+ "duration_ms": 3672,
+ "cost_usd": 0.102728,
+ "usage": {
+  "input": 2,
+  "output": 228,
+  "cache_creation": 25111,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "Step 3:確認同意條款後即可進入"
+  },
+  "subs": []
+ }
+}
