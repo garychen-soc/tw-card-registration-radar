@@ -1,0 +1,22 @@
+{
+ "key": "ded838ccc8c675e0f5543269",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-19T00:27:27+00:00",
+ "title": "限時快閃》長榮航空官網購票刷指定聯名卡，最高享2,000元刷卡金",
+ "duration_ms": 8139,
+ "cost_usd": 0.03264,
+ "usage": {
+  "input": 2,
+  "output": 336,
+  "cache_creation": 7319,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間內於長榮航空官網/長榮航空App刷長榮航空聯名卡指定卡別購票，單筆消費達3萬元(含)以上"
+  },
+  "subs": []
+ }
+}
