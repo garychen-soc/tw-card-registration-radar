@@ -61,7 +61,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "396982fbd4a92660",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -112,7 +112,57 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6777ba22b0e2f36b",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
+  "stale": false
+ },
+ {
+  "id": "obank-16612fbe54",
+  "bank_id": "obank",
+  "bank_name": "王道銀行",
+  "title": "王道台中分行開幕慶，限時加碼2%現金回饋",
+  "aliases": [],
+  "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "summary": "活動期間： 2026/12/21-2026/12/27 活動對象： 本行簽帳金融卡持卡人 活動內容： 活動期間內，持本行簽帳金融卡刷卡一般消費可享額外加碼2%現金回饋，每人加碼最高回饋上限為新台幣100元。本活動須完成登錄始享有加碼，限量3,000名，額滿將於活動登錄頁顯示。 活動登錄>> 活動詳情>>",
+  "category": "",
+  "registration": "required",
+  "registration_quote": "本活動須完成登錄始享有加碼，限量3,000名",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2026-12-21T12:00:00+08:00",
+      "end": "2026-12-27T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動於2026/12/21中午12:00起開放登錄，至2026/12/27 23:59止",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20261227"
+      }
+     }
+    ],
+    "rules": [
+     "本活動於2026/12/21中午12:00起開放登錄，至2026/12/27 23:59止"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "本活動須於2026/12/21中午12:00起至2026/12/27 23:59止完成活動登錄，並於2026/12/21~2026/12/27活動期間內使用本行簽帳金融卡進行一般消費，始具回饋資格",
+    "quota": 3000,
+    "quota_quote": "限量3,000名，額滿將於活動登錄頁顯示",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
+  "portal_hint": "王道銀行活動登錄頁",
+  "review": [],
+  "content_hash": "18c402d0c520739b",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -177,7 +227,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b57e013f1e94b40d",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -213,7 +263,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b01a205a699529b6",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -278,7 +328,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c4701cfe89e38427",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -299,7 +349,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "23e888a760076dfd",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -320,7 +370,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "84b4aac930d2df7b",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -385,7 +435,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "356e20889c80f1f3",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -406,7 +456,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c1dcfccdaca8823c",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -427,7 +477,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "34b1cd11b849bfed",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -492,7 +542,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "7a4a2d3b21df1d2b",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -513,7 +563,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "0dcc3f29c933554e",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -578,7 +628,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b78227d38edb8ab7",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -599,7 +649,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "241eb4225661d665",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  },
  {
@@ -620,7 +670,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6d3b255b387e9cad",
-  "observed_at": "2026-12-20T08:26:59+08:00",
+  "observed_at": "2026-12-21T09:14:57+08:00",
   "stale": false
  }
 ]
