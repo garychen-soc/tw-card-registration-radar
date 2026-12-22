@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-21T09:14:57+08:00",
- "llm_calls": 4,
+ "observed_at": "2026-12-22T08:35:30+08:00",
+ "llm_calls": 8,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 4,
-  "input_tokens": 8,
-  "output_tokens": 2657,
-  "cache_creation_tokens": 25988,
-  "cache_read_tokens": 4482,
-  "total_tokens": 33135,
-  "cost_usd": 0.1314,
-  "llm_seconds": 37.5
+  "calls": 8,
+  "input_tokens": 16,
+  "output_tokens": 6173,
+  "cache_creation_tokens": 57796,
+  "cache_read_tokens": 15687,
+  "total_tokens": 79672,
+  "cost_usd": 0.2961,
+  "llm_seconds": 72.2
  },
  "publishable": true,
  "messages": [],
@@ -175,8 +175,8 @@
    "bank_name": "台新銀行",
    "status": "ok",
    "entry_url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/A",
-   "stubs": 220,
-   "activities": 218,
+   "stubs": 222,
+   "activities": 220,
    "detail_failures": 0,
    "message": "",
    "carried": 0

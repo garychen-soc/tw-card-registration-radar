@@ -1,0 +1,94 @@
+{
+ "key": "8158ba67036c5f4eea4865c4",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-22T00:48:36+00:00",
+ "title": "蝦皮卡指定外送、交通、旅遊最高7%",
+ "duration_ms": 10861,
+ "cost_usd": 0.049062,
+ "usage": {
+  "input": 2,
+  "output": 1107,
+  "cache_creation": 9497,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "參加本活動之持卡人須於每波活動指定日期分別登錄"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "於2026/9/22 16:00至2026/9/24 23:59開放登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 9,
+       "day": 22,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 9,
+       "day": 24,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "於2026/12/22 16:00至2026/12/24 23:59開放登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 22,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 24,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "每波活動須分別登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 10000,
+     "quote": "每波限量登錄10,000名，額滿即關閉"
+    }
+   }
+  ]
+ }
+}
