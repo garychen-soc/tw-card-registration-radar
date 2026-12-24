@@ -346,7 +346,11 @@ function activityVisible(a: Activity): boolean {
 function renderList(root: HTMLElement, review: boolean): void {
   const all = [...state.banks.values()].flat().filter(activityVisible);
   const today = taipeiDay(new Date());
-  let list = all.filter((a) => !a.period_end || a.period_end >= today);
+  const now = Date.now();
+  // 活動已結束但登錄期還沒過（先消費、次月才登錄）的仍要列出
+  const registrable = (a: Activity) =>
+    a.subs.some((sub) => sub.slots.some((s) => new Date(s.end ?? s.start ?? 0).getTime() >= now));
+  let list = all.filter((a) => !a.period_end || a.period_end >= today || registrable(a));
   if (review) {
     list = list.filter((a) => a.review.length || a.subs.some((s) => s.review.length));
   } else if (state.regOnly) {

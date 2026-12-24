@@ -340,3 +340,68 @@ def test_explicit_dated_window_anchors_yearless_date_when_listing_has_no_period(
     result = build(out, ctx(window + "\n" + stray, start=None, end=None))
     assert all(s.start is None or s.start.year == 2026 for s in result.subs[0].slots)
     assert any("遠早於活動開始日" in r for r in result.subs[0].review)
+
+
+# ---- 先消費、活動結束後才登錄（12-24：星展、國泰、玉山漏掉最後一期） ----------------
+
+
+def years(result: Any) -> list[tuple[str, str | None]]:
+    return [
+        (s.start.strftime("%Y-%m-%d %H:%M"), s.end.strftime("%Y-%m-%d %H:%M") if s.end else None)
+        for s in result.subs[0].slots
+        if s.start
+    ]
+
+
+def test_dated_window_after_activity_end_is_kept() -> None:
+    text = "【12月活動】2027/1/15 15:00 起至2027/1/25 23:59"
+    out = output(
+        rule(text, "range", start=point(1, 15, 15, 0, 2027), end=point(1, 25, 23, 59, 2027))
+    )
+    result = build(out, ctx(text))
+    assert years(result) == [("2027-01-15 15:00", "2027-01-25 23:59")]
+    assert "活動結束後才開放登錄" in result.subs[0].slots[0].note
+    assert result.subs[0].review == []
+
+
+def test_window_long_after_activity_end_still_goes_to_review() -> None:
+    text = "登錄期間2027/6/1 10:00至2027/6/5 23:59"
+    out = output(
+        rule(text, "range", start=point(6, 1, 10, 0, 2027), end=point(6, 5, 23, 59, 2027))
+    )
+    result = build(out, ctx(text))
+    assert result.subs[0].slots == []
+    assert any("晚於活動結束日" in reason for reason in result.subs[0].review)
+
+
+def test_following_month_rule_covers_last_month_and_skips_first() -> None:
+    """玉山 VOLVO：12/1~1/31 的活動，登錄窗口是 1/5 與 2/5；12/5 不是登錄日。"""
+    text = "統一開放正卡人於活動次月5日早上10:00~次月20日23:59 於玉山銀行官網完成登錄"
+    out = output(rule(text, "range", start=point(None, 5, 10, 0), end=point(None, 20, 23, 59)))
+    result = build(out, ctx(text, start=date(2026, 12, 1), end=date(2027, 1, 31)))
+    assert years(result) == [
+        ("2027-01-05 10:00", "2027-01-20 23:59"),
+        ("2027-02-05 10:00", "2027-02-20 23:59"),
+    ]
+
+
+def test_following_month_rule_ending_the_month_after_next() -> None:
+    text = "需於次月6日至次次月5日期間至CUBE App領取"
+    out = output(rule(text, "range", start=point(None, 6), end=point(None, 5)))
+    assert years(build(out, ctx(text))) == [
+        ("2026-11-06 00:00", "2026-12-05 23:59"),
+        ("2026-12-06 00:00", "2027-01-05 23:59"),
+        ("2027-01-06 00:00", "2027-02-05 23:59"),
+    ]
+
+
+def test_same_month_rules_never_run_past_activity_end() -> None:
+    """聯邦 Trip.com：活動到 1/8，「每月10日」不可推出 1/10；截止寫次月、開放在當月也一樣。"""
+    text = "活動每月10日下午3點開放登錄"
+    out = output(rule(text, "monthly", days_of_month=[10], open_time={"hour": 15, "minute": 0}))
+    result = build(out, ctx(text, start=date(2026, 11, 12), end=date(2027, 1, 8)))
+    assert "2027-01-10 15:00" not in [s for s, _ in years(result)]
+    text = "每月5日10:00起至次月5日23:59止開放登錄"
+    out = output(rule(text, "range", start=point(None, 5, 10, 0), end=point(None, 5, 23, 59)))
+    starts = [s for s, _ in years(build(out, ctx(text, end=date(2026, 12, 31))))]
+    assert starts[-1] == "2026-12-05 10:00"

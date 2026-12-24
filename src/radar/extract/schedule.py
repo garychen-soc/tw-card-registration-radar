@@ -5,6 +5,9 @@
 1. 引句逐字出現在條款原文（忽略空白差異）。
 2. LLM 填的每個數字（月、日、時、分、每月第幾日…）都能在引句裡找到。
 3. 換算出的時點落在活動期間內（開放日不晚於活動結束日、不早於活動開始前 60 天）。
+   例外是「先消費、活動結束後才登錄」（星展、國泰、玉山常見），結束後 62 天內可接受，
+   但原文必須講清楚，只限兩種：寫明年份且起訖齊全的區間，或「次月 X 日」起的每月規則。
+   其餘（如活動 1/8 結束、規則「每月 10 日」推出的 1/10）照舊不採用。
 
 沒寫年份的日期以「活動期間」定年，而不是以「今天」—— v1 用今天定年，
 把條款裡「舉例：1月1日」推成隔年 1/1。條款寫「遇假日順延」才查辦公日曆
@@ -27,6 +30,7 @@ from .holidays import MissingCalendar, next_business_day, previous_business_day
 TAIPEI = ZoneInfo("Asia/Taipei")
 EARLY_GRACE = timedelta(days=60)
 KEEP_PAST = timedelta(days=31)
+LATE_GRACE = timedelta(days=62)
 MAX_MONTHS = 15
 _WEEKDAY_NAMES = "一二三四五六日"
 _CN_DIGITS = {
@@ -210,11 +214,20 @@ def _point_dt(
         raise Rejected(f"日期不存在：{year}/{month}/{day}") from exc
 
 
-def _months(ctx: Context) -> list[tuple[int, int]]:
+def _next_month(day: date) -> date:
+    return (day.replace(day=28) + timedelta(days=4)).replace(day=1)
+
+
+def _months(ctx: Context, *, following: bool = False) -> list[tuple[int, int]]:
+    """規則要展開的月份。``following``：消費月的「次月」才登錄，整段往後移一個月。"""
+    first, stop = ctx.period_start, ctx.period_end
+    if following:
+        first = _next_month(first) if first else None
+        stop = _next_month(stop) if stop else None
     begin = (ctx.observed - KEEP_PAST).date().replace(day=1)
-    if ctx.period_start and ctx.period_start > begin:
-        begin = ctx.period_start.replace(day=1)
-    stop = ctx.period_end or (ctx.observed.date() + timedelta(days=62))
+    if first and first > begin:
+        begin = first.replace(day=1)
+    stop = stop or (ctx.observed.date() + timedelta(days=62))
     out: list[tuple[int, int]] = []
     year, month = begin.year, begin.month
     while (year, month) <= (stop.year, stop.month) and len(out) < MAX_MONTHS:
@@ -255,6 +268,16 @@ class Draft:
     note: str = ""
     shifted: bool = False
     precision: str = "minute"
+    late_ok: bool = False  # 原文明確指出活動結束後才登錄
+
+
+def _opens_following_month(quote: str, day: int) -> bool:
+    """開放日寫成「（活動／消費）次月 5 日」。
+
+    只看引句裡第一次出現的那個日：「每月 5 日起至次月 5 日止」開放日在當月，不算。
+    """
+    found = re.search(rf"(次+)?(?:月|月份)?第?(?<!\d)0?{day}(?:日|號)", squash(quote))
+    return bool(found and found.group(1) == "次" and "次月" in found.group(0))
 
 
 def _monthly_points(rule: dict[str, Any]) -> bool:
@@ -267,9 +290,15 @@ def _monthly_points(rule: dict[str, Any]) -> bool:
 def _monthly_range(rule: dict[str, Any], ctx: Context, policy: str) -> list[Draft]:
     start, end = rule.get("start") or {}, rule.get("end") or {}
     drafts: list[Draft] = []
-    for year, month in _months(ctx):
+    open_day = start.get("day")
+    # 起訖齊全才視為「次月登錄」；只寫「次月 1 日起可領取」的多半仍須在活動期間內完成
+    following = (
+        open_day is not None
+        and end.get("day") is not None
+        and _opens_following_month(rule["quote"], int(open_day))
+    )
+    for year, month in _months(ctx, following=following):
         last = calendar.monthrange(year, month)[1]
-        open_day = start.get("day")
         if open_day is None or open_day > last:
             continue
         moved, note = _shift(date(year, month, open_day), policy)
@@ -298,6 +327,7 @@ def _monthly_range(rule: dict[str, Any], ctx: Context, policy: str) -> list[Draf
                 note,
                 bool(note),
                 "minute" if open_clock else "day",
+                following,
             )
         )
     return drafts
@@ -378,6 +408,7 @@ def _expand(rule: dict[str, Any], ctx: Context) -> list[Draft]:
                 note,
                 bool(note),
                 "day" if start_missing else "minute",
+                bool(start and end and (rule.get("start") or {}).get("year")),
             )
         )
     return drafts
@@ -665,12 +696,15 @@ def _finalize(drafts: list[tuple[Draft, str]], ctx: Context, review: list[str]) 
     for draft, quote in sorted(drafts, key=lambda item: item[0].start or item[0].end or floor):
         anchor = draft.start or draft.end
         assert anchor is not None
+        note = draft.note
         if ctx.period_end and draft.start and draft.start.date() > ctx.period_end:
-            if draft.origin != "rule":
-                review.append(
-                    f"登錄時點 {draft.start:%Y/%m/%d} 晚於活動結束日 {ctx.period_end:%Y/%m/%d}"
-                )
-            continue
+            if not draft.late_ok or draft.start.date() > ctx.period_end + LATE_GRACE:
+                if draft.origin != "rule":
+                    review.append(
+                        f"登錄時點 {draft.start:%Y/%m/%d} 晚於活動結束日 {ctx.period_end:%Y/%m/%d}"
+                    )
+                continue
+            note = "；".join(filter(None, [note, "活動結束後才開放登錄"]))
         if low and anchor.date() < low:
             review.append(f"登錄時點 {anchor:%Y/%m/%d} 遠早於活動開始日")
             continue
@@ -688,7 +722,7 @@ def _finalize(drafts: list[tuple[Draft, str]], ctx: Context, review: list[str]) 
                 origin=draft.origin,  # type: ignore[arg-type]
                 precision=draft.precision,  # type: ignore[arg-type]
                 holiday_shifted=draft.shifted,
-                note=draft.note,
+                note=note,
                 evidence=Evidence(quote=quote, url=ctx.url),
             )
         )

@@ -445,6 +445,7 @@ def run(
                 note = f"沿用上一輪 {carried} 筆（本輪讀取不完整）"
                 prior = item.health.message
                 item.health.message = f"{prior}；{note}" if prior else note
+        built = _carry_late_registration(built, previous(bank_id), observed)
         item.health.activities = len(built)
         activities[bank_id] = built
         health.append(item.health)
@@ -494,6 +495,35 @@ def _carry_missing(
         and (fetched.category_failed or a.url in fetched.failed_urls)
     ]
     return built + carried, len(carried)
+
+
+def _carry_late_registration(
+    built: list[Activity], old: list[Activity], observed: datetime
+) -> list[Activity]:
+    """活動已結束、但登錄期在結束後才開放的活動，沿用到登錄截止。
+
+    ``group_docs`` 會略過已結束的活動，銀行也常把它從列表撤下；不沿用的話，
+    12 月消費、隔年 1/15 才登錄的時段會在 1/1 整筆消失。內容是活動結束前最後一次
+    讀到的官方條款，不是讀取失敗，因此不標 stale。
+    """
+    present_ids = {a.id for a in built}
+    present_hashes = {a.content_hash for a in built if a.content_hash}
+
+    def open_later(activity: Activity) -> bool:
+        ended = activity.period_end
+        if ended is None or ended >= observed.date():
+            return False
+        return any(
+            slot.start and slot.start.date() > ended and (slot.end or slot.start) >= observed
+            for sub in activity.subs
+            for slot in sub.slots
+        )
+
+    return built + [
+        a
+        for a in old
+        if a.id not in present_ids and a.content_hash not in present_hashes and open_later(a)
+    ]
 
 
 def _carry_unextracted(built: list[Activity], bank_id: str) -> list[Activity]:
