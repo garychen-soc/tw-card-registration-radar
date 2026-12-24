@@ -1,0 +1,39 @@
+{
+ "key": "0fa2d6016ed8c08a5977cedf",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-24T15:06:30+00:00",
+ "title": "電信通路分期滿額贈",
+ "duration_ms": 5238,
+ "cost_usd": 0.0235622,
+ "usage": {
+  "input": 2,
+  "output": 451,
+  "cache_creation": 4650,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "活動期間於指定通路消費滿額且登錄，享以下各門檻擇優回饋乙次"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [],
+    "reregister": {
+     "value": "each_period",
+     "quote": "活動須按季登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

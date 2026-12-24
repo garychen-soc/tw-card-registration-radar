@@ -1,0 +1,67 @@
+{
+ "key": "d54c5c213af7c0e29d6dd855",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-24T15:07:55+00:00",
+ "title": "2027年1-6月保費刷台新信用卡，不限金額享分12期0利率",
+ "duration_ms": 4422,
+ "cost_usd": 0.0256602,
+ "usage": {
+  "input": 2,
+  "output": 490,
+  "cache_creation": 5077,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "持卡人須於2026/12/23（三）10:00至2027/6/30（三）23:59，於台新銀行 Richart Life APP 或台新銀行官網完成活動登錄"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "持卡人須於2026/12/23（三）10:00至2027/6/30（三）23:59，於台新銀行 Richart Life APP 或台新銀行官網完成活動登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 23,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2027,
+       "month": 6,
+       "day": 30,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "活動期間僅須登錄一次"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "本活動僅適用於「登錄成功後」所扣繳之保費交易。 若您的保費已扣繳才進行登錄，該筆消費將無法自動分期。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

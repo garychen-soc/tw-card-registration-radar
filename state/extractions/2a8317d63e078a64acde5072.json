@@ -1,0 +1,22 @@
+{
+ "key": "2a8317d63e078a64acde5072",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-24T15:06:13+00:00",
+ "title": "第一銀行 X AsiaYo",
+ "duration_ms": 4715,
+ "cost_usd": 0.0192002,
+ "usage": {
+  "input": 2,
+  "output": 378,
+  "cache_creation": 3742,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": "FUN旅宿:於AsiaYo下單滿額登錄享最高回饋1,000元!"
+  },
+  "subs": []
+ }
+}

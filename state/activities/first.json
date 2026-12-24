@@ -17,7 +17,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dd2ddb9744240a7b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -38,7 +38,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "0bfde21ec5ed223c",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -88,7 +88,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "554c7e00fa2c90f3",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -138,7 +138,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a2247b0adc475d24",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -159,7 +159,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8f846316c163062e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -195,7 +195,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "72311db561f79b26",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -216,7 +216,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "cb4e36a9c1562bbc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -226,8 +226,8 @@
   "title": "Gogoro 刷卡分期購",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696422782",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 滿額再贈刷卡金",
   "category": "旅遊/交通",
   "registration": "required",
@@ -241,8 +241,8 @@
     "reregister_quote": "活動需每季登錄",
     "order": "unknown",
     "order_quote": "",
-    "quota": 40,
-    "quota_quote": "每季限量40名",
+    "quota": 25,
+    "quota_quote": "回饋刷卡金1,800元(每季限量25名)",
     "review": []
    }
   ],
@@ -251,8 +251,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "e31ee4da9f1c2f90",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "be44aeace823efb6",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -272,19 +272,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-11-22T10:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "每月22日上午10點起(逐月登錄，額滿即關閉)",
-       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705058441"
-      }
-     },
      {
       "start": "2026-12-22T10:00:00+08:00",
       "end": null,
@@ -315,7 +302,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d3c20376e1c0f7ca",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -325,12 +312,12 @@
   "title": "汽車百貨/保養分期滿額贈-車麗屋",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700846245",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "分期零利率 最高再享1,000元回饋",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "分期零利率 最高再享1,800元回饋",
   "category": "旅遊/交通",
   "registration": "required",
-  "registration_quote": "活動期間於車麗屋消費滿額且登錄，享以下各門檻擇優回饋乙次",
+  "registration_quote": "※需消費滿額且每季登錄，每戶每季可兌換1次。",
   "subs": [
    {
     "name": "",
@@ -339,9 +326,9 @@
      "採每季登錄一次自登錄當月起享活動參與資格"
     ],
     "reregister": "each_period",
-    "reregister_quote": "活動須按季登錄",
-    "order": "unknown",
-    "order_quote": "",
+    "reregister_quote": "※需消費滿額且每季登錄，每戶每季可兌換1次。",
+    "order": "register_before_spend",
+    "order_quote": "回饋僅能從二月起算，恕無法回朔至一月消費",
     "quota": null,
     "quota_quote": "",
     "review": [
@@ -352,8 +339,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "d207b75df2153412",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "fc4ffd1dafe3e2bb",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -403,7 +390,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1be8e105d4fc1cca",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -443,7 +430,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e88bf78d29d51f2e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -481,7 +468,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "767191c0d5d96fe5",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -545,7 +532,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "61c0e7476cfd2f91",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -581,7 +568,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "febda184e36a36fc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -602,7 +589,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "343fec5906be7780",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -623,7 +610,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "70dcbc791e7c9af7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -644,7 +631,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "9279cb891adbd3ac",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -694,7 +681,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "2598c7c5a7c9f1b1",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -730,7 +717,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "3dff0f71ef5037ec",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -751,7 +738,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3810f0a60ba3c339",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -815,7 +802,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a629d52723217e79",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -825,19 +812,19 @@
   "title": "居家好生活-億進寢具",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698736616",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 最高再享4,500元回饋",
   "category": "量販/藥妝/居家",
   "registration": "required",
-  "registration_quote": "須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。",
+  "registration_quote": "活動期間於指定通路消費滿額且登錄，享以下各門檻擇優回饋乙次",
   "subs": [
    {
     "name": "",
     "slots": [],
     "rules": [],
     "reregister": "each_period",
-    "reregister_quote": "活動需每季登錄",
+    "reregister_quote": "活動須按季登錄，每戶每季最高回饋4,500元。",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
@@ -850,8 +837,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "4ef998159cf0ede6",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "b9c324653bebd182",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -872,7 +859,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "231652aea8833683",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -908,7 +895,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "b86d1a0abfa3bd8f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -948,7 +935,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c3ad28344f058f07",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -969,7 +956,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "007c1a00bcca15df",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -979,18 +966,18 @@
   "title": "墾丁H會館",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565701459897",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "住宿/用餐尊享優惠",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "H會館住房/餐飲95折",
   "category": "旅遊/交通",
-  "registration": "not_required",
-  "registration_quote": "持第一銀行信用卡於活動期間至H會館消費可享優惠如下",
+  "registration": "unknown",
+  "registration_quote": "",
   "subs": [],
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "ae5eb16e5909d3b6",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "19857aa71be8e2a8",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1078,7 +1065,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e6e3415462b76797",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1131,7 +1118,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "14776ae7a650cd82",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1152,7 +1139,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3b44d001d414f409",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1190,7 +1177,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "897435beff123c64",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1226,7 +1213,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1fae807142a6becf",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1264,7 +1251,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1158bb362ad7739a",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1285,19 +1272,57 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "25067fe6a8d73c76",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-2b432498d5",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "【暖心假期!外幣最高2%回饋】",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709995803",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "外幣刷卡，回饋加碼，最高600元！",
+  "category": "旅遊/交通",
+  "registration": "required",
+  "registration_quote": "累計消費請款金額折合新臺幣1萬元(含)以上，完成登錄即可享2%回饋",
+  "subs": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [
+     "並於活動期間內登錄成功始享回饋資格"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "並於活動期間內登錄成功始享回饋資格",
+    "quota": 1500,
+    "quota_quote": "活動總限量開放登錄1,500名",
+    "review": [
+     "規則無法驗證（year=2027 在引句中找不到）：並於活動期間內登錄成功始享回饋資格"
+    ]
+   }
+  ],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "a0b6cb90de174898",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
   "id": "first-2bdae6dd91",
   "bank_id": "first",
   "bank_name": "第一銀行",
-  "title": "趣苗栗TWQR回饋很給利",
+  "title": "趣苗栗TWQR回饋很給利(活動已額滿)",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713618739",
   "period_start": "2026-12-01",
   "period_end": "2027-03-31",
-  "summary": "苗栗縣泰安鄉、三義鄉、卓蘭鎮限定",
+  "summary": "苗栗縣泰安鄉、三義鄉、卓蘭鎮限定 (活動已額滿)",
   "category": "台灣Pay/TWQR",
   "registration": "not_required",
   "registration_quote": "",
@@ -1305,8 +1330,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "1ce4716e5e073454",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "f8ee86d85a047632",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1316,9 +1341,9 @@
   "title": "宜蘭力麗威斯汀度假酒店卡友獨享優惠!",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698684875",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "全館餐飲85折 泡湯享兩人同行一人免費",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "全館餐飲85折 平日泡湯享兩人同行一人免費",
   "category": "美食/娛樂",
   "registration": "not_required",
   "registration_quote": "",
@@ -1326,8 +1351,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "7f86f8bd7ddd1a0f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "aab9613ff1804c75",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1365,7 +1390,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a34448aaaeb8a52f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1403,7 +1428,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dc0150fc1820f5c9",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1441,7 +1466,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8845ca1ec7f5bfc9",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1505,7 +1530,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d907187cd391cab1",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1515,9 +1540,9 @@
   "title": "第一銀行 X 五福旅遊",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703475245",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "刷一銀卡折抵500元優惠!",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "刷一銀卡現折最高1,000元!",
   "category": "旅遊/交通",
   "registration": "unknown",
   "registration_quote": "",
@@ -1525,8 +1550,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "764d6d9096bbe807",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "c4a2b2e511e2e7d6",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1564,7 +1589,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c38ab2a0c8f858af",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1602,7 +1627,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "34d4be95cec578f1",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1623,7 +1648,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "57281043dfd3a20e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1673,7 +1698,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "58905e95cb0c3b51",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1709,7 +1734,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "7b75d4fcf95cec6d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1719,21 +1744,21 @@
   "title": "居家好生活-床的世界",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565698737258",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 最高再享4,500元回饋",
   "category": "量販/藥妝/居家",
   "registration": "required",
-  "registration_quote": "須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能。",
+  "registration_quote": "須完成登錄，限量名額依達成順序計算，如額滿一銀得關閉登錄功能",
   "subs": [
    {
     "name": "",
     "slots": [],
     "rules": [
-     "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。"
+     "活動須按季登錄，每戶每季最高回饋4,500元"
     ],
     "reregister": "each_period",
-    "reregister_quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元。",
+    "reregister_quote": "活動須按季登錄，每戶每季最高回饋4,500元",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
@@ -1746,8 +1771,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "0ad0e1707fe9c6ed",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "74b7d9227c7e01c4",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1811,7 +1836,28 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "7d8c5281d06a3667",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-388d29affa",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "漢神巨蛋就愛台灣Pay",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714185017",
+  "period_start": "2026-10-08",
+  "period_end": "2027-01-15",
+  "summary": "滿2,000送200元漢神巨蛋商品券",
+  "category": "台灣Pay/TWQR",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "7620d4d021dfc75c",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1821,8 +1867,8 @@
   "title": "eSIM4Travel",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709008848",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "輸入折扣碼享現折優惠",
   "category": "旅遊/交通",
   "registration": "not_required",
@@ -1831,8 +1877,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "6321567d0090a319",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "f270879749ebccd8",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1853,7 +1899,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "734467642207be5a",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1874,7 +1920,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "19bb424818394c09",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1895,7 +1941,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8a3830ecf632d540",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1945,7 +1991,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "de20adeed93f1104",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -1955,9 +2001,9 @@
   "title": "全國加油站",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699072353",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "筆筆享優惠",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "油你最省｜加油最高降1.2元/公升",
   "category": "旅遊/交通",
   "registration": "not_required",
   "registration_quote": "",
@@ -1965,8 +2011,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "b72ee6cd8a4e00e7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "8205c16d395db772",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2022,7 +2068,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "76f75177abbb15de",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2060,7 +2106,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c375a6588de1dd5a",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2138,7 +2184,57 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "27b591433a8951ec",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-44bc0c7351",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "保費刷一銀卡滿額加碼贈",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714636012",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "不限卡別，最高享10萬元回饋",
+  "category": "其他",
+  "registration": "required",
+  "registration_quote": "登錄後一次付清享滿額回饋",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": "2027-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄期間\n2027.1.1~2027.12.31",
+       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714636012"
+      }
+     }
+    ],
+    "rules": [
+     "登錄期間\n2027.1.1~2027.12.31"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "計算登錄當月前一個月至2027.12.31 持卡人單筆扣繳保費金額",
+    "quota": 10000,
+    "quota_quote": "(限量10,000名)",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "6a2bbfab58141db9",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2205,7 +2301,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6f1e3647bb83de15",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2226,7 +2322,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e0639d24bb7da7ed",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2236,8 +2332,8 @@
   "title": "電信通路分期滿額贈",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565694903259",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 最高再享3,000元回饋",
   "category": "家電/通訊",
   "registration": "required",
@@ -2261,8 +2357,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "909bdeb2a4dc2065",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "1998953804a2f56f",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2352,7 +2448,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d0f2c83ffbe09e08",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2373,7 +2469,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "19025dc4631214e8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2394,7 +2490,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b74e100ff99ef1fc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2415,7 +2511,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b9be79a4145ad6e7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2425,12 +2521,12 @@
   "title": "電信通路分期滿額贈─德誼數位",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700915366",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期O利率 最高再享3,000元回饋",
   "category": "家電/通訊",
   "registration": "required",
-  "registration_quote": "消費滿額且登錄",
+  "registration_quote": "消費滿額且登錄，享以下各門檻擇優回饋乙次",
   "subs": [
    {
     "name": "",
@@ -2450,8 +2546,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "89906345b020838d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "adc38bd02e03ca81",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2487,7 +2583,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "2fc79eff3049c7b8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2508,7 +2604,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c1572abcc63f1f5a",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2529,7 +2625,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c4408d984ddfa0e2",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2550,7 +2646,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a77960479f40af1d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2600,7 +2696,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "36a59b15e3be576d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2621,7 +2717,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c91ac91269a86d78",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2642,7 +2738,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6b26c71ee8a17ba7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2678,7 +2774,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1ccb548c5c6fea78",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2716,7 +2812,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "74da3add4f71c632",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2726,8 +2822,8 @@
   "title": "長榮鳳凰酒店(礁溪)獨享優惠!",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565693453336",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "一泊二食10,200元、泡湯及餐廳9折優惠",
   "category": "旅遊/交通",
   "registration": "not_required",
@@ -2736,8 +2832,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "b54cb5b04d07d1c4",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "46a76d930b3bff58",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2758,7 +2854,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "021165ee729005e8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2768,12 +2864,12 @@
   "title": "iONEX 刷卡分期活動",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700872218",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 滿額再贈刷卡金",
   "category": "旅遊/交通",
   "registration": "required",
-  "registration_quote": "持卡人須消費滿額且完成登錄，始能符合回饋資格",
+  "registration_quote": "持卡人須完成活動登錄",
   "subs": [
    {
     "name": "",
@@ -2783,8 +2879,8 @@
     "reregister_quote": "活動需每季登錄",
     "order": "unknown",
     "order_quote": "",
-    "quota": 40,
-    "quota_quote": "每季限量40名",
+    "quota": 25,
+    "quota_quote": "每季限量25名",
     "review": []
    }
   ],
@@ -2793,8 +2889,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "e528367abb0afeb4",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "7d7593533d088802",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2815,7 +2911,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "47903340ead51cc0",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2836,7 +2932,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "ee4416af180eba7d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2874,7 +2970,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "cac8b0c111cf6424",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2895,7 +2991,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "bc9cadb6990bca66",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2933,7 +3029,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f8368d327a3ff716",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2954,7 +3050,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "186f8d9a301b3ae2",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -2992,7 +3088,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "521876b7199b0a43",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3098,7 +3194,28 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a3ed60c6192be9a1",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-7002de0ff2",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "【一銀 x KKday】專屬折扣碼",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708904015",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "輸入折扣碼享現折優惠",
+  "category": "旅遊/交通",
+  "registration": "not_required",
+  "registration_quote": "請於訂單結帳前輸入折扣碼，結帳完畢後恕不受理。",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "fe7aef896bf8f918",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3134,7 +3251,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "310cf08b4ff7f836",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3144,18 +3261,18 @@
   "title": "中油直營站",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565708116959",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "享5%刷卡金回饋",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "一銀卡油禮｜登錄享3%刷卡金回饋",
   "category": "旅遊/交通",
   "registration": "required",
-  "registration_quote": "每月限量1,250名，每戶每月回饋上限100元，須完成登錄。",
+  "registration_quote": "每戶每月回饋上限100元，須完成登錄",
   "subs": [
    {
     "name": "",
     "slots": [],
     "rules": [
-     "於活動期間每月透過本行活動網頁完成登錄"
+     "並於活動期間每月透過本行活動網頁完成登錄"
     ],
     "reregister": "each_period",
     "reregister_quote": "採每月登錄",
@@ -3164,15 +3281,15 @@
     "quota": 1250,
     "quota_quote": "每月限量1,250名",
     "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：於活動期間每月透過本行活動網頁完成登錄"
+     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
     ]
    }
   ],
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "99bce9aff67a25cf",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "c8a6f712835e02a2",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3193,7 +3310,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "5b5ee62324ff43af",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3229,7 +3346,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "7663cbb4773b6165",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3250,7 +3367,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1ca4021a49eec6bc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3314,7 +3431,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "668166c2761ad24e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3352,7 +3469,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1ae3d135cea3fed2",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3373,7 +3490,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "ad4c6854ec437b9f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3394,7 +3511,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b325cb8ddc92d3d5",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3430,7 +3547,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e213215e3de49699",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3466,7 +3583,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1869165761bc94aa",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3487,7 +3604,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d08a8f9dd98701e0",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3497,18 +3614,18 @@
   "title": "第一銀行 X AsiaYo",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709753955",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "刷一銀卡全站優惠滿額折抵!",
   "category": "旅遊/交通",
-  "registration": "not_required",
-  "registration_quote": "活動期間內於AsiaYo APP輸入折扣碼【FCB2026】下單，即可享",
+  "registration": "unknown",
+  "registration_quote": "",
   "subs": [],
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "657ae2ef998c1b46",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "150989418b8e2850",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3518,9 +3635,9 @@
   "title": "新卡友一卡通自動加值20%回饋",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703317144",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "新卡享一卡通自動加值 iPASS MONEY儲值金 回饋",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "新卡享一卡通自動加值 刷卡金 回饋",
   "category": "首刷禮",
   "registration": "not_required",
   "registration_quote": "",
@@ -3528,8 +3645,29 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "628db34c770ebfdc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "c92b1ae825a73695",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-8175642947",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "漢神洲際購物廣場",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713796096",
+  "period_start": "2026-09-01",
+  "period_end": "2027-06-30",
+  "summary": "台灣Pay享滿2000送200元電子商品券",
+  "category": "台灣Pay/TWQR",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "dc7a269858786fa0",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3540,61 +3678,49 @@
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457",
   "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "適用 2026年7~12月 新核卡客戶",
+  "period_end": "2027-03-31",
+  "summary": "適用 2026年7月至2027年3月 新核卡客戶",
   "category": "首刷禮",
   "registration": "required",
-  "registration_quote": "新戶首刷好禮2選1，需先消費並於核卡後45天內完成登錄，未登錄者不適用本活動。",
+  "registration_quote": "【新戶首刷好禮2選1】需登錄",
   "subs": [
    {
     "name": "新戶首刷好禮2選1",
     "slots": [
      {
       "start": "2026-07-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
+      "end": "2027-03-31T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
       "precision": "day",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "登錄期間\n2026.7.1~2026.12.31",
+       "quote": "登錄期間\n2026.7.1~2027.3.31",
        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711906457"
       }
      }
     ],
     "rules": [
-     "登錄期間\n2026.7.1~2026.12.31",
+     "登錄期間\n2026.7.1~2027.3.31",
      "需先消費並於核卡後45天內完成登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "retroactive_ok",
-    "order_quote": "需先消費並於核卡後45天內完成登錄",
+    "order_quote": "需先消費後登錄",
     "quota": null,
     "quota_quote": "",
     "review": [
      "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
     ]
-   },
-   {
-    "name": "舊戶數位首刷禮",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
    }
   ],
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "7a7a6d98ed53720d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "2322f9df625a6202",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3615,7 +3741,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "64f1e3a5c9df43d2",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3636,7 +3762,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4320d7f395fee009",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3687,7 +3813,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "f079a4ecbd575731",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3708,7 +3834,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "762a1caf7e835f7f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3729,7 +3855,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a3a448fdf5e0bb96",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3767,7 +3893,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6add35b715cab9dd",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3805,7 +3931,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "ec39bf89cc1492b8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3815,8 +3941,8 @@
   "title": "【FUN旅宿】",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773414",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "滿額最高享回饋1,000元！",
   "category": "旅遊/交通",
   "registration": "required",
@@ -3830,8 +3956,8 @@
     "reregister_quote": "活動需每月登錄",
     "order": "unknown",
     "order_quote": "",
-    "quota": 250,
-    "quota_quote": "每月限量250名",
+    "quota": 200,
+    "quota_quote": "每月限量200名",
     "review": []
    }
   ],
@@ -3840,8 +3966,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "ae14b9c7a89901f8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "faaf446908b4a95e",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3862,7 +3988,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "401fd7eb8c68b60b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3883,7 +4009,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a6fca6bebccf1d99",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3904,7 +4030,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "850c758b4723df24",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3925,7 +4051,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "85ae12c4fc01dec6",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3946,7 +4072,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1b72b82cb5ab0e33",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -3996,7 +4122,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "21a4a41624462a9d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4006,33 +4132,18 @@
   "title": "丘山旅行社 X 金丘山系列",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565712153098",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "指定行程最高現折3,000元",
   "category": "旅遊/交通",
-  "registration": "required",
-  "registration_quote": "持第一銀行信用卡報名金丘山系列，即可享有卡友專屬優惠",
-  "subs": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
-  "review": [
-   "需登錄但官方未寫登錄時點"
-  ],
-  "content_hash": "9848c6e28ee4507f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "review": [],
+  "content_hash": "0a4d3373f43c0603",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4042,8 +4153,8 @@
   "title": "宏佳騰智慧電車刷卡分期購",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699256949",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 滿額再贈刷卡金",
   "category": "旅遊/交通",
   "registration": "required",
@@ -4057,8 +4168,8 @@
     "reregister_quote": "活動需每季登錄",
     "order": "unknown",
     "order_quote": "",
-    "quota": 40,
-    "quota_quote": "每季限量40名",
+    "quota": 25,
+    "quota_quote": "每季限量25名",
     "review": []
    }
   ],
@@ -4067,8 +4178,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "3ea6416f63d1199a",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "d5435c0d0dc21661",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4089,7 +4200,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3320bcb52fa73f27",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4099,8 +4210,8 @@
   "title": "電信通路分期滿額贈-肯驛國際Apple Rewards Store",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700013377",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期0利率， 最高再享3,000元刷卡金",
   "category": "家電/通訊",
   "registration": "required",
@@ -4124,8 +4235,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "507bf0aa55dda347",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "6faff27d64afbb93",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4203,7 +4314,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "54ee364e10c2cb4e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4224,7 +4335,43 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "516aa884021ed7fc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-a6785979a2",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "居家好生活分期滿額贈",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714974461",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "分期零利率 最高再享4,500元回饋",
+  "category": "量販/藥妝/居家",
+  "registration": "required",
+  "registration_quote": "限正卡持卡人登錄參加",
+  "subs": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "each_period",
+    "reregister_quote": "活動須按季登錄",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [
+   "需登錄但官方未寫登錄時點"
+  ],
+  "content_hash": "eedc9df56eeb6fa6",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4245,7 +4392,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1600a52627200279",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4283,7 +4430,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8c35c103a0c8724b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4293,12 +4440,12 @@
   "title": "【FUN旅遊】",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709773007",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "分期零利率 滿額最高享回饋8,500元！",
   "category": "旅遊/交通",
   "registration": "required",
-  "registration_quote": "每戶每月最高回饋 8,500 元，需完成登錄。",
+  "registration_quote": "每戶每月最高回饋 8,500 元，需完成登錄",
   "subs": [
    {
     "name": "",
@@ -4318,8 +4465,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "ed23272149783d70",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "e3dcfd37ed6bc7ba",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4330,7 +4477,7 @@
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565713414619",
   "period_start": "2026-07-01",
-  "period_end": "2026-12-27",
+  "period_end": "2027-03-31",
   "summary": "單筆消費不限金額可享20%現金回饋",
   "category": "台灣Pay/TWQR",
   "registration": "not_required",
@@ -4339,8 +4486,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "6ba8a0f92a5b4c1d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "3ade7f6e0311e387",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4390,7 +4537,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "62856f38a5894f4d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4428,7 +4575,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "799643f6250bf84e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4438,9 +4585,9 @@
   "title": "台亞加油站",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565699028561",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "筆筆享優惠",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "油你最省｜加油最高降1.1元/公升",
   "category": "旅遊/交通",
   "registration": "not_required",
   "registration_quote": "",
@@ -4448,19 +4595,19 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "18eadfeb6ba3aef2",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "98546cbf01bc7767",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
   "id": "first-ad94e29aa6",
   "bank_id": "first",
   "bank_name": "第一銀行",
-  "title": "一卡通陪你通勤享一卡通綠點5倍送",
+  "title": "一卡通陪你通勤享一卡通綠點3倍送",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703322148",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "",
   "category": "旅遊/交通",
   "registration": "not_required",
@@ -4469,8 +4616,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "fac19030148d78e4",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "3f9fff4922fe9afb",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4480,8 +4627,8 @@
   "title": "高雄萬豪酒店 義享卡用餐8折起",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565705133200",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "義享世界卡8折 義享鈦金卡88折",
   "category": "美食/娛樂",
   "registration": "not_required",
@@ -4490,8 +4637,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "43ea9c0c6d35975f",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "2255bdcf819f5c9b",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4569,7 +4716,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "79fdf7bafa19b5c8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4605,7 +4752,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "952e931beeb17225",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4643,7 +4790,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "97cbeec9964ec8eb",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4664,7 +4811,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e5b23ce933570d2e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4685,7 +4832,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4999a75382dd5e34",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4723,7 +4870,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1bc1b75ada0f03b7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4733,12 +4880,12 @@
   "title": "Apple Store滿額享回饋",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696862208",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "單筆滿30,000元贈800元刷卡金",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "單筆滿30,000元贈1,00元刷卡金",
   "category": "家電/通訊",
   "registration": "required",
-  "registration_quote": "本活動只限台灣Apple Store，須完成登錄，限量名額依達成順序計算。",
+  "registration_quote": "本活動只限台灣Apple Store，須完成登錄",
   "subs": [
    {
     "name": "",
@@ -4748,8 +4895,8 @@
     "reregister_quote": "活動需每季登錄",
     "order": "unknown",
     "order_quote": "",
-    "quota": 40,
-    "quota_quote": "名額限量回饋，每季限量40名，如額滿第一銀行得關閉登錄功能。",
+    "quota": 50,
+    "quota_quote": "每季限量50名，如額滿第一銀行得關閉登錄功能",
     "review": []
    }
   ],
@@ -4758,8 +4905,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "fee1da9873488570",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "f57fcf7946222ee9",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4780,7 +4927,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6606108ab8493c84",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4801,7 +4948,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "2ebc9136b96a881c",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4822,7 +4969,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a663975be9508915",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4860,18 +5007,18 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "7d8654a3c1492cfc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
   "id": "first-bfa2c4e8cb",
   "bank_id": "first",
   "bank_name": "第一銀行",
-  "title": "既有卡友首次申辦iLEO信用卡享感應乘車10%",
+  "title": "iLEO卡友持卡或感應支付享10%",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711840315",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "捷運/輕軌最高享10%回饋",
   "category": "首刷禮",
   "registration": "not_required",
@@ -4880,8 +5027,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "1919f8f73cceb3b8",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "dc380197aa2d365e",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4902,7 +5049,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b9316239bf0e6060",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4940,7 +5087,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6733d12e5b43dbb7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -4990,7 +5137,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "cd181e7b3bce3da7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5000,12 +5147,12 @@
   "title": "電信通路分期滿額贈─台灣大哥大(含myfone網路門市)",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565700913477",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期O利率 最高再享3,000元回饋",
   "category": "家電/通訊",
   "registration": "required",
-  "registration_quote": "消費滿額且登錄，享以下各門檻擇優回饋乙次",
+  "registration_quote": "活動期間於台灣大哥大(含myfone網路門市)消費滿額且登錄",
   "subs": [
    {
     "name": "",
@@ -5025,8 +5172,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "a7efeb7ee597eab2",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "89a2fbd044695c4c",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5076,7 +5223,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "0208713af8e2d254",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5097,7 +5244,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "fa3b7c57fb723fda",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5107,8 +5254,8 @@
   "title": "宜蘭節慶與場館購票享折扣!",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692028474",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "國際童玩節/綠色博覽會/宜蘭傳藝中心/蘭陽博物館等購票9折起",
   "category": "旅遊/交通",
   "registration": "not_required",
@@ -5117,8 +5264,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "a604c84797dd818d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "99bfea68279b2a19",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5154,7 +5301,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "fe8e04f7c4e3f542",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5194,7 +5341,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "32fdb74a93f4fc8e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5230,7 +5377,57 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "18c4072ac80449fa",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-d20b59f6a5",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "保費分期繳．輕鬆0利率",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714649033",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "不限保險公司，單筆達6,000元即可申請！",
+  "category": "其他",
+  "registration": "required",
+  "registration_quote": "本活動需上網登錄始適用分期，暫不開放語音登錄。",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": "2027-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄期間\n2027.1.1~2027.12.31",
+       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714649033"
+      }
+     }
+    ],
+    "rules": [
+     "登錄期間\n2027.1.1~2027.12.31"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "已於2026年登錄成功，2027年須重新登錄。",
+    "order": "register_before_spend",
+    "order_quote": "持卡人須於刷卡交易日(含)前完成「保險分期專案登錄」。",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "88e8eba0aedda030",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5266,7 +5463,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "900f87455e4ecc41",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5287,7 +5484,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "824f848c996da4f7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5308,7 +5505,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f4d0a45e9ba91a75",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5318,9 +5515,9 @@
   "title": "國道客運宜蘭路線享車票93折起!",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565692026521",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "國光/首都/大都會/葛瑪蘭/統聯",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "國光/首都/葛瑪蘭/統聯",
   "category": "旅遊/交通",
   "registration": "not_required",
   "registration_quote": "",
@@ -5328,8 +5525,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "361e0204d75cdb23",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "853651878b65401d",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5339,8 +5536,8 @@
   "title": "綠色信用卡台灣農遊9折暢遊",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711923730",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "綠色信用卡專屬優惠",
   "category": "旅遊/交通",
   "registration": "not_required",
@@ -5349,8 +5546,29 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "5b086a98e31e9864",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "c159c8bcebe6f7ec",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-d866718f46",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "可樂旅遊專屬優惠",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714595999",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "高鐵假期卡友限定9折",
+  "category": "旅遊/交通",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "683640c2a26f383d",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5858,7 +6076,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "cc2d45ee1db53bd6",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5922,7 +6140,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d3e44f554a0db4fd",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5975,7 +6193,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3969b5f0308767e7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -5996,7 +6214,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "30c2b078b7cbca89",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6034,7 +6252,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "02bdc2c31cc9e5fb",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6055,7 +6273,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dc5e72d9c5eb0536",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6076,7 +6294,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "9748152bf5e07bfe",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6086,8 +6304,8 @@
   "title": "【FUN購物】",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565709774805",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "免稅店分期零利率 最高享回饋1,500元！",
   "category": "旅遊/交通",
   "registration": "required",
@@ -6111,8 +6329,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "900f3f1f607ff0f4",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "2382ce49d26797b5",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6133,7 +6351,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b16180e3a787e9fc",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6154,7 +6372,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "768c24d00e82a52d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6174,8 +6392,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "040795b09028bfc7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "content_hash": "49c540d1835cef8e",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6196,7 +6414,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "edf1f1043e213ef6",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6217,7 +6435,93 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "bd25872181a23bf5",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-effb8ab742",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "【2027年1-6月首刷禮享最高500元】",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714634747",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "首次申辦指定卡別之正卡",
+  "category": "首刷禮",
+  "registration": "required",
+  "registration_quote": "首次申辦指定卡別之正卡且完成登錄者",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": "2027-06-30T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄期間\n2027.1.1~2027.6.30",
+       "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714634747"
+      }
+     }
+    ],
+    "rules": [
+     "登錄期間\n2027.1.1~2027.6.30"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "fa1f537111d5edab",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-f0e678fd31",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "汽車百貨/保養分期滿額贈",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714855963",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "分期零利率 最高再享1,800元回饋",
+  "category": "旅遊/交通",
+  "registration": "required",
+  "registration_quote": "需消費滿額且每季登錄，每戶每季可兌換1次。",
+  "subs": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "each_period",
+    "reregister_quote": "需消費滿額且每季登錄",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [
+   "需登錄但官方未寫登錄時點"
+  ],
+  "content_hash": "e1ae1b7e809ba703",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6281,7 +6585,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4c237096ce57ed16",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6291,33 +6595,35 @@
   "title": "居家好生活-歐德傢俱",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565696437492",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "分期零利率 最高再享4,500元回饋",
   "category": "量販/藥妝/居家",
   "registration": "required",
-  "registration_quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元",
+  "registration_quote": "活動期間於指定通路消費滿額且登錄，享以下各門檻擇優回饋乙次",
   "subs": [
    {
     "name": "",
     "slots": [],
-    "rules": [],
+    "rules": [
+     "活動須按季登錄，每戶每季最高回饋4,500元。"
+    ],
     "reregister": "each_period",
-    "reregister_quote": "※活動需每季登錄，每戶採每季擇優回饋一次，回饋上限4,500元",
+    "reregister_quote": "活動須按季登錄",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
     "quota_quote": "",
-    "review": []
+    "review": [
+     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
+    ]
    }
   ],
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
-  "review": [
-   "需登錄但官方未寫登錄時點"
-  ],
-  "content_hash": "3bd331bc4b1dc20c",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "review": [],
+  "content_hash": "98fb81d55abf7f55",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6355,7 +6661,28 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "16d2b4f1218e3998",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-f5208a53f6",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "享限時95折優惠！",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565714595787",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "享限時95折優惠！",
+  "category": "旅遊/交通",
+  "registration": "not_required",
+  "registration_quote": "訂單輸入指定優惠代碼【FCBCM2027】並刷一銀卡全額付款，享限時95折優惠！",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "4d91a14add8c2277",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6376,7 +6703,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "23c197daf32062cf",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6412,7 +6739,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "5f05519735ff12ba",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6433,7 +6760,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "20c3bfdc0c412705",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6511,7 +6838,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "5ec62ef203ae4789",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -6575,7 +6902,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "786775df0d52745a",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  }
 ]

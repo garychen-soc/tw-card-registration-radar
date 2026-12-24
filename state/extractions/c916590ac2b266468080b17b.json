@@ -1,0 +1,67 @@
+{
+ "key": "c916590ac2b266468080b17b",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-24T15:07:08+00:00",
+ "title": "【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋",
+ "duration_ms": 7904,
+ "cost_usd": 0.0291242,
+ "usage": {
+  "input": 2,
+  "output": 918,
+  "cache_creation": 4873,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "本活動採登錄制，需以正卡持卡人身分登錄"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "本活動需於活動期間每月至華南銀行網站登錄活動",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 10,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "正卡持卡人須每月於華南銀行網站>信用卡>活動登錄入口>選擇本活動，並完成活動登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 5500,
+     "quote": "每月登錄限量名額為5,500名"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "key": "8509202ce77cea8ec7b73488",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-24T15:04:40+00:00",
+ "title": "特力屋",
+ "duration_ms": 3012,
+ "cost_usd": 0.0200102,
+ "usage": {
+  "input": 2,
+  "output": 139,
+  "cache_creation": 4542,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "本活動贈品限消費當日憑簽單及發票於服務台登記領禮，領禮後電子折價券將直接匯入會員帳戶"
+  },
+  "subs": []
+ }
+}

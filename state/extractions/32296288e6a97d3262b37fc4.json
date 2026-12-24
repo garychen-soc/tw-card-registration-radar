@@ -1,0 +1,112 @@
+{
+ "key": "32296288e6a97d3262b37fc4",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-24T15:07:14+00:00",
+ "title": "海外購物是王道！最高享新台幣1,500元現金回饋！",
+ "duration_ms": 4860,
+ "cost_usd": 0.034188199999999995,
+ "usage": {
+  "input": 2,
+  "output": 672,
+  "cache_creation": 6754,
+  "cache_read": 2241
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "本活動須當月完成登錄且於當月消費始符合回饋資格"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "本活動於每月5日下午02:00起開放登錄，遇假日順延至次一營業日。",
+      "kind": "monthly",
+      "is_example": false,
+      "holiday": "next_business_day",
+      "start": null,
+      "end": null,
+      "days_of_month": [
+       5
+      ],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": {
+       "hour": 14,
+       "minute": 0
+      },
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "登錄日期如:01月05日、02月11日、03月05日",
+      "kind": "enumerated",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [
+       {
+        "year": null,
+        "month": 1,
+        "day": 5,
+        "hour": null,
+        "minute": null
+       },
+       {
+        "year": null,
+        "month": 2,
+        "day": 11,
+        "hour": null,
+        "minute": null
+       },
+       {
+        "year": null,
+        "month": 3,
+        "day": 5,
+        "hour": null,
+        "minute": null
+       }
+      ],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "持卡人須於刷卡消費之當月月底前完成活動登錄，符合回饋資格。",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": true
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "本活動須當月完成登錄且於當月消費始符合回饋資格"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 5000,
+     "quote": "每月登錄限額5,000名"
+    }
+   }
+  ]
+ }
+}

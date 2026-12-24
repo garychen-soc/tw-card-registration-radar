@@ -1,5 +1,83 @@
 [
  {
+  "id": "obank-02a0e7152a",
+  "bank_id": "obank",
+  "bank_name": "王道銀行",
+  "title": "海外購物是王道！最高享新台幣1,500元現金回饋！",
+  "aliases": [],
+  "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_3",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "活動期間： 2027/01/01~2027/03/31 活動對象： 王道銀行簽帳金融卡持卡人 活動內容： 持王道銀行簽帳金融卡於海外實體商店或海外網路商店刷卡一般消費，並於當月完成登錄即可享最高10%現金回饋，包含原卡片現金回饋(一般簽帳金融卡海外回饋1%、王道財富無限卡海外回饋2.5%、O!High Card海外回饋",
+  "category": "",
+  "registration": "required",
+  "registration_quote": "本活動須當月完成登錄且於當月消費始符合回饋資格",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-05T14:00:00+08:00",
+      "end": "2027-01-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月5日下午02:00起開放登錄，遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_3"
+      }
+     },
+     {
+      "start": "2027-02-11T14:00:00+08:00",
+      "end": "2027-02-28T23:59:00+08:00",
+      "kind": "range",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": true,
+      "note": "2/5（週五）為放假日，依條款順延至 2/11；與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月5日下午02:00起開放登錄，遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_3"
+      }
+     },
+     {
+      "start": "2027-03-05T14:00:00+08:00",
+      "end": "2027-03-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月5日下午02:00起開放登錄，遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_3"
+      }
+     }
+    ],
+    "rules": [
+     "本活動於每月5日下午02:00起開放登錄，遇假日順延至次一營業日。",
+     "登錄日期如:01月05日、02月11日、03月05日",
+     "持卡人須於刷卡消費之當月月底前完成活動登錄，符合回饋資格。"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "本活動須當月完成登錄且於當月消費始符合回饋資格",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 5000,
+    "quota_quote": "每月登錄限額5,000名",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
+  "portal_hint": "王道銀行活動登錄頁",
+  "review": [],
+  "content_hash": "1ef7916e0157c350",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
   "id": "obank-12006cb648",
   "bank_id": "obank",
   "bank_name": "王道銀行",
@@ -61,7 +139,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "396982fbd4a92660",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -112,7 +190,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6777ba22b0e2f36b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -162,7 +240,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "18c402d0c520739b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -227,7 +305,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b57e013f1e94b40d",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -263,7 +341,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b01a205a699529b6",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -328,7 +406,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c4701cfe89e38427",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -349,7 +427,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "23e888a760076dfd",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -370,7 +448,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "84b4aac930d2df7b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -435,7 +513,85 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "356e20889c80f1f3",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "obank-589d9cefab",
+  "bank_id": "obank",
+  "bank_name": "王道銀行",
+  "title": "王道安心繳 刷保費享最高3.5%現金回饋",
+  "aliases": [],
+  "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_2",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "活動期間： 2027/01/01~2027/03/31 活動對象： 王道銀行簽帳金融卡持卡人 活動內容： 於活動期間內，持王道銀行簽帳金融卡成功扣繳保費，當月國內保費累積達新台幣3,000元(含)以上並完成活動登錄，即享加碼2%現金回饋，每人每月加碼回饋上限新台幣1,200元。活動期間須按月登錄，每月限額5,000名，",
+  "category": "",
+  "registration": "required",
+  "registration_quote": "當月國內保費累積達新台幣3,000元(含)以上並完成活動登錄，即享加碼2%現金回饋",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-15T14:00:00+08:00",
+      "end": "2027-01-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月15日下午02 : 00起開放登錄。若遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_2"
+      }
+     },
+     {
+      "start": "2027-02-15T14:00:00+08:00",
+      "end": "2027-02-28T23:59:00+08:00",
+      "kind": "range",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月15日下午02 : 00起開放登錄。若遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_2"
+      }
+     },
+     {
+      "start": "2027-03-15T14:00:00+08:00",
+      "end": "2027-03-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月15日下午02 : 00起開放登錄。若遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_2"
+      }
+     }
+    ],
+    "rules": [
+     "本活動於每月15日下午02 : 00起開放登錄。若遇假日順延至次一營業日。",
+     "登錄日期如: 01月15日、02月15日、03月15日",
+     "持卡人須於保費實際扣繳日之當月月底前完成活動登錄"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "活動期間須按月登錄",
+    "order": "retroactive_ok",
+    "order_quote": "持卡人須於保費實際扣繳日之當月月底前完成活動登錄，始符合回饋資格",
+    "quota": 5000,
+    "quota_quote": "每月限額5,000名",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
+  "portal_hint": "王道銀行活動登錄頁",
+  "review": [],
+  "content_hash": "1ce866c92dcf4711",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -456,7 +612,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "c1dcfccdaca8823c",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -477,7 +633,105 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "34b1cd11b849bfed",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "obank-62b41c13b3",
+  "bank_id": "obank",
+  "bank_name": "王道銀行",
+  "title": "王道卡綁Apple Pay 搭乘北捷最高享乘車金6%現金回饋",
+  "aliases": [],
+  "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270630_2",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "活動期間： 2027/01/01~2027/06/30 活動對象： 本行簽帳金融卡持卡人 活動內容： 於活動期間內，至台北捷運「閘門」使用Apple Pay 綁定本行簽帳金融卡乘車，享車資額外加碼5%現金回饋，每人每月加碼現金回饋上限新台幣100元。依刷卡消費成功優先順序計算，每月限量2,000名，額滿將提前於官網公告",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
+  "portal_hint": "王道銀行活動登錄頁",
+  "review": [],
+  "content_hash": "85ffa824dd4dee52",
+  "observed_at": "2026-12-24T22:55:44+08:00",
+  "stale": false
+ },
+ {
+  "id": "obank-6de92d14cf",
+  "bank_id": "obank",
+  "bank_name": "王道銀行",
+  "title": "百貨好食集 指定百貨餐飲享最高8.8%現金回饋",
+  "aliases": [],
+  "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_1",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "活動期間： 2027/01/01~2027/03/31 活動對象： 王道銀行簽帳金融卡持卡人 活動內容： 活動期間內持本行實體簽帳金融卡於以下指定實體百貨餐飲刷卡一般消費並完成活動登錄，享最高8.8%現金回饋，活動期間每人每月加碼最高回饋上限新台幣500元，活動須按月消費登錄，本活動不適用綁定行動支付之交易。(持王道財",
+  "category": "",
+  "registration": "required",
+  "registration_quote": "享最高8.8%現金回饋，活動期間每人每月加碼最高回饋上限新台幣500元，活動須按月消費登錄",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-04T14:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": true,
+      "note": "1/3（週日）為放假日，依條款順延至 1/4；與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月03日下午02:00起開放登錄，若遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_1"
+      }
+     },
+     {
+      "start": "2027-02-03T14:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月03日下午02:00起開放登錄，若遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_1"
+      }
+     },
+     {
+      "start": "2027-03-03T14:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "與條款列舉日期一致",
+      "evidence": {
+       "quote": "本活動於每月03日下午02:00起開放登錄，若遇假日順延至次一營業日。",
+       "url": "https://www.o-bank.com/retail/event/event-announce/debit_20270331_1"
+      }
+     }
+    ],
+    "rules": [
+     "本活動於每月03日下午02:00起開放登錄，若遇假日順延至次一營業日。",
+     "登錄日期如:01月04日、02月03日、03月03日"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "活動須按月消費登錄",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 6000,
+    "quota_quote": "本活動每月限額6,000名，登錄額滿將於活動登錄頁告示",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.o-bank.com/egift/RegisterCampaign",
+  "portal_hint": "王道銀行活動登錄頁",
+  "review": [],
+  "content_hash": "143ceb4819ffa7ab",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -542,7 +796,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "7a4a2d3b21df1d2b",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -563,7 +817,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "0dcc3f29c933554e",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -628,7 +882,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "b78227d38edb8ab7",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -649,7 +903,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "241eb4225661d665",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  },
  {
@@ -670,7 +924,7 @@
   "portal_hint": "王道銀行活動登錄頁",
   "review": [],
   "content_hash": "6d3b255b387e9cad",
-  "observed_at": "2026-12-22T08:35:30+08:00",
+  "observed_at": "2026-12-24T22:55:44+08:00",
   "stale": false
  }
 ]
