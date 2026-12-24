@@ -65,7 +65,7 @@ LLM 定位（extract/locate.py）     claude -p --json-schema：回傳逐字引�
 ## golden 集
 
 `golden/golden.yaml`：47 頁、約 68 個時點，涵蓋 `golden/window.json` 的兩個月窗口。
-每雙月 15 日由 Claude 例行任務 `tw-card-radar-golden-renewal` 依 `golden/RENEWAL.md` 換下一批。
+每月 5 日由 Claude 例行任務 `tw-card-radar-golden-renewal` 依 `golden/RENEWAL.md` 換成「當月＋下個月」。
 
 **限制（請先讀）**：golden 由 Claude 子代理對照官方原文建立，評分分歧時也由 Claude 裁定，
 提示詞也曾依 golden 調整，**尚未經人工抽查**（commit `5aeac381a`「待人工抽查」）。
