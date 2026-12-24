@@ -9,7 +9,7 @@ import pytest
 
 from radar import pipeline
 from radar.models import Activity, SourceHealth, Stub
-from radar.pipeline import Fetched, _carry_missing
+from radar.pipeline import Fetched, _carry_missing, _comparable
 
 TAIPEI = ZoneInfo("Asia/Taipei")
 OBSERVED = datetime(2026, 11, 6, 8, 20, tzinfo=TAIPEI)
@@ -86,3 +86,17 @@ def test_run_marks_partial_and_drops_expired(monkeypatch: pytest.MonkeyPatch) ->
     assert health.carried == 1
     assert "沿用上一輪 1 筆" in health.message
     assert result.llm_calls == 0
+
+
+def test_activities_expired_yesterday_do_not_count_as_a_drop() -> None:
+    """1/1：昨天到期的活動自然消失，不是官網讀取失敗。"""
+    old = [
+        act("expired", "https://x/e", end=date(2026, 12, 31)),
+        act("running", "https://x/r", end=date(2027, 3, 31)),
+        act("open-ended", "https://x/o", end=None),
+        act("stale", "https://x/s", end=date(2027, 3, 31)).model_copy(update={"stale": True}),
+    ]
+    assert [a.id for a in _comparable(old, date(2027, 1, 1))] == ["running", "open-ended"]
+    assert [a.id for a in _comparable(old, date(2026, 12, 31))] == [
+        "expired", "running", "open-ended",
+    ]

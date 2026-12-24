@@ -29,7 +29,7 @@ from .extract.locate import (
     cached,
     locate,
 )
-from .extract.schedule import Context, build, squash
+from .extract.schedule import LATE_GRACE, Context, build, squash
 from .models import Activity, SourceHealth, Stub, SubActivity
 from .sources import open_adapter
 from .textnorm import normalize
@@ -425,7 +425,7 @@ def run(
         ]
         built = _carry_unextracted(built, bank_id)
         old = [a for a in previous(bank_id) if _still_valid(a, observed)]
-        fresh_old = [a for a in old if not a.stale]
+        fresh_old = _comparable(old, observed.date())
         if item.health.status in ("failed", "blocked"):
             built = [a.model_copy(update={"stale": True}) for a in old]
             item.health.carried = len(built)
@@ -466,6 +466,17 @@ def run(
     )
 
 
+def _comparable(old: list[Activity], today: date) -> list[Activity]:
+    """筆數驟降檢查的比較基準：上一輪讀到、今天仍在期間內的活動。
+
+    昨天剛到期的不能算：年底、季底大量活動同日到期，1/1 會有十幾家銀行被誤判成
+    讀取失敗，整批沿用舊資料，當天的新活動反而不更新。
+    """
+    return [
+        a for a in old if not a.stale and (a.period_end is None or a.period_end >= today)
+    ]
+
+
 def _still_valid(activity: Activity, observed: datetime) -> bool:
     return (
         activity.period_end is None or activity.period_end >= (observed - timedelta(days=1)).date()
@@ -500,11 +511,14 @@ def _carry_missing(
 def _carry_late_registration(
     built: list[Activity], old: list[Activity], observed: datetime
 ) -> list[Activity]:
-    """活動已結束、但登錄期在結束後才開放的活動，沿用到登錄截止。
+    """活動已結束、但登錄還沒截止的活動，沿用到登錄截止。
 
     ``group_docs`` 會略過已結束的活動，銀行也常把它從列表撤下；不沿用的話，
     12 月消費、隔年 1/15 才登錄的時段會在 1/1 整筆消失。內容是活動結束前最後一次
     讀到的官方條款，不是讀取失敗，因此不標 stale。
+
+    活動期間內就開放的登錄（兆豐新戶禮登錄到隔年 1/8）最多沿用 ``LATE_GRACE``：
+    有些「領取／兌換期」長達半年到一年，不該讓已結束的活動一直掛著。
     """
     present_ids = {a.id for a in built}
     present_hashes = {a.content_hash for a in built if a.content_hash}
@@ -513,11 +527,15 @@ def _carry_late_registration(
         ended = activity.period_end
         if ended is None or ended >= observed.date():
             return False
-        return any(
-            slot.start and slot.start.date() > ended and (slot.end or slot.start) >= observed
-            for sub in activity.subs
-            for slot in sub.slots
-        )
+        within_grace = observed.date() <= ended + LATE_GRACE
+        for sub in activity.subs:
+            for slot in sub.slots:
+                last = slot.end or slot.start
+                if last is None or last < observed or last.date() <= ended:
+                    continue
+                if within_grace or (slot.start and slot.start.date() > ended):
+                    return True
+        return False
 
     return built + [
         a
