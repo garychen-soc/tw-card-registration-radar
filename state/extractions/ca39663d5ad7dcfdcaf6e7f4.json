@@ -1,0 +1,55 @@
+{
+ "key": "ca39663d5ad7dcfdcaf6e7f4",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-26T00:34:53+00:00",
+ "title": "百貨購物總表",
+ "duration_ms": 8569,
+ "cost_usd": 0.038669999999999996,
+ "usage": {
+  "input": 2,
+  "output": 607,
+  "cache_creation": 8149,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "每日每戶擇優回饋一次。(需登錄)"
+  },
+  "subs": [
+   {
+    "name": "LaLaport",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "MITSUI OUTLET PARK",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

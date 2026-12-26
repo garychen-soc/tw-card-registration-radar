@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-25T08:20:08+08:00",
+ "observed_at": "2026-12-26T08:26:24+08:00",
  "llm_calls": 1,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
   "calls": 1,
   "input_tokens": 2,
-  "output_tokens": 391,
-  "cache_creation_tokens": 6500,
+  "output_tokens": 607,
+  "cache_creation_tokens": 8149,
   "cache_read_tokens": 0,
-  "total_tokens": 6893,
-  "cost_usd": 0.0299,
-  "llm_seconds": 6.3
+  "total_tokens": 8758,
+  "cost_usd": 0.0387,
+  "llm_seconds": 8.6
  },
  "publishable": true,
  "messages": [],
@@ -21,8 +21,8 @@
    "bank_name": "國泰世華",
    "status": "ok",
    "entry_url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview",
-   "stubs": 131,
-   "activities": 124,
+   "stubs": 130,
+   "activities": 123,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -55,7 +55,7 @@
    "status": "ok",
    "entry_url": "https://www.dbs.com.tw/personal-zh/cards/cards-offers/default.page",
    "stubs": 135,
-   "activities": 75,
+   "activities": 74,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -197,8 +197,8 @@
    "bank_name": "聯邦銀行",
    "status": "ok",
    "entry_url": "https://card.ubot.com.tw/CardActivity",
-   "stubs": 94,
-   "activities": 91,
+   "stubs": 93,
+   "activities": 90,
    "detail_failures": 0,
    "message": "",
    "carried": 0
