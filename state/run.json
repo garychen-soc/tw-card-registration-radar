@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-26T08:26:24+08:00",
- "llm_calls": 1,
+ "observed_at": "2026-12-27T09:03:40+08:00",
+ "llm_calls": 0,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 1,
-  "input_tokens": 2,
-  "output_tokens": 607,
-  "cache_creation_tokens": 8149,
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cache_creation_tokens": 0,
   "cache_read_tokens": 0,
-  "total_tokens": 8758,
-  "cost_usd": 0.0387,
-  "llm_seconds": 8.6
+  "total_tokens": 0,
+  "cost_usd": 0.0,
+  "llm_seconds": 0.0
  },
  "publishable": true,
  "messages": [],
