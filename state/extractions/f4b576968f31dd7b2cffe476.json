@@ -1,0 +1,55 @@
+{
+ "key": "f4b576968f31dd7b2cffe476",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-28T00:28:21+00:00",
+ "title": "百貨購物總表",
+ "duration_ms": 5890,
+ "cost_usd": 0.074246,
+ "usage": {
+  "input": 2,
+  "output": 613,
+  "cache_creation": 17028,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "(需登錄)"
+  },
+  "subs": [
+   {
+    "name": "LaLaport",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "MITSUI OUTLET PARK",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

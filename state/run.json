@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-27T09:03:40+08:00",
- "llm_calls": 0,
+ "observed_at": "2026-12-28T08:21:10+08:00",
+ "llm_calls": 4,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cache_creation_tokens": 0,
-  "cache_read_tokens": 0,
-  "total_tokens": 0,
-  "cost_usd": 0.0,
-  "llm_seconds": 0.0
+  "calls": 4,
+  "input_tokens": 8,
+  "output_tokens": 2296,
+  "cache_creation_tokens": 69237,
+  "cache_read_tokens": 3658,
+  "total_tokens": 75199,
+  "cost_usd": 0.3007,
+  "llm_seconds": 22.3
  },
  "publishable": true,
  "messages": [],
@@ -109,8 +109,8 @@
    "bank_name": "兆豐銀行",
    "status": "ok",
    "entry_url": "https://www.megabank.com.tw/personal/credit-card/event/overview",
-   "stubs": 236,
-   "activities": 232,
+   "stubs": 233,
+   "activities": 229,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -121,7 +121,7 @@
    "status": "ok",
    "entry_url": "https://www.o-bank.com/retail/event/event-compaign",
    "stubs": 20,
-   "activities": 20,
+   "activities": 19,
    "detail_failures": 0,
    "message": "",
    "carried": 0
@@ -208,8 +208,8 @@
    "bank_name": "元大銀行",
    "status": "ok",
    "entry_url": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/list.do",
-   "stubs": 59,
-   "activities": 59,
+   "stubs": 58,
+   "activities": 58,
    "detail_failures": 0,
    "message": "",
    "carried": 0
