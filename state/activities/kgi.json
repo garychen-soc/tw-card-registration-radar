@@ -17,7 +17,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "7c5a30fc4b297668",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -38,7 +38,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "0b597ba327271c99",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -59,28 +59,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "8c8f0915bbbdc6a8",
-  "observed_at": "2026-12-28T08:21:10+08:00",
-  "stale": false
- },
- {
-  "id": "kgi-09fe375954",
-  "bank_id": "kgi",
-  "bank_name": "凱基銀行",
-  "title": "文化x旅遊新體驗 刷凱基卡享8折優惠",
-  "aliases": [],
-  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/voyage",
-  "period_start": "2025-11-20",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：114/11/20~115/12/31 於Voyage陽明山活動頁購買平假日走讀活動或合作體驗活動，結帳輸入凱基專屬優惠代碼「ILOVEKGI 」享8折優惠 免登錄，每訂單限折抵乙次",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "本活動免登錄，活動期間內若有多筆訂單",
-  "subs": [],
-  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
-  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
-  "review": [],
-  "content_hash": "887264e842fa7797",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -101,7 +80,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "ecbc7909febcd4f8",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -122,7 +101,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "4e8ff05e7184cadc",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -143,7 +122,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "c9a18262cda13283",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -164,28 +143,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "83f99d5302c8a53a",
-  "observed_at": "2026-12-28T08:21:10+08:00",
-  "stale": false
- },
- {
-  "id": "kgi-1d5f8d6b56",
-  "bank_id": "kgi",
-  "bank_name": "凱基銀行",
-  "title": "Bonbons甜點 享95折優惠",
-  "aliases": [],
-  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bonbons",
-  "period_start": "2026-02-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/2/1~115/12/31 於Bonbons甜點官網消費刷凱基卡滿500元(含)以上，結帳輸入專屬折扣碼【KGIBONBONS95】現享95折優惠 每訂單限折扣乙次",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "本活動免登錄",
-  "subs": [],
-  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
-  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
-  "review": [],
-  "content_hash": "c874af7c164006c7",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -206,28 +164,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "247f069ef4e7ea51",
-  "observed_at": "2026-12-28T08:21:10+08:00",
-  "stale": false
- },
- {
-  "id": "kgi-216f0ab8da",
-  "bank_id": "kgi",
-  "bank_name": "凱基銀行",
-  "title": "花蓮特色選物 滿額贈【小米好好】好禮",
-  "aliases": [],
-  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shanhai",
-  "period_start": "2025-11-20",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：114/11/20~115/12/31 山海百貨門市刷凱基卡滿額贈【小米好好】好禮 免登錄，每卡每日限擇優回饋乙次",
-  "category": "",
-  "registration": "not_required",
-  "registration_quote": "免登錄，每卡每日限擇優回饋乙次",
-  "subs": [],
-  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
-  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
-  "review": [],
-  "content_hash": "50cfdfcf076ecaaf",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -248,7 +185,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "c675bb3ae1fe5abf",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -269,7 +206,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "3b9f281370b04d4e",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -290,7 +227,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "78b84f17e2bbb760",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -311,7 +248,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "fa846034890e12e6",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -473,7 +410,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "e77c039fc9847df3",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -494,7 +431,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "6fc64e89de0b7057",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -532,7 +469,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "069c178a0ace800a",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -553,7 +490,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "8dee2a07801ead2d",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -687,7 +624,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "1c2622eb8ca1d0ca",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -739,7 +676,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "7d6aaf40f312c2c8",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -777,7 +714,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "2487ff0954d39339",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -798,7 +735,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "e59245d5809075d1",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -819,7 +756,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "551ce8df847931ce",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -840,7 +777,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "490ddacf1c96f3a2",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -861,7 +798,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "18a7a52f9a0773a7",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -871,9 +808,9 @@
   "title": "繳學費免手續費",
   "aliases": [],
   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/tuition",
-  "period_start": "2026-08-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/8/1-115/12/31 全卡友免手續費 另享刷卡分期付優惠利率3期~30期，最低年利率6%起 首期只需付本金，超省利",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "活動期間：116/1/1-116/6/30 全卡友免手續費 另享刷卡分期付優惠利率3期~30期，最低年利率6%起 首期只需付本金，超省利",
   "category": "",
   "registration": "not_required",
   "registration_quote": "",
@@ -881,8 +818,8 @@
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "c757addfdeabc299",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "content_hash": "75e11dfabff27316",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -903,7 +840,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "7b520060e60ded40",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -924,7 +861,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "dab9a0a828cec0e0",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -945,7 +882,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "54488f8f668a2e4c",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -966,7 +903,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "25a719030b1e0ee5",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1016,7 +953,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "a77cb5d9107242bb",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1037,7 +974,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "e2f2dbce0b8d451b",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1058,7 +995,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "b7f522773bdadaa6",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1096,7 +1033,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "f79de45e014392c4",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1258,7 +1195,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "97a5b451432ab43b",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1279,7 +1216,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "878fdbe83a9ef621",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1317,7 +1254,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "036378b1e746b514",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1451,7 +1388,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "994f7753a9bc812d",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1489,7 +1426,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "9e745bde7fba59f2",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1510,7 +1447,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "764902d161d091b2",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1531,7 +1468,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "0b8b665e6cbd2aa2",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1569,7 +1506,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "b923d0ea181fc8c0",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1590,7 +1527,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "49b2aba6a63fb80b",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1611,7 +1548,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "6c95abe6b8b1d419",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1632,7 +1569,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "953b3701113cc59d",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  }
 ]

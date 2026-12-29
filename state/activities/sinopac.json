@@ -17,7 +17,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "73a31ba0f4d303db",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -79,7 +79,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "f6daac3c66ec792f",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -198,7 +198,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "24ecbe5802c6eb11",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -219,7 +219,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "94533fc6e5f340ef",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -255,7 +255,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "8cc308e9dafe0869",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -401,7 +401,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "9011ca2fb573a44e",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -422,7 +422,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "a57cd0c42ad329ef",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -443,7 +443,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "bd3136e901dd17b5",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -481,7 +481,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "65e7db98ac51b9e3",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -499,7 +499,19 @@
   "registration_quote": "③ 登錄活動",
   "subs": [
    {
-    "name": "",
+    "name": "2027年簽署我同意 享抽刷卡金",
+    "slots": [],
+    "rules": [],
+    "reregister": "once",
+    "reregister_quote": "四波活動僅需登錄一次",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
+   {
+    "name": "2026年簽署我同意 享抽刷卡金",
     "slots": [],
     "rules": [],
     "reregister": "once",
@@ -516,8 +528,8 @@
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "9716b43ec64d01da",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "content_hash": "e43b9db739412494",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -533,14 +545,27 @@
   "category": "",
   "registration": "required",
   "registration_quote": "消費滿額並完成登錄，可獲得刷卡金回饋",
-  "subs": [],
+  "subs": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [
    "需登錄但官方未寫登錄時點"
   ],
-  "content_hash": "50cb61dc30a2c357",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "content_hash": "d300ea763d49ee1b",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -577,7 +602,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "92799da7f48eeea0",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -598,7 +623,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "99f786d07e2c252a",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -610,16 +635,16 @@
   "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/953559172.html",
   "period_start": null,
   "period_end": null,
-  "summary": "新戶刷卡滿額享好禮3選1",
+  "summary": "新戶刷卡滿額享好禮4選1",
   "category": "",
   "registration": "required",
-  "registration_quote": "永豐薪轉客戶於活動期間完成登錄，且以永豐信用卡正卡一般消費每累計滿888元",
+  "registration_quote": "本活動須由本行信用卡正卡持卡人，於活動期間透過永豐銀行網站進行線上登錄",
   "subs": [
    {
     "name": "【優惠二】 薪轉客戶刷永豐信用卡消費滿額，獨享「8,888元刷卡金」抽獎",
     "slots": [],
     "rules": [
-     "永豐薪轉客戶於活動期間完成登錄",
+     "本活動須由本行信用卡正卡持卡人，於活動期間透過永豐銀行網站進行線上登錄",
      "惟須於每季活動期間內完成登錄，始可享該季抽獎資格"
     ],
     "reregister": "once",
@@ -629,7 +654,7 @@
     "quota": null,
     "quota_quote": "",
     "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：永豐薪轉客戶於活動期間完成登錄",
+     "規則無法驗證（year=2026 在引句中找不到）：本活動須由本行信用卡正卡持卡人，於活動期間透過永豐銀行網站進行線上登錄",
      "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
     ]
    }
@@ -637,8 +662,8 @@
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "491ef5128687e9f2",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "content_hash": "a528bc6283edbc07",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -656,21 +681,21 @@
   "registration_quote": "參加本活動，須由正卡持卡人於活動期間透過永豐銀行網站進行線上登錄",
   "subs": [
    {
-    "name": "月月超級Pay",
+    "name": "Apple Pay 首綁首刷禮",
     "slots": [],
     "rules": [
-     "10/15 15:00開放4,000名、11/15 15:00開放2,000名、12/15 15:00開放2,000名"
+     "1/20 15:00開放10,000名、2/20 15:00開放5,000名、3/20 15:00開放5,000名"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "活動期間，完成登錄後使用指定支付刷永豐信用卡",
-    "quota": 8000,
-    "quota_quote": "總限量8,000名",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 20000,
+    "quota_quote": "總限量20,000名",
     "review": []
    },
    {
-    "name": "王品瘋美食「瘋Pay」綁定永豐信用卡，最高享6%回饋!",
+    "name": "Apple Pay好運開抽",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -680,13 +705,28 @@
     "quota": null,
     "quota_quote": "",
     "review": []
+   },
+   {
+    "name": "月月超級Pay",
+    "slots": [],
+    "rules": [
+     "1/20 15:00開放5,000名、2/20 15:00開放3,000名、3/20 15:00開放2,000名",
+     "10/15 15:00開放4,000名、11/15 15:00開放2,000名、12/15 15:00開放2,000名"
+    ],
+    "reregister": "once",
+    "reregister_quote": "活動期間內僅需登錄一次，無須重複登錄",
+    "order": "register_before_spend",
+    "order_quote": "活動期間完成登錄後，使用指定支付刷永豐信用卡",
+    "quota": 10000,
+    "quota_quote": "總限量10,000名",
+    "review": []
    }
   ],
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "4cc1d7f3ed356918",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "content_hash": "4f7d478b2a6bebb1",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -707,7 +747,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "7bc299c11aacddb6",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -813,7 +853,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "bfcd0313db8023e9",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -904,7 +944,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "b2349cfa1356c778",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1006,7 +1046,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "cf2c4a7cd949780c",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1021,8 +1061,36 @@
   "summary": "各大精選百貨、OUTLET滿額享優惠，讓您購好購滿！",
   "category": "",
   "registration": "required",
-  "registration_quote": "本活動需於活動期間2026/10/1~2026/12/31完成登錄，總限量登錄15,000名。",
+  "registration_quote": "*需登錄，於2027/1/15開放登錄",
   "subs": [
+   {
+    "name": "LaLaport南港/台中｜Q1檔期",
+    "slots": [
+     {
+      "start": "2027-01-15T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "*需登錄，於2027/1/15開放登錄",
+       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/821445043.html"
+      }
+     }
+    ],
+    "rules": [
+     "*需登錄，於2027/1/15開放登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 15000,
+    "quota_quote": "總限量登錄15,000名",
+    "review": []
+   },
    {
     "name": "Mitsui Shopping Park LaLaport 南港/台中",
     "slots": [
@@ -1044,9 +1112,9 @@
      "本活動需於活動期間2026/10/1~2026/12/31完成登錄"
     ],
     "reregister": "once",
-    "reregister_quote": "活動期間內完成登錄，且達消費門檻者，即享活動資格，無須重複登錄。",
-    "order": "retroactive_ok",
-    "order_quote": "活動期間內完成登錄，且達消費門檻者，即享活動資格",
+    "reregister_quote": "無須重複登錄",
+    "order": "unknown",
+    "order_quote": "",
     "quota": 15000,
     "quota_quote": "總限量登錄15,000名",
     "review": []
@@ -1055,8 +1123,8 @@
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "c475259ebae1aa60",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "content_hash": "4cdaad15881f3dad",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  },
  {
@@ -1092,7 +1160,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "9703e944c9ac7817",
-  "observed_at": "2026-12-28T08:21:10+08:00",
+  "observed_at": "2026-12-29T08:20:10+08:00",
   "stale": false
  }
 ]

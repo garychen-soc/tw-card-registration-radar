@@ -1,0 +1,94 @@
+{
+ "key": "4ef3b9aa6cee1f157e0453f9",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-29T00:26:46+00:00",
+ "title": "coupang酷澎",
+ "duration_ms": 9527,
+ "cost_usd": 0.0613196,
+ "usage": {
+  "input": 2,
+  "output": 966,
+  "cache_creation": 12731,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "限正卡持卡人登錄參加"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "登錄時間:1/22、2/26、3/26、4/26、5/26下午3點",
+      "kind": "enumerated",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [
+       {
+        "year": null,
+        "month": 1,
+        "day": 22,
+        "hour": 15,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 2,
+        "day": 26,
+        "hour": 15,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 3,
+        "day": 26,
+        "hour": 15,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 4,
+        "day": 26,
+        "hour": 15,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 5,
+        "day": 26,
+        "hour": 15,
+        "minute": 0
+       }
+      ],
+      "open_time": {
+       "hour": 15,
+       "minute": 0
+      },
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "須完成交易始可進行活動登錄"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

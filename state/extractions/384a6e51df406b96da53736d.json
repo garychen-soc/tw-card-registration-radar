@@ -1,0 +1,149 @@
+{
+ "key": "384a6e51df406b96da53736d",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-29T00:28:31+00:00",
+ "title": "保費贈28吋行李箱或12期0%，再抽iPhone18 pro",
+ "duration_ms": 12201,
+ "cost_usd": 0.09666759999999999,
+ "usage": {
+  "input": 2,
+  "output": 1870,
+  "cache_creation": 19308,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "正卡持卡人須於指定登錄期間:2026/12/29(二)10:00-2027/3/31(三)23:59，於台新銀行官網、Richart Life APP完成本活動登錄作業始得參加"
+  },
+  "subs": [
+   {
+    "name": "保費一次付清，滿額贈20+28吋前開式行李箱",
+    "rules": [
+     {
+      "quote": "※需登錄，登錄期間:2026/12/29(二)10:00-2027/3/31(三)23:59",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 29,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2027,
+       "month": 3,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "不限金額，最高分12期0利率",
+    "rules": [
+     {
+      "quote": "持卡人須於2026/12/23(三)10:00至2027/6/30(三)23:59，於台新銀行 Richart Life APP 或台新銀行官網完成活動登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 23,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2027,
+       "month": 6,
+       "day": 30,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "活動期間僅須登錄一次"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "凡於登錄完成後，且於2027/1/1至2027/6/30完成保險費扣繳"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "台新Richart卡保費最高2%，保險新戶最高8%",
+    "rules": [
+     {
+      "quote": "開放領券期間:2026/12/29(二)10:00-領完為止",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 29,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 300000,
+     "quote": "限量300,000份"
+    }
+   }
+  ]
+ }
+}

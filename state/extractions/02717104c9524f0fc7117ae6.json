@@ -1,0 +1,143 @@
+{
+ "key": "02717104c9524f0fc7117ae6",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-29T00:28:31+00:00",
+ "title": "Richart保費神卡，筆筆最高1.3%，保險新戶最高8%",
+ "duration_ms": 13056,
+ "cost_usd": 0.0879256,
+ "usage": {
+  "input": 2,
+  "output": 1951,
+  "cache_creation": 16920,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "持卡人須於2026/12/23(三)10:00至2027/6/30(三)23:59，於台新銀行 Richart Life APP 或台新銀行官網完成活動登錄"
+  },
+  "subs": [
+   {
+    "name": "保險新戶加碼，天天享最高7.3%",
+    "rules": [
+     {
+      "quote": "本活動於2026/12/29(二)10:00起至Richart Life APP領券",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 29,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 300000,
+     "quote": "限量300,000份，領完為止"
+    }
+   },
+   {
+    "name": "保險新戶切換【假日刷】，假日投保享最高8%",
+    "rules": [
+     {
+      "quote": "本活動於2026/12/29(二)10:00起至Richart Life APP領券",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 29,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 300000,
+     "quote": "限量300,000份，領完為止"
+    }
+   },
+   {
+    "name": "不限金額，分12期0利率；分18期，最優5.88%利率",
+    "rules": [
+     {
+      "quote": "持卡人須於2026/12/23(三)10:00至2027/6/30(三)23:59，於台新銀行 Richart Life APP 或台新銀行官網完成活動登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 23,
+       "hour": 10,
+       "minute": 0
+      },
+      "end": {
+       "year": 2027,
+       "month": 6,
+       "day": 30,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "活動期間僅須登錄一次"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "本活動僅適用於「登錄成功後」所扣繳之保費交易"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
