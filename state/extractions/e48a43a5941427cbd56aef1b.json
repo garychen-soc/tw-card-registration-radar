@@ -1,0 +1,39 @@
+{
+ "key": "e48a43a5941427cbd56aef1b",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:34:27+00:00",
+ "title": "電信通路分期滿額贈-STUDIO A 、 Straight A",
+ "duration_ms": 6384,
+ "cost_usd": 0.058577599999999994,
+ "usage": {
+  "input": 2,
+  "output": 469,
+  "cache_creation": 13288,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "消費滿額且登錄"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [],
+    "reregister": {
+     "value": "each_period",
+     "quote": "活動須 按季登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

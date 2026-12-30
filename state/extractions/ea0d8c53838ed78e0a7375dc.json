@@ -1,0 +1,22 @@
+{
+ "key": "ea0d8c53838ed78e0a7375dc",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:34:42+00:00",
+ "title": "新戶綁定數位帳戶扣繳卡費享首刷禮最高1,150元",
+ "duration_ms": 5064,
+ "cost_usd": 0.061881599999999995,
+ "usage": {
+  "input": 2,
+  "output": 327,
+  "cache_creation": 14469,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間內首次申辦iLEO信用卡之新戶，申辦iLEO數位帳戶扣繳與電子帳單，享核卡後60天內"
+  },
+  "subs": []
+ }
+}

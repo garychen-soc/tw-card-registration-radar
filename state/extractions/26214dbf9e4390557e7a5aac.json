@@ -1,0 +1,22 @@
+{
+ "key": "26214dbf9e4390557e7a5aac",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:29:14+00:00",
+ "title": "Trip.com",
+ "duration_ms": 6353,
+ "cost_usd": 0.0961376,
+ "usage": {
+  "input": 2,
+  "output": 601,
+  "cache_creation": 22348,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": "必須持有有效的 Trip.com會員資格，並登錄https://tw.trip.com/sale/w/19658/visaapac.html?locale=zh-TW&allianceid=5291896&sid=172770368&curr=TWD方可領取和使用優惠券"
+  },
+  "subs": []
+ }
+}

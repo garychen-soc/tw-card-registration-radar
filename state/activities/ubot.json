@@ -17,7 +17,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "4448e9a1b2f648e2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -55,7 +55,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "8599c9920a6a2484",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -106,7 +106,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "a8d4607882881b26",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -127,7 +127,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f474e718090c09f5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -148,7 +148,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "19c8316e62343a74",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -169,7 +169,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "e7aa2f19c644f5b8",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -190,7 +190,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "cbfa34812ec80e1b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -254,7 +254,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "99ee84c708ba64ca",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -333,7 +333,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "05fdcc23fd37bc7b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -383,7 +383,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "3a5d304b79e85a9b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -404,7 +404,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "74f9f6ce3f124e44",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -484,7 +484,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "3a732a756b1aca8b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -505,7 +505,30 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f3ee81fc5b17526a",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
+  "stale": false
+ },
+ {
+  "id": "ubot-2a10b21057",
+  "bank_id": "ubot",
+  "bank_name": "聯邦銀行",
+  "title": "賴點卡新戶加碼3600點",
+  "aliases": [],
+  "url": "https://activity.ubot.com.tw/2027LaiDianCard/index.htm",
+  "period_start": "2026-12-29",
+  "period_end": "2027-06-30",
+  "summary": "國內LINE Pay最高13%/國外3%無上限！",
+  "category": "卡片優惠",
+  "registration": "required",
+  "registration_quote": "綁定聯邦帳戶自扣並完成活動登錄",
+  "subs": [],
+  "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
+  "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
+  "review": [
+   "需登錄但官方未寫登錄時點"
+  ],
+  "content_hash": "c3ec14ff00bcb230",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -570,7 +593,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "9c2e7118eaab5f7e",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -647,7 +670,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f5b1257f70c8deff",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -771,7 +794,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "6e8a771cb8a3a55b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -835,7 +858,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f069f2813964ef65",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -845,8 +868,8 @@
   "title": "New New Bank",
   "aliases": [],
   "url": "https://newnewbank.com.tw/autopaycreditcardbill.htm?openExternalBrowser=1",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2026-07-01",
+  "period_end": "2027-06-30",
   "summary": "新戶自動扣繳聯邦信用卡款享10%回饋",
   "category": "生活繳費",
   "registration": "not_required",
@@ -856,7 +879,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "d221b148a9d56ed2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -877,7 +900,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "5593e3fe41f614d0",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -898,7 +921,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "2eae8f85d62c9c87",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -919,7 +942,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "2061479c2470a800",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -940,7 +963,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "9bbee7c9c9bb89aa",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1003,7 +1026,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f0ead852746aeed4",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1039,7 +1062,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "06f84bdb73983839",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1075,7 +1098,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "5f517efac16ce8f1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1096,7 +1119,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "11e0b274ce49cb59",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1146,7 +1169,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "a56768c242093f6c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1167,7 +1190,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "8b9d69139bd9c39c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1245,7 +1268,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "9402156cd1816932",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1266,7 +1289,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "262bc38e77e84eb9",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1287,7 +1310,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "4b7de04402e0b451",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1308,7 +1331,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "c0b3fa732dd3a899",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1329,7 +1352,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "d97cf8fd267363a1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1399,7 +1422,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "375ec074594c1b69",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1505,7 +1528,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f5ef76915f777a65",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1526,7 +1549,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "e898744cc789e27c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1562,55 +1585,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "ff65c25edc392431",
-  "observed_at": "2026-12-29T08:20:10+08:00",
-  "stale": false
- },
- {
-  "id": "ubot-70d354d712",
-  "bank_id": "ubot",
-  "bank_name": "聯邦銀行",
-  "title": "賴點卡有感回饋",
-  "aliases": [],
-  "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
-  "period_start": "2026-09-30",
-  "period_end": "2026-12-31",
-  "summary": "國內LINE Pay最高11%/國外3%無上限！",
-  "category": "卡片優惠",
-  "registration": "required",
-  "registration_quote": "持賴點卡於國內外一般消費累積滿2.5萬元，登錄贈500元即享券",
-  "subs": [
-   {
-    "name": "新戶保費最高2%回饋",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 2500,
-    "quota_quote": "每戶上限1,000元/限量2,500戶",
-    "review": []
-   },
-   {
-    "name": "國內外滿額贈500元",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 5000,
-    "quota_quote": "歸戶限領1次/限量5,000份",
-    "review": []
-   }
-  ],
-  "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-  "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
-  "review": [
-   "需登錄但官方未寫登錄時點"
-  ],
-  "content_hash": "9d98aa5c803a4f2f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1631,7 +1606,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "ca25b1699de43ec4",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1652,7 +1627,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "55da0e84c0e2f9dc",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1666,14 +1641,16 @@
   "period_end": "2026-12-31",
   "summary": "CU超商/7-11/樂天超市/樂天百貨最高25%！",
   "category": "旅遊優惠",
-  "registration": "not_required",
+  "registration": "unknown",
   "registration_quote": "",
   "subs": [],
   "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
-  "review": [],
-  "content_hash": "e3939f3a82241c97",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "6441f7c67ffa99b6",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1694,7 +1671,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "bbfd54f73b5f040d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1758,7 +1735,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "33ff8bb49bf3660c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1772,14 +1749,16 @@
   "period_end": "2026-12-31",
   "summary": "農金卡新戶首刷滿額享超值首刷好禮！",
   "category": "卡片優惠",
-  "registration": "not_required",
-  "registration_quote": "農金卡新戶核卡後30日內，消費累積滿1,288元(含)以上，",
+  "registration": "unknown",
+  "registration_quote": "",
   "subs": [],
   "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
-  "review": [],
-  "content_hash": "ee8411edb2028334",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "701bb223d136a1e3",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1800,7 +1779,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "80ac412d64ada2a9",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1821,7 +1800,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "926b10fa02070a42",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1842,7 +1821,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "590f33aefb8e382f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1863,7 +1842,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "138bd91bd4058543",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1884,7 +1863,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "ec5b72861342b49e",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1905,7 +1884,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "5f187a634f964890",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1965,7 +1944,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "635fc2ba9325806f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1986,7 +1965,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "755f815e30f02fe6",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2022,7 +2001,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "3fb15ac134440df7",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2128,7 +2107,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "83531505e03d8887",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2149,7 +2128,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "1341f6670dac5e01",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2271,7 +2250,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "138e732d701725d8",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2292,7 +2271,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "c3e82c7856fa7e7c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2342,7 +2321,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "e453363238a0198f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2363,7 +2342,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "797d027ca12a14f0",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2384,7 +2363,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "83d82621587d01d6",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2405,28 +2384,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "cac5f7421edf6962",
-  "observed_at": "2026-12-29T08:20:10+08:00",
-  "stale": false
- },
- {
-  "id": "ubot-a756e648be",
-  "bank_id": "ubot",
-  "bank_name": "聯邦銀行",
-  "title": "聯邦綠卡",
-  "aliases": [],
-  "url": "https://activity.ubot.com.tw/2026GreenCard/index.htm",
-  "period_start": "2026-06-26",
-  "period_end": "2026-12-31",
-  "summary": "綠色消費最高6%，生活繳費最高1%",
-  "category": "卡片優惠",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
-  "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
-  "review": [],
-  "content_hash": "08f1037c60b22c73",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2476,69 +2434,28 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "72f53c99345de455",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
-  "id": "ubot-aafc87eee3",
+  "id": "ubot-afa196fbf5",
   "bank_id": "ubot",
   "bank_name": "聯邦銀行",
-  "title": "聯邦M卡",
+  "title": "聯邦綠卡",
   "aliases": [],
-  "url": "https://activity.ubot.com.tw/2026Mcard/index.htm",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "聯邦M卡海外實體商店3%無上限",
+  "url": "https://activity.ubot.com.tw/2027GreenCard/index.htm",
+  "period_start": "2026-12-29",
+  "period_end": "2027-06-30",
+  "summary": "運動生活最高6%，綠色消費最高6%，生活繳費最高1%",
   "category": "卡片優惠",
-  "registration": "required",
-  "registration_quote": "持卡人需先至Mastercard travel rewards登入或註冊，即可獲取優惠或現金回饋。",
-  "subs": [
-   {
-    "name": "熱門國家",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "您必須在消費前啟用優惠，方可享有 Mastercard 提供之專屬禮遇",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   },
-   {
-    "name": "保險類交易 - 不限金額保費分期零利率(需登錄)",
-    "slots": [
-     {
-      "start": "2026-01-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "保險分期零利率(需登錄):自2026/1/1-2026/12/31止",
-       "url": "https://activity.ubot.com.tw/2026Mcard/index.htm"
-      }
-     }
-    ],
-    "rules": [
-     "保險分期零利率(需登錄):自2026/1/1-2026/12/31止"
-    ],
-    "reregister": "once",
-    "reregister_quote": "已登錄分期者無需重新登錄",
-    "order": "register_before_spend",
-    "order_quote": "凡自登錄分期活動當日起，所有入帳之保險類交易皆可選擇分三、六、十二期零利率",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
   "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
-  "content_hash": "101c84a8236912db",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "content_hash": "f4f51db1fb34c680",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2616,7 +2533,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "b309ef8ab8a3256b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2637,7 +2554,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "af24afb6e9180b2c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2658,7 +2575,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "0bcb86fe8bf910fe",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2679,7 +2596,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "a9934e37c19b1943",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2700,7 +2617,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f34256f786b12578",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2750,7 +2667,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "8bcbc8a3e26b4a26",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2771,73 +2688,30 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "9e34ea58ff9f3e0d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
   "id": "ubot-c4b939b638",
   "bank_id": "ubot",
   "bank_name": "聯邦銀行",
-  "title": "聯邦M世界卡 透見不凡",
+  "title": "聯邦M系列，透見精彩世界",
   "aliases": [],
   "url": "https://activity.ubot.com.tw/MWorldcard/index.htm",
-  "period_start": "2026-04-10",
-  "period_end": "2026-12-31",
-  "summary": "指定通路最高享11%回饋",
+  "period_start": "2026-12-29",
+  "period_end": "2027-12-31",
+  "summary": "國內最高11%、國外3.3%無上限、保險回饋最高 2 萬元",
   "category": "卡片優惠",
-  "registration": "required",
-  "registration_quote": "保險分期零利率(需登錄):自2026/4/10-2026/12/31止",
-  "subs": [
-   {
-    "name": "指定國家實體加碼",
-    "slots": [],
-    "rules": [
-     "需消費當月登錄，上限1,000元/月"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "需消費當月登錄，上限1,000元/月",
-    "order": "register_before_spend",
-    "order_quote": "您必須在消費前啟用優惠，方可享有 Mastercard 提供之專屬禮遇",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ]
-   },
-   {
-    "name": "【保險類交易 - 不限金額保費分期零利率(需登錄)】",
-    "slots": [
-     {
-      "start": "2026-04-10T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "保險分期零利率(需登錄):自2026/4/10-2026/12/31止",
-       "url": "https://activity.ubot.com.tw/MWorldcard/index.htm"
-      }
-     }
-    ],
-    "rules": [
-     "保險分期零利率(需登錄):自2026/4/10-2026/12/31止"
-    ],
-    "reregister": "once",
-    "reregister_quote": "已登錄聯邦M世界卡分期者無需重新登錄",
-    "order": "register_before_spend",
-    "order_quote": "凡自登錄分期活動當日起，所有入帳之保險類交易皆可選擇分三、六、十二期零利率",
-    "quota": null,
-    "quota_quote": "",
-    "review": []
-   }
-  ],
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
   "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
-  "review": [],
-  "content_hash": "7a673260f21221b8",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "a0497bf74401f50c",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2901,7 +2775,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "369fd609660ee2b2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2951,7 +2825,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "42ccce9ecd1530cf",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2989,7 +2863,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "5f7c3e533543dcf5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3010,7 +2884,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "9a178f07ed9cd4c0",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3031,7 +2905,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "79cf4eb2b3ab9518",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3052,7 +2926,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "bbc6577eac77d9ff",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3088,7 +2962,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "624c3a21c3bf7baf",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3124,7 +2998,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e97e29c46d502271",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3162,7 +3036,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "ac1d7ffa5a7b0344",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3185,7 +3059,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "afe16f8ee6278d40",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3305,7 +3179,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "f731e23320378f8d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3319,14 +3193,16 @@
   "period_end": "2026-12-31",
   "summary": "全台國賓影城刷聯邦卡，尊享優惠票價65折起",
   "category": "購物娛樂",
-  "registration": "not_required",
+  "registration": "unknown",
   "registration_quote": "",
   "subs": [],
   "portal_url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx",
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
-  "review": [],
-  "content_hash": "cdcdb60adc4ae427",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "4cb35a0110db27e0",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3376,7 +3252,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "983eace23a2240cf",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3454,7 +3330,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "d417425ad11d99a5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3475,7 +3351,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "8265f7c0dba0f1b0",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3496,7 +3372,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "09c1e9df042e9d9d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3517,7 +3393,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "86dda43478a41213",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3538,7 +3414,7 @@
   "portal_hint": "聯邦銀行信用卡活動登錄（限時登錄活動專區），登入後在活動清單找到對應活動",
   "review": [],
   "content_hash": "08218ab163ee8302",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  }
 ]

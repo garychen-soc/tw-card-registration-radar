@@ -1,0 +1,91 @@
+{
+ "key": "6a4699a38ea26aef2b848fc9",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:32:25+00:00",
+ "title": "momo購物網",
+ "duration_ms": 21282,
+ "cost_usd": 0.0581196,
+ "usage": {
+  "input": 2,
+  "output": 436,
+  "cache_creation": 13256,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "須完成交易始可進行活動登錄"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "登錄時間:1.22、2.26、3.26、4.26、5.26下午4點",
+      "kind": "enumerated",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [
+       {
+        "year": null,
+        "month": 1,
+        "day": 22,
+        "hour": 16,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 2,
+        "day": 26,
+        "hour": 16,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 3,
+        "day": 26,
+        "hour": 16,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 4,
+        "day": 26,
+        "hour": 16,
+        "minute": 0
+       },
+       {
+        "year": null,
+        "month": 5,
+        "day": 26,
+        "hour": 16,
+        "minute": 0
+       }
+      ],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "各門檻須分別登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

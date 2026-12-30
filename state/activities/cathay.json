@@ -17,7 +17,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "18f26a6f8de777cc",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -53,7 +53,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "643d8662104e35c7",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -74,7 +74,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5cdfd786ca09a3e0",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -95,7 +95,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9445593d605c853e",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -116,7 +116,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "053cb62573de3d40",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -137,7 +137,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9043c79b073a5f9d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -203,7 +203,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "dd12bb8bb78312a4",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -224,7 +224,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "953bde250370aa62",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -278,7 +278,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "da6c2d7513ce7192",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -299,7 +299,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "091ee4f5932922e5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-17a426b730",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "台塑指定通路刷CUBE信用卡，享專屬購物優惠。",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202701/FPG2027H1",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "台塑生醫｜長庚生技｜台塑蔬菜｜台塑購物網，刷CUBE信用卡切換【台塑家】權益，享2%小樹點(信用卡)回饋。",
+  "category": "shopping",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "78d3cb2daaeb26e8",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -320,7 +341,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8b321c0023a3ba2d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -341,7 +362,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bd2cfe887dd3763a",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -362,7 +383,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9d739c7b3d6d377b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -383,7 +404,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "a8e79ef7cc33a265",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -404,7 +425,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d4b17e755de6074e",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -454,7 +475,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "835d7cda60434a45",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -475,7 +496,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "21a64ecf6b625111",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -525,7 +546,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "4ba09c09c956cffe",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -546,7 +567,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "2b21a1eb1c31c780",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -567,7 +588,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7fef83474c4b148b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -588,7 +609,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "383abbd98f810d1d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -609,7 +630,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "da836b11b790ea09",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -630,7 +651,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "935315404f5e32fd",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -651,7 +672,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "430e052828b79195",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -672,7 +693,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "01588a81c207c1a5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -693,7 +714,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "b056dfd0603c69e4",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -714,7 +735,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "16c326513eb057a2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -735,7 +756,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bb2143ac5620c938",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -785,7 +806,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "939a72c263fb5eeb",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -806,7 +827,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "ecabd6999eaa29e5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -827,7 +848,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d2888412261c4ef7",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -848,7 +869,85 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9ba4217f15ad60e2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-409561483e",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "台塑石油Pay綁定CUBE信用卡使用【小樹點(信用卡)馬上折】，享加碼回饋",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/transportation/2027/fpcpay-cube",
+  "period_start": "2027-01-04",
+  "period_end": "2027-03-31",
+  "summary": "台塑石油Pay【小樹點(信用卡)馬上折】新功能 首次綁定贈25元加油抵用券、折抵當筆消費享領券加碼最高6%小樹點(信用卡)回饋。(活動有回饋上限)",
+  "category": "transportation",
+  "registration": "required",
+  "registration_quote": "參加活動之持卡人須於公告登錄時間(2027/1/20 16:00至2027/3/31 23:59)透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
+  "subs": [
+   {
+    "name": "領券加碼！折抵領券加碼最高6%回饋",
+    "slots": [
+     {
+      "start": "2027-01-04T00:00:00+08:00",
+      "end": "2027-03-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "本活動(2027/01/04~2027/03/31)需先登入本行CUBE App領取【台塑石油Pay點數折抵加碼】優惠券",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/transportation/2027/fpcpay-cube"
+      }
+     }
+    ],
+    "rules": [
+     "本活動(2027/01/04~2027/03/31)需先登入本行CUBE App領取【台塑石油Pay點數折抵加碼】優惠券"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "回饋計算將於領取日後(含當日)符合本活動規範之新增消費方計入回饋計算",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
+   {
+    "name": "首折有禮！點數折抵登錄回饋",
+    "slots": [
+     {
+      "start": "2027-01-20T16:00:00+08:00",
+      "end": "2027-03-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄時間:2027/1/20 16:00至2027/3/31 23:59",
+       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/transportation/2027/fpcpay-cube"
+      }
+     }
+    ],
+    "rules": [
+     "登錄時間:2027/1/20 16:00至2027/3/31 23:59"
+    ],
+    "reregister": "once",
+    "reregister_quote": "活動期間內每人限領乙次",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "96e684c3998b6e46",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -886,7 +985,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bb9f48c4d6743ff6",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -907,7 +1006,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "89a2ad2963be814a",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -971,7 +1070,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "822f0db33182db47",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -992,28 +1091,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "361c95f3a05b1884",
-  "observed_at": "2026-12-29T08:20:10+08:00",
-  "stale": false
- },
- {
-  "id": "cathay-4a860c3202",
-  "bank_id": "cathay",
-  "bank_name": "國泰世華",
-  "title": "全家便利商店實體門市 滿額贈Fa點活動",
-  "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/202612_familymart",
-  "period_start": "2026-12-25",
-  "period_end": "2026-12-29",
-  "summary": "單筆滿300元(含)以上，贈全家Fa點1萬點",
-  "category": "shopping",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.cathaybk.com.tw/promotion/",
-  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
-  "review": [],
-  "content_hash": "ef64e632b6aa365f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1034,7 +1112,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "942542c55ab318cb",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1055,7 +1133,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d06d5ff526b4e8f2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1076,7 +1154,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "31fac1383c0331f9",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1155,7 +1233,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "4373ee7d6abf052a",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1193,7 +1271,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "008417ea19e36b66",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1214,7 +1292,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3a79c03e0f8c42ed",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1265,7 +1343,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "061996a33470b323",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1286,7 +1364,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "dbe44ad9cb8a5391",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1307,7 +1385,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8beaa0191975470d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1358,7 +1436,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9c4b66cfeffe20d7",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1379,7 +1457,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "6b0fa16d8d0aa4ad",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1400,7 +1478,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7b80b24db3140069",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1421,7 +1499,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1f7e45da59c6b7c7",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1442,7 +1520,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bd8c5b9163a7a7fd",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1457,7 +1535,7 @@
   "summary": "累積分期滿額最高享2%回饋！(含1%小樹點(信用卡)及1%mo點)",
   "category": "online-shopping",
   "registration": "required",
-  "registration_quote": "成功登錄再享 1,500 點小樹點(信用卡)",
+  "registration_quote": "成功登錄再享 1,500 點小樹點(信用卡)！",
   "subs": [
    {
     "name": "全月累積加碼:分期消費累積滿額享最高 1%小樹點(信用卡)回饋",
@@ -1471,13 +1549,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區或國泰優惠 CUBE Rewards App開放正卡持卡人登錄",
+       "quote": "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區",
        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4"
       }
      }
     ],
     "rules": [
-     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區或國泰優惠 CUBE Rewards App開放正卡持卡人登錄"
+     "2026/12/31 16:00至2026/12/31 23:59於本行官網登錄專區"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -1491,7 +1569,7 @@
     "name": "momo會員專屬加碼:刷卡累積滿額再享 1%mo點回饋",
     "slots": [
      {
-      "start": "2026-12-29T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
@@ -1499,13 +1577,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+       "quote": "須於2026/12/31 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄",
        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4"
       }
      }
     ],
     "rules": [
-     "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+     "須於2026/12/31 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -1519,8 +1597,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "7219708c42f3cd03",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "content_hash": "3ca8ebf6c531453b",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1541,7 +1619,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "e7ba2ca320f7929a",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1562,7 +1640,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "41ae1aab7fbe65d5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1583,7 +1661,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "2d772ae93477ee24",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1604,7 +1682,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "6d162a0c49db0d0d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-7e96328206",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "CUBE信用卡台塑家權益台塑指定加油站2%小樹點(信用卡)回饋",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/transportation/2027/fpc2027h1",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "國泰世華CUBE信用卡選擇台塑家權益，台塑指定加油站消費享2%小樹點(信用卡)回饋，天天加油降價，綁定台塑石油Pay再享加碼回饋與更多加油優惠。",
+  "category": "transportation",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "313749e71e88bf60",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1625,7 +1724,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "f6864323dcb0583b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-7ec5b75ab0",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "年末限時領券加碼！全家消費滿額加贈30點小樹點(信用卡)",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202612/202612_familymart_CUBE",
+  "period_start": "2026-12-25",
+  "period_end": "2026-12-31",
+  "summary": "使用全家My FamiPay或全盈+pay於全家刷國泰世華CUBE信用卡消費，折抵後刷滿299(含)以上，即享加贈30點小樹點(信用卡)回饋，每戶回饋上限30點。",
+  "category": "shopping",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "9ac96321ba1a922e",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1646,7 +1766,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "819d071b417d4c4c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1682,7 +1802,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "c2d1fc5bb7584030",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1703,7 +1823,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "b119b9258e25aa03",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1782,7 +1902,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0998f6d825f99f27",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1803,7 +1923,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "a1d72a8dd2bc6057",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1824,7 +1944,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "fb36c2b29c12b88b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1845,7 +1965,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0c3e1cf50b406897",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1866,7 +1986,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "889621785c337c4c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1887,7 +2007,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3119758414c394b1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1910,7 +2030,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "72995ec817b7493e",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1931,7 +2051,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8b31577ffb8649a6",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1952,7 +2072,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "013506f66020399c",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1973,7 +2093,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "89fe9aba9801b820",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -1994,7 +2114,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9dfda8bb3bd2af49",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2015,7 +2135,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9d8b9449833113f0",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2036,7 +2156,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "656b53709ce3a7d4",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2057,7 +2177,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "39c98e51dc55bbc9",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2163,7 +2283,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bd6ba3d55060a85d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2184,7 +2304,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "79c884fb22709d33",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2238,7 +2358,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "693cff86e6a68cf6",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2288,7 +2408,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "dd1835643fb9f6c5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2309,7 +2429,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "718ff5dfddfa548d",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2330,28 +2450,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "500b1ec2cf9369ba",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
-  "id": "cathay-a73928b250",
+  "id": "cathay-a752f946bf",
   "bank_id": "cathay",
   "bank_name": "國泰世華",
-  "title": "寒舍飯店集團CUBE信用卡活動",
+  "title": "遠東百貨生日慶數位3C最高享5%回饋",
   "aliases": [],
-  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202501/mhhgroup2025",
-  "period_start": "2026-02-01",
-  "period_end": "2026-12-29",
-  "summary": "台北喜來登大飯店、台北寒舍艾美酒店、寒居酒店、礁溪寒沐酒店訂房官網消費刷CUBE信用卡享住宿9折 切換【趣旅行】權益方案，筆筆消費再享最高3.3%小樹點(信用卡)回饋！",
-  "category": "travel",
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202701/feds2027q1",
+  "period_start": "2027-01-01",
+  "period_end": "2027-01-20",
+  "summary": "刷CUBE信用卡最高再享3.3%回饋 再享銀行滿額禮!",
+  "category": "shopping",
   "registration": "not_required",
   "registration_quote": "",
   "subs": [],
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "c923a3c232cbbae1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "content_hash": "48ae1b966510742d",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2372,7 +2492,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "6c74cb3332559ad2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2393,7 +2513,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1336cbc079c77197",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2455,7 +2575,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "af95811d993160c5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2476,7 +2596,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "b53dd57424eccd2f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2497,7 +2617,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "37735cd23fee96fb",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2518,7 +2638,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "4c76e99827ae5729",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2539,7 +2659,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1aecc8546363618b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2560,7 +2680,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d719d3f17c4bca32",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2581,7 +2701,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5f56aa4b74517295",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2602,7 +2722,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "829d4c64d91fa7cc",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2623,7 +2743,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "72b2c394621082f8",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2644,7 +2764,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "97cea322f3767b6f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2665,7 +2785,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "8beb5d4e657b4cf1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2686,7 +2806,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "85d3b5ca506c8825",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2707,7 +2827,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "c7d8b9a97a88821e",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2728,7 +2848,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "1a0735f297f147bb",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2749,7 +2869,28 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "79255ac95c412693",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
+  "stale": false
+ },
+ {
+  "id": "cathay-c1a384f670",
+  "bank_id": "cathay",
+  "bank_name": "國泰世華",
+  "title": "國泰世華卡指定油站享加油降價優惠",
+  "aliases": [],
+  "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/transportation/2027/FPC",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "",
+  "category": "transportation",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.cathaybk.com.tw/promotion/",
+  "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
+  "review": [],
+  "content_hash": "488a425cdb3aa564",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2770,7 +2911,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "c593532e29545335",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2821,7 +2962,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "e1b09543f65550da",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2842,7 +2983,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3ae12de7755918fc",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2863,7 +3004,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "258b32239e0f62bd",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2884,7 +3025,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "931c98880dcb507b",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2963,7 +3104,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7d972f5e9dd3fc6a",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -2984,7 +3125,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "4338fcc0f6c24c98",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3005,7 +3146,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "d63aae42c4278676",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3026,7 +3167,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0547e0570969d428",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3047,7 +3188,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "783a9edecc3be4f4",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3097,7 +3238,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7be9efbf82383398",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3118,7 +3259,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5e30c26044bbedf1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3187,7 +3328,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "fbf345ba9abf3e15",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3208,7 +3349,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "87c9b59faf182094",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3229,7 +3370,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "34d847314b966b26",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3296,7 +3437,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0084ebcd31a3a5c3",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3346,7 +3487,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "0cb14a4409a1a9b5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3424,7 +3565,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "962116c6e0c98e5f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3445,7 +3586,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "a591d24f38649cb1",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3496,7 +3637,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "9994b668cf30be43",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3549,7 +3690,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "3f4796f6884c0cd5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3570,7 +3711,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5b273e4e75d1ef74",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3590,8 +3731,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "fb075080cc0e6905",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "content_hash": "9988b1684e8141f7",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3697,7 +3838,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "bb4c30ed2a797f3f",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3747,7 +3888,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "7e51a0cf83e2c0d2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3768,7 +3909,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "51c8c80d6dd440e2",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3789,7 +3930,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "5c604226deb928b5",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3804,7 +3945,7 @@
   "summary": "單筆滿額最高享6%小樹點(信用卡)回饋！",
   "category": "online-shopping",
   "registration": "required",
-  "registration_quote": "參加活動一之持卡人須於2026/12/30 16:00至2026/12/31 23:59透過本行官網登錄專區或國泰優惠CUBE Rewards App完成活動登錄始符合資格",
+  "registration_quote": "登錄成功享專屬回饋",
   "subs": [
    {
     "name": "活動一:單筆滿額最高享6%回饋",
@@ -3831,14 +3972,14 @@
     "order": "unknown",
     "order_quote": "",
     "quota": 3000,
-    "quota_quote": "活動限量登錄3,000名",
+    "quota_quote": "活動限量登錄3,000名，額滿即關閉",
     "review": []
    },
    {
-    "name": "【活動1:momo會員刷卡滿額加碼享最高1%mo點】",
+    "name": "活動1:momo會員刷卡滿額加碼享最高1%mo點",
     "slots": [
      {
-      "start": "2026-12-29T15:00:00+08:00",
+      "start": "2026-12-31T15:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
@@ -3846,24 +3987,24 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
+       "quote": "本活動須於2026/12/31 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格",
        "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3"
       }
      }
     ],
     "rules": [
-     "本活動須於2026/12/29 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
+     "本活動須於2026/12/31 15:00至12/31 23:59透過『momo 登錄網頁』完成會員登錄始符合資格"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
     "quota": 800,
-    "quota_quote": "登錄名額限量800名",
+    "quota_quote": "登錄名額限量800名，額滿即關閉",
     "review": []
    },
    {
-    "name": "【活動2:累積分期滿額加碼享最高1%小樹點(信用卡)】",
+    "name": "活動2:累積分期滿額加碼享最高1%小樹點(信用卡)",
     "slots": [
      {
       "start": "2026-12-31T16:00:00+08:00",
@@ -3887,7 +4028,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": 800,
-    "quota_quote": "活動限量登錄800名",
+    "quota_quote": "活動限量登錄800名，額滿即關閉",
     "review": []
    },
    {
@@ -3922,8 +4063,8 @@
   "portal_url": "https://www.cathaybk.com.tw/promotion/",
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
-  "content_hash": "f08c0d584ff711dc",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "content_hash": "3c43f0dd264c40a4",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  },
  {
@@ -3977,7 +4118,7 @@
   "portal_hint": "國泰世華信用卡活動登錄（卡友登錄專區）；標示 CUBE App 領券的活動改在 App 內領取",
   "review": [],
   "content_hash": "f31f69c1a10f9d94",
-  "observed_at": "2026-12-29T08:20:10+08:00",
+  "observed_at": "2026-12-30T09:18:29+08:00",
   "stale": false
  }
 ]

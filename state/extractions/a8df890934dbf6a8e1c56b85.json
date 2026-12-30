@@ -1,0 +1,22 @@
+{
+ "key": "a8df890934dbf6a8e1c56b85",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:28:27+00:00",
+ "title": "CUBE信用卡台塑家權益台塑指定加油站2%小樹點(信用卡)回饋",
+ "duration_ms": 16049,
+ "cost_usd": 0.095496,
+ "usage": {
+  "input": 2,
+  "output": 488,
+  "cache_creation": 22653,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": "CUBE信用卡切換【台塑家】加油享2%小樹點(信用卡)回饋"
+  },
+  "subs": []
+ }
+}

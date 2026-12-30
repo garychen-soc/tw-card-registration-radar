@@ -1,0 +1,22 @@
+{
+ "key": "706bf594d8fd7fd38184014f",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:36:00+00:00",
+ "title": "交通優惠",
+ "duration_ms": 4817,
+ "cost_usd": 0.0948536,
+ "usage": {
+  "input": 2,
+  "output": 217,
+  "cache_creation": 22987,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "符合免費停車資格者，永豐銀行將寄發符合通知簡訊予正卡持卡人"
+  },
+  "subs": []
+ }
+}

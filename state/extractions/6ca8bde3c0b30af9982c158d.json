@@ -1,0 +1,22 @@
+{
+ "key": "6ca8bde3c0b30af9982c158d",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:36:18+00:00",
+ "title": "世界卡 專屬禮遇！",
+ "duration_ms": 6066,
+ "cost_usd": 0.0876056,
+ "usage": {
+  "input": 2,
+  "output": 337,
+  "cache_creation": 20875,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "國外消費不限金額皆享2.5%現金回饋"
+  },
+  "subs": []
+ }
+}

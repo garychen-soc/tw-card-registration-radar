@@ -1,0 +1,22 @@
+{
+ "key": "8945da2f7aab0c2ee48ae2e0",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:33:49+00:00",
+ "title": "藍皮解憂號全系列/鳴日號",
+ "duration_ms": 6659,
+ "cost_usd": 0.0565276,
+ "usage": {
+  "input": 2,
+  "output": 420,
+  "cache_creation": 12898,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "本專案限以第一銀行信用卡於活動時間內，報名「藍皮解憂號」系列行程且單筆滿3,000元(含)以上方符合回饋資格。"
+  },
+  "subs": []
+ }
+}

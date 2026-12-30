@@ -1,0 +1,22 @@
+{
+ "key": "70e633e669ffdd8cc2ca0e60",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:36:33+00:00",
+ "title": "賴點卡新戶加碼3600點",
+ "duration_ms": 7153,
+ "cost_usd": 0.09223160000000001,
+ "usage": {
+  "input": 2,
+  "output": 622,
+  "cache_creation": 21319,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "綁定聯邦帳戶自扣並完成活動登錄"
+  },
+  "subs": []
+ }
+}

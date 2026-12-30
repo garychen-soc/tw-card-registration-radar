@@ -1,0 +1,39 @@
+{
+ "key": "4d4a5f88ee0efc75ba4ef3db",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:36:33+00:00",
+ "title": "道路救援服務",
+ "duration_ms": 7089,
+ "cost_usd": 0.06282560000000001,
+ "usage": {
+  "input": 2,
+  "output": 579,
+  "cache_creation": 14075,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "持卡人需先填寫登錄表完成登錄程序後，由全鋒公司始提供各項服務。"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

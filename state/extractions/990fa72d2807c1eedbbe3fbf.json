@@ -1,0 +1,22 @@
+{
+ "key": "990fa72d2807c1eedbbe3fbf",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:29:18+00:00",
+ "title": "捷安特旅遊",
+ "duration_ms": 9251,
+ "cost_usd": 0.058065599999999995,
+ "usage": {
+  "input": 2,
+  "output": 637,
+  "cache_creation": 12740,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "於捷安特旅遊官網線上報名行程時，在「備註欄」輸入優惠碼ESUN，完成付款後，即可於行程出發當日獲贈騎士錢包1個"
+  },
+  "subs": []
+ }
+}

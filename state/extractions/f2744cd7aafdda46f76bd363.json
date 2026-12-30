@@ -1,0 +1,22 @@
+{
+ "key": "f2744cd7aafdda46f76bd363",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-30T01:33:49+00:00",
+ "title": "長榮酒店 住宿享優惠",
+ "duration_ms": 6660,
+ "cost_usd": 0.0589296,
+ "usage": {
+  "input": 2,
+  "output": 379,
+  "cache_creation": 13601,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "持第一銀行信用卡於活動期間至長榮酒店消費可享住宿優惠"
+  },
+  "subs": []
+ }
+}
