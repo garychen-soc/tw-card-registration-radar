@@ -17,7 +17,28 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dd2ddb9744240a7b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-054518c41f",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "優客GO有禮",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565715011840",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "優客GO有禮 最高可獲得600元刷卡金！",
+  "category": "首刷禮",
+  "registration": "not_required",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "cfab2eccb0b85bcf",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -38,7 +59,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "0bfde21ec5ed223c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -88,7 +109,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "554c7e00fa2c90f3",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -109,7 +130,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "2e04c3e0d86bd703",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -159,7 +180,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a2247b0adc475d24",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -180,7 +201,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c177f47768eb05ba",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -216,7 +237,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "72311db561f79b26",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -237,7 +258,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "bd51608843141a8e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -258,7 +279,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "66901cd5a4b0410b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -294,7 +315,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "be44aeace823efb6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -315,7 +336,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "44818e34877f2da4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -430,7 +451,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "96c04779f9c06eca",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -468,7 +489,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "fc4ffd1dafe3e2bb",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -518,7 +539,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1be8e105d4fc1cca",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -558,7 +579,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e88bf78d29d51f2e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -596,7 +617,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "767191c0d5d96fe5",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -711,7 +732,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3364301013de4e7c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -747,7 +768,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "febda184e36a36fc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -768,7 +789,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "343fec5906be7780",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -789,7 +810,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "70dcbc791e7c9af7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -810,7 +831,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "9279cb891adbd3ac",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -925,7 +946,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1598478bb9ca04e8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -961,7 +982,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "4917021f7efa9376",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -982,7 +1003,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3810f0a60ba3c339",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1176,7 +1197,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3446bea9f638cb64",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1212,28 +1233,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "b9c324653bebd182",
-  "observed_at": "2026-12-30T09:18:29+08:00",
-  "stale": false
- },
- {
-  "id": "first-21d5e3a479",
-  "bank_id": "first",
-  "bank_name": "第一銀行",
-  "title": "附卡首次申辦iLEO信用卡享指定平台10%",
-  "aliases": [],
-  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711840519",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "momo、蝦皮、酷澎、klook、kkday最高享10%回饋",
-  "category": "首刷禮",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
-  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
-  "review": [],
-  "content_hash": "231652aea8833683",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1269,7 +1269,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "b86d1a0abfa3bd8f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1309,7 +1309,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c3ad28344f058f07",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1330,7 +1330,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "007c1a00bcca15df",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1351,7 +1351,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "19857aa71be8e2a8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1439,7 +1439,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e6e3415462b76797",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1492,7 +1492,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "14776ae7a650cd82",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1513,7 +1513,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "ae42b06f2997041b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1551,7 +1551,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "897435beff123c64",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1587,7 +1587,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1fae807142a6becf",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1625,7 +1625,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1158bb362ad7739a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1646,7 +1646,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "25067fe6a8d73c76",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1684,7 +1684,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a0b6cb90de174898",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1705,7 +1705,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f8ee86d85a047632",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1726,7 +1726,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "aab9613ff1804c75",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1764,7 +1764,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a34448aaaeb8a52f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1802,7 +1802,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dc0150fc1820f5c9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1840,7 +1840,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8845ca1ec7f5bfc9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2034,7 +2034,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a4b0024fc48b4acd",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2055,7 +2055,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c4a2b2e511e2e7d6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2093,7 +2093,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c38ab2a0c8f858af",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2131,7 +2131,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "34d4be95cec578f1",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2152,7 +2152,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "57281043dfd3a20e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2267,7 +2267,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c6234ae92a5562fe",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2303,7 +2303,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "7b75d4fcf95cec6d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2341,7 +2341,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "74b7d9227c7e01c4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2535,7 +2535,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "0c9fb3a4ba939445",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2556,7 +2556,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "7620d4d021dfc75c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2577,7 +2577,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f270879749ebccd8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2598,7 +2598,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "734467642207be5a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2619,7 +2619,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "19bb424818394c09",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2640,7 +2640,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8a3830ecf632d540",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2690,7 +2690,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "de20adeed93f1104",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2711,7 +2711,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8205c16d395db772",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2813,7 +2813,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "717c07eb71f45c6b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2851,7 +2851,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c375a6588de1dd5a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -2953,7 +2953,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f2d07a201d9903b4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3003,7 +3003,28 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6a2bbfab58141db9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "first-46ae9a7742",
+  "bank_id": "first",
+  "bank_name": "第一銀行",
+  "title": "Klook【刷一銀卡享專屬折扣】",
+  "aliases": [],
+  "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710055411",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "刷一銀卡享專屬折扣 最高折1,000元",
+  "category": "旅遊/交通",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
+  "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
+  "review": [],
+  "content_hash": "59a01f1a536c8b16",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3070,7 +3091,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6f1e3647bb83de15",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3091,7 +3112,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e0639d24bb7da7ed",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3112,7 +3133,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "2e640fee51fe6e06",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3148,7 +3169,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1998953804a2f56f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3250,7 +3271,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "659df9f7faba9ad8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3271,7 +3292,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "41a234e1a4cc4893",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3292,7 +3313,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b74e100ff99ef1fc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3313,7 +3334,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b9be79a4145ad6e7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3349,7 +3370,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "adc38bd02e03ca81",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3385,7 +3406,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "2fc79eff3049c7b8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3406,7 +3427,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c1572abcc63f1f5a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3427,7 +3448,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c4408d984ddfa0e2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3448,7 +3469,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a77960479f40af1d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3498,7 +3519,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "36a59b15e3be576d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3519,7 +3540,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6b4f9e44728994b3",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3540,7 +3561,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "9e180e4de15ac084",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3576,7 +3597,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1ccb548c5c6fea78",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3614,7 +3635,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "74da3add4f71c632",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3635,7 +3656,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "46a76d930b3bff58",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3656,7 +3677,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "021165ee729005e8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3692,7 +3713,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "7d7593533d088802",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3713,7 +3734,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "47903340ead51cc0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3734,7 +3755,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "15ad9075ea5fae48",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3772,7 +3793,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "cac8b0c111cf6424",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3793,7 +3814,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "bc9cadb6990bca66",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3831,7 +3852,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f8368d327a3ff716",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3852,7 +3873,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a4ab3bfef2178010",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3873,7 +3894,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6c5b1b6066048298",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -3911,7 +3932,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "521876b7199b0a43",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4013,7 +4034,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "63f6760aba3ae220",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4034,7 +4055,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "fe7aef896bf8f918",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4070,7 +4091,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "310cf08b4ff7f836",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4108,7 +4129,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c8a6f712835e02a2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4129,7 +4150,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "5b5ee62324ff43af",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4165,7 +4186,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "7663cbb4773b6165",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4186,7 +4207,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "037893d8785304da",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4380,7 +4401,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "5c08706359108f25",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4418,7 +4439,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1ae3d135cea3fed2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4439,7 +4460,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "ad4c6854ec437b9f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4460,7 +4481,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b325cb8ddc92d3d5",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4496,7 +4517,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e213215e3de49699",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4532,7 +4553,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "1869165761bc94aa",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4553,7 +4574,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d08a8f9dd98701e0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4574,7 +4595,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "150989418b8e2850",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4595,7 +4616,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c92b1ae825a73695",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4616,7 +4637,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dc7a269858786fa0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4671,7 +4692,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f7583d1e7c820868",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4692,7 +4713,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "64f1e3a5c9df43d2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4713,7 +4734,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4320d7f395fee009",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4764,7 +4785,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "f0069051d2290106",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4785,7 +4806,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "762a1caf7e835f7f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4806,7 +4827,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a3a448fdf5e0bb96",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4827,7 +4848,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "afd7d758a386c9b2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4848,7 +4869,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "0409f42283795033",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4886,7 +4907,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6add35b715cab9dd",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4924,7 +4945,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "ec39bf89cc1492b8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4960,7 +4981,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "faaf446908b4a95e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -4981,7 +5002,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "401fd7eb8c68b60b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5002,7 +5023,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a6fca6bebccf1d99",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5023,7 +5044,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "850c758b4723df24",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5044,7 +5065,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "85ae12c4fc01dec6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5065,7 +5086,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1b72b82cb5ab0e33",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5115,7 +5136,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "73e2fb81d7b6c95e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5136,7 +5157,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "0a4d3373f43c0603",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5172,7 +5193,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "d5435c0d0dc21661",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5193,7 +5214,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "08cbff946dbc7234",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5229,7 +5250,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "6faff27d64afbb93",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5331,7 +5352,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "94fde2ffc2ed6ed0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5352,7 +5373,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a92071059445bce0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5388,7 +5409,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "4c089f5d2a12b238",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5409,7 +5430,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1600a52627200279",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5447,7 +5468,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "8c35c103a0c8724b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5483,7 +5504,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e3dcfd37ed6bc7ba",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -5504,7 +5525,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3ade7f6e0311e387",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6023,7 +6044,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "383daa23e98a2135",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6061,7 +6082,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "799643f6250bf84e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6082,7 +6103,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "98546cbf01bc7767",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6103,7 +6124,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3f9fff4922fe9afb",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6124,7 +6145,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "2255bdcf819f5c9b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6226,7 +6247,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a81fd3820e9d3563",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6262,7 +6283,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "952e931beeb17225",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6300,7 +6321,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "97cbeec9964ec8eb",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6321,7 +6342,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "e5b23ce933570d2e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6342,7 +6363,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4999a75382dd5e34",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6380,7 +6401,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "1bc1b75ada0f03b7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6416,7 +6437,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "f57fcf7946222ee9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6437,7 +6458,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6606108ab8493c84",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6458,7 +6479,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "2ebc9136b96a881c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6479,7 +6500,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "a663975be9508915",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6517,7 +6538,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "7d8654a3c1492cfc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6538,7 +6559,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dc42219e20d5de33",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6559,7 +6580,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f0cf7cc57f13c775",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6597,7 +6618,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "6733d12e5b43dbb7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6712,7 +6733,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d60c9e913ad05eed",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6748,7 +6769,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "89a2fbd044695c4c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6863,7 +6884,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "72f75c301b63f2e9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6884,7 +6905,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "fa3b7c57fb723fda",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6905,7 +6926,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "99bfea68279b2a19",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6941,7 +6962,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "fe8e04f7c4e3f542",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -6981,7 +7002,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "32fdb74a93f4fc8e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7017,7 +7038,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "18c4072ac80449fa",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7067,7 +7088,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "88e8eba0aedda030",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7103,7 +7124,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "900f87455e4ecc41",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7124,7 +7145,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4e68f431932cee6d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7145,7 +7166,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f4d0a45e9ba91a75",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7166,7 +7187,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "853651878b65401d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7187,7 +7208,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "c159c8bcebe6f7ec",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7208,7 +7229,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "683640c2a26f383d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7716,7 +7737,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "cc2d45ee1db53bd6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7910,7 +7931,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d88f0fb0c3b6f642",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7963,7 +7984,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "3969b5f0308767e7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -7984,7 +8005,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "05694b3b90dce02e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8022,7 +8043,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "02bdc2c31cc9e5fb",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8043,7 +8064,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "dc5e72d9c5eb0536",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8064,7 +8085,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "d80b84be97227f17",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8100,7 +8121,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "2382ce49d26797b5",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8121,7 +8142,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "b16180e3a787e9fc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8142,7 +8163,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "768c24d00e82a52d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8163,7 +8184,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "49c540d1835cef8e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8184,7 +8205,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "770e4590c6bd1af4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8205,7 +8226,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "bd25872181a23bf5",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8255,7 +8276,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "00a2f9da0646c98c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8291,7 +8312,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e1ae1b7e809ba703",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8485,7 +8506,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "f5f18732587440b1",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8523,7 +8544,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "98fb81d55abf7f55",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8561,7 +8582,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "16d2b4f1218e3998",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8582,7 +8603,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "4d91a14add8c2277",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8603,7 +8624,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "60d3bc0f100cf351",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8613,9 +8634,9 @@
   "title": "一銀卡推薦友禮大放送",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710985337",
-  "period_start": "2026-04-01",
-  "period_end": "2026-12-31",
-  "summary": "推薦新戶好友線上申辦，每戶享刷卡金最高500元！",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "推薦新戶好友線上申辦賺刷卡金，成功推薦每戶享200元，再享一般消費加碼最高5,000元！",
   "category": "其他",
   "registration": "not_required",
   "registration_quote": "",
@@ -8623,8 +8644,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "23c197daf32062cf",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "ba6f5d6fee42ce4e",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8660,7 +8681,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "5f05519735ff12ba",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8681,7 +8702,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "20c3bfdc0c412705",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8691,32 +8712,32 @@
   "title": "學費滿額贈",
   "aliases": [],
   "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "一銀卡繳學費刷卡金輕鬆入袋",
   "category": "其他",
   "registration": "required",
-  "registration_quote": "單筆達1萬元以上，完成登錄後回饋刷卡金0.5%",
+  "registration_quote": "完成登錄後回饋刷卡金0.5%",
   "subs": [
    {
     "name": "【活動一】",
     "slots": [
      {
-      "start": "2026-01-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": "2027-12-31T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
       "precision": "day",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "登錄期間\n2026.1.1~2026.12.31",
+       "quote": "登錄期間\n2027.1.1~2027.12.31",
        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750"
       }
      }
     ],
     "rules": [
-     "登錄期間\n2026.1.1~2026.12.31"
+     "登錄期間\n2027.1.1~2027.12.31"
     ],
     "reregister": "once",
     "reregister_quote": "參加本活動之持卡人於活動期間僅需登錄一次",
@@ -8730,21 +8751,21 @@
     "name": "【活動二】",
     "slots": [
      {
-      "start": "2026-01-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": "2027-12-31T23:59:00+08:00",
       "kind": "range",
       "origin": "explicit",
       "precision": "day",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "登錄期間\n2026.1.1~2026.12.31",
+       "quote": "登錄期間\n2027.1.1~2027.12.31",
        "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710364750"
       }
      }
     ],
     "rules": [
-     "登錄期間\n2026.1.1~2026.12.31"
+     "登錄期間\n2027.1.1~2027.12.31"
     ],
     "reregister": "once",
     "reregister_quote": "參加本活動之持卡人於活動期間僅需登錄一次",
@@ -8758,8 +8779,8 @@
   "portal_url": "https://ccard.firstbank.com.tw/cmsweb/act/ca_index",
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
-  "content_hash": "5ec62ef203ae4789",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "7572275dd9078c06",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -8874,7 +8895,7 @@
   "portal_hint": "第一銀行信用卡活動登錄頁（活動頁「一銀官網活動登錄」連結的目的地）",
   "review": [],
   "content_hash": "17f76ae2fbabb311",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  }
 ]

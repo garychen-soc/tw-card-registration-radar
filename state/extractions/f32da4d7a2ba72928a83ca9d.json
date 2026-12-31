@@ -1,0 +1,76 @@
+{
+ "key": "f32da4d7a2ba72928a83ca9d",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:28:51+00:00",
+ "title": "上海商銀簡單卡，數位AI加碼5%回饋！",
+ "duration_ms": 4578,
+ "cost_usd": 0.0615636,
+ "usage": {
+  "input": 2,
+  "output": 518,
+  "cache_creation": 13912,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "於活動期間內以上海商銀簡單卡刷指定之【指定AI工具】或【指定數位生活】完成活動登錄可享【5%現金加碼回饋】"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "於當月月底(含)前至本行官網完成登錄（2027年6月最後登錄時間為2027/6/29下午5時止）",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": true
+     },
+     {
+      "quote": "2027年6月最後登錄時間為2027/6/29下午5時止",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": {
+       "year": 2027,
+       "month": 6,
+       "day": 29,
+       "hour": 17,
+       "minute": 0
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "活動期間僅需登錄一次"
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "始可參加當月及後續月份回饋活動"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

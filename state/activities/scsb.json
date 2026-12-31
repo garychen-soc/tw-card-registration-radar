@@ -50,7 +50,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "82b86514044e61ff",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -71,7 +71,58 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "483cd3e00b764c1e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "scsb-0df9fffde9",
+  "bank_id": "scsb",
+  "bank_name": "上海商銀",
+  "title": "上海商銀簡單卡，數位AI加碼5%回饋！",
+  "aliases": [],
+  "url": "https://www.scsb.com.tw/content/card/hotPage/6226",
+  "period_start": "2026-12-31",
+  "period_end": "2027-07-01",
+  "summary": "於活動期間內以上海商銀簡單卡刷指定之【指定AI工...",
+  "category": "卡片優惠",
+  "registration": "required",
+  "registration_quote": "於活動期間內以上海商銀簡單卡刷指定之【指定AI工具】或【指定數位生活】完成活動登錄可享【5%現金加碼回饋】",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": null,
+      "end": "2027-06-29T17:00:00+08:00",
+      "kind": "deadline",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2027年6月最後登錄時間為2027/6/29下午5時止",
+       "url": "https://www.scsb.com.tw/content/card/hotPage/6226"
+      }
+     }
+    ],
+    "rules": [
+     "於當月月底(含)前至本行官網完成登錄（2027年6月最後登錄時間為2027/6/29下午5時止）",
+     "2027年6月最後登錄時間為2027/6/29下午5時止"
+    ],
+    "reregister": "once",
+    "reregister_quote": "活動期間僅需登錄一次",
+    "order": "retroactive_ok",
+    "order_quote": "始可參加當月及後續月份回饋活動",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
+  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
+  "review": [],
+  "content_hash": "b26a92417a4b83ce",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -119,45 +170,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "a31d399ccb2d4205",
-  "observed_at": "2026-12-30T09:18:29+08:00",
-  "stale": false
- },
- {
-  "id": "scsb-2084a694b9",
-  "bank_id": "scsb",
-  "bank_name": "上海商銀",
-  "title": "世界商務卡尊享海外醫療保險及全球數據漫遊禮遇",
-  "aliases": [],
-  "url": "https://www.scsb.com.tw/content/card/news_221213.html",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "",
-  "category": "卡片優惠",
-  "registration": "required",
-  "registration_quote": "並於行程開始前至以下指定網址完成海外旅遊保險登記流程，即可享有以下保障",
-  "subs": [
-   {
-    "name": "【海外醫療保險】",
-    "slots": [],
-    "rules": [
-     "並於行程開始前至以下指定網址完成海外旅遊保險登記流程"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ]
-   }
-  ],
-  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
-  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
-  "review": [],
-  "content_hash": "9415b0a7e029e203",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -178,7 +191,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "ac2a41f5f66e5403",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -199,7 +212,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "89a1eaa976aaf900",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -220,7 +233,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "ba727baf3d2e2c2b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -241,7 +254,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "6bcdae4768d9ef35",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -262,7 +275,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "384c9a384ca98a6f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -283,7 +296,57 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "dc789e6837fb8640",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "scsb-84e8ca5b41",
+  "bank_id": "scsb",
+  "bank_name": "上海商銀",
+  "title": "Visa海外消費大挑戰．月月挑戰月月送！",
+  "aliases": [],
+  "url": "https://www.scsb.com.tw/content/card/hotPage/6241",
+  "period_start": "2026-12-31",
+  "period_end": "2027-03-01",
+  "summary": "月月挑戰月月送，雙重好禮等你拿！ Visa海外...",
+  "category": "卡片優惠",
+  "registration": "required",
+  "registration_quote": "前往「Visa Select 優選回饋平台」完成註冊及活動報名，即可開始以下挑戰",
+  "subs": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": null,
+      "end": "2027-02-28T23:59:00+08:00",
+      "kind": "deadline",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於即日起至2027/2/28持上海商銀 Visa 簡單卡，前往「Visa Select 優選回饋平台」完成註冊及活動報名",
+       "url": "https://www.scsb.com.tw/content/card/hotPage/6241"
+      }
+     }
+    ],
+    "rules": [
+     "於即日起至2027/2/28持上海商銀 Visa 簡單卡，前往「Visa Select 優選回饋平台」完成註冊及活動報名"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   }
+  ],
+  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
+  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
+  "review": [],
+  "content_hash": "7dfa46feb20a9ca4",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -349,28 +412,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "f9b4a247603f0f6c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
-  "stale": false
- },
- {
-  "id": "scsb-c14e52cae6",
-  "bank_id": "scsb",
-  "bank_name": "上海商銀",
-  "title": "刷上海商銀 Visa卡，輕鬆走進精彩的K-文化之旅！",
-  "aliases": [],
-  "url": "https://www.scsb.com.tw/content/card/hotPage/4291",
-  "period_start": "2026-03-27",
-  "period_end": "2026-12-31",
-  "summary": "抵達首爾，韓流日常立刻展開！ 在漢江遊輪感受城...",
-  "category": "卡片優惠",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
-  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
-  "review": [],
-  "content_hash": "68a3775f1c16462e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -393,7 +435,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "b4ff6ce3e42ab704",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -403,8 +445,8 @@
   "title": "上海商銀世界商務卡刷保費享當期保費之1.2%現金回饋",
   "aliases": [],
   "url": "https://www.scsb.com.tw/content/card/news_Premium112.html",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
   "summary": "",
   "category": "卡片優惠",
   "registration": "not_required",
@@ -413,8 +455,8 @@
   "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
-  "content_hash": "5d42d59d005f2757",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "231fdd69e6bed86c",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -435,7 +477,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "a8caa4e731b27d22",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -456,7 +498,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "40a839a562352daf",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -477,7 +519,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "da62e90733fa6d1f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -543,7 +585,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "78904cb0d10d3706",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -564,7 +606,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "42914c20f786da38",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -585,28 +627,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "f0df0f82688b93b9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
-  "stale": false
- },
- {
-  "id": "scsb-e92042d71d",
-  "bank_id": "scsb",
-  "bank_name": "上海商銀",
-  "title": "刷上海卡搭高鐵，世界卡尊享免費升等最高2張，全卡友享優惠價加購升等",
-  "aliases": [],
-  "url": "https://www.scsb.com.tw/content/card/news_081126sh3.html",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "",
-  "category": "卡片優惠",
-  "registration": "not_required",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://ebank.scsb.com.tw/ternal/ofwbcv05/page#/ofwb/cv/05/01",
-  "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
-  "review": [],
-  "content_hash": "ebba8e5bd118449a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -627,7 +648,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "25c97814734e50d2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -663,7 +684,7 @@
   "portal_hint": "上海商銀網路銀行「信用卡活動登錄」頁（免登入網銀）",
   "review": [],
   "content_hash": "78760884e6f4784d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  }
 ]

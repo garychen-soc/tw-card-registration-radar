@@ -46,7 +46,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "ec170b140ccc8e7e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -67,7 +67,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "921d9df8a4a39548",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -87,19 +87,19 @@
   "portal_url": "https://netbank.hncb.com.tw/netbank/servlet/TrxDispatcher?trx=com.lb.wibc.trx.CardPromoteOverall_RWD&state=prompt",
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
-  "content_hash": "ceaad5f858805de4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "e9fdee6efc898ab2",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
   "id": "hncb-205fd3697b",
   "bank_id": "hncb",
   "bank_name": "華南銀行",
-  "title": "【指定週四】Visa熊Q卡夢時代指定店櫃單筆滿1,000元回饋100元",
+  "title": "【指定週四】夢時代指定店櫃單筆滿1,000元回饋100元",
   "aliases": [],
   "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/DREAMDISCOUNT",
-  "period_start": "2026-10-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "",
   "category": "",
   "registration": "not_required",
@@ -108,8 +108,8 @@
   "portal_url": "https://netbank.hncb.com.tw/netbank/servlet/TrxDispatcher?trx=com.lb.wibc.trx.CardPromoteOverall_RWD&state=prompt",
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
-  "content_hash": "f6e60ff5765b2470",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "f0453990b08e9a00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -130,7 +130,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "3af4d034420c7af6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -144,31 +144,14 @@
   "period_end": null,
   "summary": "",
   "category": "",
-  "registration": "required",
-  "registration_quote": "本活動採登錄制，需以正卡持卡人身分登錄",
-  "subs": [
-   {
-    "name": "【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋",
-    "slots": [],
-    "rules": [
-     "本活動需於活動期間每月至華南銀行網站登錄活動，每月限量5,500名，額滿為止。"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "每戶每月須完成登錄以取得當月活動參加資格",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 5500,
-    "quota_quote": "每月登錄限量名額為5,500名",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ]
-   }
-  ],
+  "registration": "not_required",
+  "registration_quote": "若未設定，將依本行預設排序計算",
+  "subs": [],
   "portal_url": "https://netbank.hncb.com.tw/netbank/servlet/TrxDispatcher?trx=com.lb.wibc.trx.CardPromoteOverall_RWD&state=prompt",
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
-  "content_hash": "76b6437ea956cd74",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "4e89ced1d252d84f",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -189,7 +172,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "5a4bae4c4c01079e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -270,19 +253,19 @@
   "portal_url": "https://netbank.hncb.com.tw/netbank/servlet/TrxDispatcher?trx=com.lb.wibc.trx.CardPromoteOverall_RWD&state=prompt",
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
-  "content_hash": "0ee498f60254a3ae",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "71b1eead4b46820b",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
   "id": "hncb-6089b53eeb",
   "bank_id": "hncb",
   "bank_name": "華南銀行",
-  "title": "【週一~週四】Visa熊Q卡夢時代指定用餐店櫃5%刷卡金回饋",
+  "title": "【週一~週四】夢時代指定用餐店櫃5%刷卡金回饋",
   "aliases": [],
   "url": "https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t5/dreamfood",
-  "period_start": "2026-10-01",
-  "period_end": "2026-12-31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
   "summary": "",
   "category": "",
   "registration": "required",
@@ -292,24 +275,22 @@
     "name": "",
     "slots": [],
     "rules": [
-     "本活動需於活動期間每月至華南銀行網站登錄活動"
+     "每戶每月須完成登錄以取得當月活動參加資格"
     ],
     "reregister": "each_period",
-    "reregister_quote": "正卡持卡人須每月於華南銀行網站>信用卡>活動登錄入口>選擇本活動，並完成活動登錄",
+    "reregister_quote": "正卡持卡人須每月於華南銀行網站>信用卡>活動登錄入口>選擇本活動",
     "order": "unknown",
     "order_quote": "",
-    "quota": 5500,
-    "quota_quote": "每月登錄限量名額為5,500名",
-    "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：本活動需於活動期間每月至華南銀行網站登錄活動"
-    ]
+    "quota": 1000,
+    "quota_quote": "每月限量1,000名，額滿為止",
+    "review": []
    }
   ],
   "portal_url": "https://netbank.hncb.com.tw/netbank/servlet/TrxDispatcher?trx=com.lb.wibc.trx.CardPromoteOverall_RWD&state=prompt",
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
-  "content_hash": "b2fc45f30b8a5a5e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "ee653791c13f5c37",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -345,7 +326,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "d1694bdcecdac024",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -366,7 +347,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "7d6b7246456ecda7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -387,7 +368,7 @@
   "portal_hint": "華南銀行網路銀行「信用卡活動登錄」",
   "review": [],
   "content_hash": "7d6d4d63b1a6732d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,39 @@
+{
+ "key": "ce809459d5f9471a6dae753b",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:27:39+00:00",
+ "title": "山田電機 (YAMADA)",
+ "duration_ms": 5211,
+ "cost_usd": 0.059371600000000004,
+ "usage": {
+  "input": 2,
+  "output": 500,
+  "cache_creation": 13409,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "持卡人須於購物當日結帳前出示玉山專屬優惠券畫面"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

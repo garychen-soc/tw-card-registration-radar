@@ -1,0 +1,39 @@
+{
+ "key": "74b7e126f94a16210f35bf0a",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:28:42+00:00",
+ "title": "保費刷指定卡滿額贈300元即享券",
+ "duration_ms": 3107,
+ "cost_usd": 0.0518076,
+ "usage": {
+  "input": 2,
+  "output": 156,
+  "cache_creation": 12378,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "需登錄"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

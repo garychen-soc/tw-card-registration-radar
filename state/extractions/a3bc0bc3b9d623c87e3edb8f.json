@@ -1,0 +1,61 @@
+{
+ "key": "a3bc0bc3b9d623c87e3edb8f",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:28:56+00:00",
+ "title": "Visa海外消費大挑戰．月月挑戰月月送！",
+ "duration_ms": 4375,
+ "cost_usd": 0.054589599999999995,
+ "usage": {
+  "input": 2,
+  "output": 361,
+  "cache_creation": 12561,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "前往「Visa Select 優選回饋平台」完成註冊及活動報名，即可開始以下挑戰"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rules": [
+     {
+      "quote": "於即日起至2027/2/28持上海商銀 Visa 簡單卡，前往「Visa Select 優選回饋平台」完成註冊及活動報名",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": {
+       "year": 2027,
+       "month": 2,
+       "day": 28,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

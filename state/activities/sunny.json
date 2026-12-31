@@ -1,5 +1,28 @@
 [
  {
+  "id": "sunny-02e04df570",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "陽信卡友壽星 專屬生日獻禮",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/activityevent/116hbd/web.html",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間:116/1/1-116/12/31",
+  "category": "",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "c897a7c1e66d7a5f",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
   "id": "sunny-04fee2b652",
   "bank_id": "sunny",
   "bank_name": "陽信銀行",
@@ -19,7 +42,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "16d30a878dc982a7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -42,7 +65,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "29fc806278731051",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -120,7 +143,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "3be5d81ba922550a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -143,7 +166,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "ed0648f6447899b6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -153,9 +176,9 @@
   "title": "宜蘭悅川訂房刷陽信卡 樂享訂房及餐飲優惠",
   "aliases": [],
   "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1371",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "活動日期:115/1/1~115/12/31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動日期:116/1/1~116/12/31",
   "category": "特店優惠",
   "registration": "not_required",
   "registration_quote": "",
@@ -163,8 +186,8 @@
   "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
-  "content_hash": "a4ba5e80694a1bac",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "f34e88676c182901",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -174,9 +197,9 @@
   "title": "五福旅遊刷陽信卡 香港/澳門自由行享優惠",
   "aliases": [],
   "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/2161",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "活動日期:115/7/1~115/12/31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "活動日期:116/1/1~116/6/30",
   "category": "特店優惠",
   "registration": "not_required",
   "registration_quote": "",
@@ -184,8 +207,8 @@
   "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
-  "content_hash": "4c83e4ab3559d9fc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "5e3196de331af3e2",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -195,9 +218,9 @@
   "title": "kkday專屬優惠碼",
   "aliases": [],
   "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1986",
-  "period_start": "2026-10-01",
-  "period_end": "2026-12-31",
-  "summary": "活動日期:115/10/1~115/12/31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "活動日期:116/1/1~116/3/31",
   "category": "特店優惠",
   "registration": "not_required",
   "registration_quote": "",
@@ -205,8 +228,8 @@
   "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
-  "content_hash": "346a215ad363ce84",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "b3eb600a4c2aad42",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -227,7 +250,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "92ba93d9d1299962",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -250,7 +273,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "d35fb9c1c1d97ecd",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -356,7 +379,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "448010c4476d92cc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -379,7 +402,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "f911530ecc154f5e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -402,7 +425,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "419e2487f2328dcc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -423,7 +446,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "eff1387f6dd2b7b7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -557,7 +580,30 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "7f3b9f5f9c97661f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "sunny-564cc12516",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "陽信JCB彭大家族聯名晶緻卡 日韓泰3%無上限",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/activityevent/2027pdfamily/web.html",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間:116/1/1-116/12/31",
+  "category": "",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "4dc157edd9764fca",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -580,7 +626,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "a81ffe8e567fa0dd",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -603,7 +649,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "7b45e02dc9b5c627",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -626,7 +672,30 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "e4d10c09fa6a263d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "sunny-6301f41a96",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "刷陽信卡 單筆消費分期",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/activityevent/2027installment/web.html",
+  "period_start": null,
+  "period_end": "2027-12-31",
+  "summary": "活動期間:即日起-116/12/31",
+  "category": "",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "5e02dab0a905af42",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -649,7 +718,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "95fadcac823f71b0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -670,7 +739,30 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "65a1af34d1ccc7f1",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "sunny-76c7ce83bd",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "陽信JCB晶緻卡 行動支付最高5% 日韓泰3%無上限",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/activityevent/116JCB/web.html",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "活動期間:116/1/1-116/6/30",
+  "category": "",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "1fd0eac617fa2834",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -693,7 +785,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "531692003d5f6eb9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -714,7 +806,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "595bcbc5ae1cfc36",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -735,7 +827,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "52550f380400969e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -758,7 +850,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "a63eae43a9929674",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -772,31 +864,14 @@
   "period_end": "2026-12-31",
   "summary": "活動期間:115/7/1-115/12/31",
   "category": "",
-  "registration": "unknown",
-  "registration_quote": "",
-  "subs": [
-   {
-    "name": "MasterCard獨家海外旅遊保險",
-    "slots": [],
-    "rules": [
-     "並於行程開始前至指定網址完成旅遊保險登記流程"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ]
-   }
-  ],
+  "registration": "not_required",
+  "registration_quote": "核卡後60天內一般消費累積達新臺幣10萬元(含)以上，即贈現金紅利點數2,000點",
+  "subs": [],
   "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
-  "content_hash": "e528d6c2e9934920",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "4f4fe4be78d7feb3",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -819,7 +894,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "49177b0f04cdbc72",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -842,7 +917,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "672beb1d262e8879",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -852,6 +927,29 @@
   "title": "開箱囉!網購刷陽信卡 天天都是購物節!",
   "aliases": [],
   "url": "https://www.sunnybank.com.tw/activityevent/11601_eshop/web.html",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "活動期間:116/1/1-116/6/30",
+  "category": "",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "d76801d30cbc8370",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "sunny-a6a2f741db",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "繳稅費選陽信 輕鬆無負擔",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/activityevent/2027tax/web.html",
   "period_start": "2027-01-01",
   "period_end": "2027-12-31",
   "summary": "活動期間:116/1/1-116/12/31",
@@ -864,8 +962,8 @@
   "review": [
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
-  "content_hash": "d76801d30cbc8370",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "e6db090a2f160652",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -886,7 +984,30 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "d9bdbd5b13ebc2a0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "sunny-aa4eb290c2",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "學費分期輕鬆繳",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/activityevent/2027tuition/web.html",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間:116/1/1-116/12/31",
+  "category": "",
+  "registration": "unknown",
+  "registration_quote": "",
+  "subs": [],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [
+   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
+  ],
+  "content_hash": "4dd05cf4a6d294e6",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -909,7 +1030,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "fa7f75a6e248e1b3",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -932,7 +1053,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "9d385fa415cce3b3",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -955,30 +1076,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "28f7a62f10b08f47",
-  "observed_at": "2026-12-30T09:18:29+08:00",
-  "stale": false
- },
- {
-  "id": "sunny-b17a0af467",
-  "bank_id": "sunny",
-  "bank_name": "陽信銀行",
-  "title": "115年尊寵生日獻禮",
-  "aliases": [],
-  "url": "https://www.sunnybank.com.tw/activityevent/115hbd/web.html",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間:115/1/1-115/12/31",
-  "category": "",
-  "registration": "unknown",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
-  "portal_hint": "陽信銀行網路銀行「活動登錄」",
-  "review": [
-   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
-  ],
-  "content_hash": "10532aa1af948b73",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1112,7 +1210,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "986e015104621893",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1122,9 +1220,9 @@
   "title": "喜鴻假期刷陽信卡 樂享優惠",
   "aliases": [],
   "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/1588",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "summary": "活動日期:115/7/1~115/12/31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "summary": "活動日期:116/1/1~116/6/30",
   "category": "特店優惠",
   "registration": "not_required",
   "registration_quote": "",
@@ -1132,8 +1230,8 @@
   "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
-  "content_hash": "81705d8ae7079be1",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "c7d224e4213ddd94",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1156,7 +1254,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "13f7dfefdf5683f8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1179,7 +1277,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "73f0291ee26bb365",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1202,7 +1300,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "b01184b1bcf13600",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1225,7 +1323,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "298432c88265507f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1248,7 +1346,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "8ecd366d9d342bbd",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1271,7 +1369,85 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "942e3ede251a4bcc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "sunny-c06896c6bb",
+  "bank_id": "sunny",
+  "bank_name": "陽信銀行",
+  "title": "12月東森購物網刷陽信卡，最高回饋1,600元",
+  "aliases": [],
+  "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/2217",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "summary": "活動日期：115/12/1-12/31",
+  "category": "熱門網購",
+  "registration": "required",
+  "registration_quote": "消費滿額並完成登錄，可獲得刷卡金回饋",
+  "subs": [
+   {
+    "name": "【活動一】12/1-12/14 雙12檔期活動",
+    "slots": [
+     {
+      "start": "2026-12-15T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄時間2026/12/15 15:00開放登錄至2026/12/31 23:59止",
+       "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/2217"
+      }
+     }
+    ],
+    "rules": [
+     "登錄時間2026/12/15 15:00開放登錄至2026/12/31 23:59止"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "登錄時間2026/12/15 15:00開放登錄至2026/12/31 23:59止",
+    "quota": 50,
+    "quota_quote": "限量登錄50名",
+    "review": []
+   },
+   {
+    "name": "【活動二】12/5、12/12、12/19、12/26 週六卡友日",
+    "slots": [
+     {
+      "start": "2026-12-26T15:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄時間2026/12/26 15:00開放登錄至2026/12/31 23:59止",
+       "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/2217"
+      }
+     }
+    ],
+    "rules": [
+     "登錄時間2026/12/26 15:00開放登錄至2026/12/31 23:59止"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "retroactive_ok",
+    "order_quote": "登錄時間2026/12/26 15:00開放登錄至2026/12/31 23:59止",
+    "quota": 50,
+    "quota_quote": "限量登錄50名",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
+  "portal_hint": "陽信銀行網路銀行「活動登錄」",
+  "review": [],
+  "content_hash": "e8e7d598c35bfc0a",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1294,7 +1470,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "4804f0a22243258b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1400,7 +1576,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "4ab9928cbb384d23",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1410,18 +1586,18 @@
   "title": "可樂旅遊刷陽信卡 樂享卡友優惠",
   "aliases": [],
   "url": "https://www.sunnybank.com.tw/net/Prg/ActNewsView/2113",
-  "period_start": "2026-04-20",
-  "period_end": "2026-12-31",
-  "summary": "活動日期:115/4/20~115/12/31",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動日期:116/1/1~116/12/31",
   "category": "特店優惠",
   "registration": "not_required",
-  "registration_quote": "訂單輸入指定優惠代碼「SUNNY2026」並刷陽信卡全額付款，享專屬9折優惠",
+  "registration_quote": "訂單輸入指定優惠代碼「SUNNY2027」並刷陽信卡全額付款，享專屬9折優惠",
   "subs": [],
   "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
-  "content_hash": "59f74d44d58595ab",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "125d116160a66851",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1442,7 +1618,7 @@
   "portal_hint": "陽信銀行網路銀行「活動登錄」",
   "review": [],
   "content_hash": "928b9ad7e49c9d24",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1465,7 +1641,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "731650290c89449e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1488,7 +1664,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "2bd645d3bd6180ee",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1511,7 +1687,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "6f316e364b99ee64",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1534,30 +1710,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "4445557bc9e302a4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
-  "stale": false
- },
- {
-  "id": "sunny-f617a8b952",
-  "bank_id": "sunny",
-  "bank_name": "陽信銀行",
-  "title": "115年JCB彭大家族聯名晶緻卡 吃喝玩樂盡享回饋",
-  "aliases": [],
-  "url": "https://www.sunnybank.com.tw/activityevent/2026pdfamily/web.html",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間:115/1/1-115/12/31",
-  "category": "",
-  "registration": "unknown",
-  "registration_quote": "",
-  "subs": [],
-  "portal_url": "https://www.sunnybank.com.tw/portal/pt/pt01002/PT01002Index.xhtml",
-  "portal_hint": "陽信銀行網路銀行「活動登錄」",
-  "review": [
-   "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
-  ],
-  "content_hash": "04e01936ca74411d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1580,7 +1733,7 @@
    "官方頁面沒有可讀的條款文字（可能是圖片或已下架），請直接查看活動頁"
   ],
   "content_hash": "e63c548c88c2e6ad",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  }
 ]

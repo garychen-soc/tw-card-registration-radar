@@ -17,7 +17,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "73a31ba0f4d303db",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -79,7 +79,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "f6daac3c66ec792f",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -94,7 +94,7 @@
   "summary": "旅行社、航空、旅遊平台、飯店、海外消費等享好康優惠，刷永豐越玩越輕鬆!",
   "category": "",
   "registration": "required",
-  "registration_quote": "二、活動對象:永豐信用卡持卡人且完成登錄者",
+  "registration_quote": "永豐信用卡持卡人且完成登錄者",
   "subs": [
    {
     "name": "環遊全球任你行，為今年畫下精彩句點",
@@ -117,7 +117,7 @@
      "10/15、11/15、12/15的15:00開放登錄"
     ],
     "reregister": "once",
-    "reregister_quote": "活動期間內任一月份完成登錄，且有單月達消費門檻者，即享活動資格，無須重複登錄",
+    "reregister_quote": "無須重複登錄",
     "order": "retroactive_ok",
     "order_quote": "活動期間內任一月份完成登錄，且有單月達消費門檻者，即享活動資格",
     "quota": 3000,
@@ -183,10 +183,11 @@
      }
     ],
     "rules": [
-     "10/15、11/15、12/15的15:00開放登錄至當月月底"
+     "10/15、11/15、12/15的15:00開放登錄至當月月底",
+     "將於2026/11/23(一) 15:00起新增登錄名額100名"
     ],
-    "reregister": "unknown",
-    "reregister_quote": "",
+    "reregister": "each_period",
+    "reregister_quote": "限當月壽星於生日當月登錄，非當月登錄無效",
     "order": "unknown",
     "order_quote": "",
     "quota": 1000,
@@ -197,8 +198,8 @@
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "24ecbe5802c6eb11",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "97ef60dd9b821868",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -219,7 +220,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "94533fc6e5f340ef",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -255,7 +256,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "8cc308e9dafe0869",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -270,11 +271,111 @@
   "summary": "生活繳費輕鬆一點，學費、指定稅費、公共事業費刷永豐享回饋",
   "category": "",
   "registration": "required",
-  "registration_quote": "活動需登錄",
+  "registration_quote": "※活動需登錄，自登錄當月起享活動資格，不得溯及既往，限量20,000名。",
   "subs": [
    {
+    "name": "首繳享回饋",
+    "slots": [
+     {
+      "start": "2027-01-20T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "活動需登錄，統一於2027/1/20開放登錄",
+       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html"
+      }
+     }
+    ],
+    "rules": [
+     "活動需登錄，統一於2027/1/20開放登錄"
+    ],
+    "reregister": "once",
+    "reregister_quote": "登錄一次即可",
+    "order": "register_before_spend",
+    "order_quote": "自登錄當月起享活動資格，不得溯及既往",
+    "quota": 20000,
+    "quota_quote": "限量20,000名",
+    "review": []
+   },
+   {
+    "name": "學、稅費",
+    "slots": [
+     {
+      "start": "2027-01-20T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "統一於2027/1/20開放登錄",
+       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html"
+      }
+     }
+    ],
+    "rules": [
+     "統一於2027/1/20開放登錄",
+     "需於繳納稅費當月底前完成登錄"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "自登錄當月起享活動資格，不得溯及既往",
+    "quota": 20000,
+    "quota_quote": "分別限量登錄20,000名",
+    "review": []
+   },
+   {
+    "name": "繳費雙搭配",
+    "slots": [
+     {
+      "start": "2027-01-20T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "統一於2027/1/20開放登錄",
+       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html"
+      }
+     }
+    ],
+    "rules": [
+     "統一於2027/1/20開放登錄",
+     "需於繳納當月底前完成登錄"
+    ],
+    "reregister": "once",
+    "reregister_quote": "登錄一次即可",
+    "order": "register_before_spend",
+    "order_quote": "登錄當月起之繳納費用方可納入計算並享回饋資格，逾期未登錄者視同放棄",
+    "quota": 20000,
+    "quota_quote": "限量20,000名",
+    "review": []
+   },
+   {
     "name": "學費代繳享三重優惠，回饋最高500元刷卡金",
-    "slots": [],
+    "slots": [
+     {
+      "start": "2027-07-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "enumerated",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "下半年分別於7/1及8/1各開放1萬名",
+       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html"
+      }
+     }
+    ],
     "rules": [
      "下半年分別於7/1及8/1各開放1萬名"
     ],
@@ -287,7 +388,7 @@
     "review": []
    },
    {
-    "name": "【活動二｜單筆滿額享分6期0利率】",
+    "name": "指定稅費代繳免手續費，單筆滿額享分期0利率，好朋友再享刷卡金!",
     "slots": [
      {
       "start": "2026-07-01T00:00:00+08:00",
@@ -306,39 +407,7 @@
     "rules": [
      "活動暨登錄期間 :2026/7/1-12/31",
      "下半年分別於7/1及11/1各開放1萬名",
-     "活動二及活動三皆為限量登錄，統一於1/1 00:00開放登錄"
-    ],
-    "reregister": "once",
-    "reregister_quote": "上半年已登錄者毋須重新登錄",
-    "order": "register_before_spend",
-    "order_quote": "須於登錄當月起繳納指定稅款",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "登錄時點 2026/01/01 遠早於活動開始日"
-    ]
-   },
-   {
-    "name": "【活動三｜好朋友限定!繳納指定稅款享回饋金】",
-    "slots": [
-     {
-      "start": "2026-07-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "活動暨登錄期間 :2026/7/1-12/31",
-       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/650410355.html"
-      }
-     }
-    ],
-    "rules": [
-     "活動暨登錄期間 :2026/7/1-12/31",
-     "下半年分別於7月及11月各開放1萬名",
-     "活動二及活動三皆為限量登錄，統一於1/1 00:00開放登錄"
+     "統一於1/1 00:00開放登錄"
     ],
     "reregister": "once",
     "reregister_quote": "上半年已登錄者毋須重新登錄",
@@ -354,23 +423,7 @@
     "name": "【2026數位通路專屬優惠】大咖DACARD APP繳稅滿額抽萬元禮券！",
     "slots": [],
     "rules": [
-     "參加者須於活動期間內完成指定任務並於活動網頁完成登錄始具領獎資格"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：參加者須於活動期間內完成指定任務並於活動網頁完成登錄始具領獎資格"
-    ]
-   },
-   {
-    "name": "第一~二重【首扣優惠】雙重回饋，最高回饋300元刷卡金！",
-    "slots": [],
-    "rules": [
-     "本活動須於繳納當月完成登錄，次月登錄無效"
+     "參加者須於活動期間內完成指定任務並於活動網頁完成登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -383,25 +436,26 @@
     ]
    },
    {
-    "name": "第三重【夏日大作戰】達成任務，加碼最高回饋2%刷卡金！",
+    "name": "代扣繳公共事業費，享三重優惠",
     "slots": [],
     "rules": [
-     "限量5,000名，8/1 00:00開放登錄"
+     "本活動須於繳納當月完成登錄，次月登錄無效",
+     "8/1 00:00開放登錄"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 5000,
-    "quota_quote": "限量5,000名",
+    "quota": null,
+    "quota_quote": "",
     "review": []
    }
   ],
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "9011ca2fb573a44e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "677737010f11e106",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -422,7 +476,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "f1cd810a2ed21af4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -443,7 +497,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "bd3136e901dd17b5",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -481,7 +535,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "65e7db98ac51b9e3",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -529,7 +583,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "e43b9db739412494",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -565,7 +619,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "d300ea763d49ee1b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -602,7 +656,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "92799da7f48eeea0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -623,7 +677,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "99f786d07e2c252a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -638,13 +692,13 @@
   "summary": "新戶刷卡滿額享好禮4選1",
   "category": "",
   "registration": "not_required",
-  "registration_quote": "新戶申辦永豐指定信用卡於核卡後30天內，完成以下任一消費條件，即可獲得新戶首刷",
+  "registration_quote": "新戶申辦永豐指定信用卡於核卡後30天內，完成以下任一消費條件，即可獲得",
   "subs": [],
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "e6b29cb8c8705aea",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "f27b124c989686b7",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -707,7 +761,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "4f7d478b2a6bebb1",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -728,7 +782,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "7bc299c11aacddb6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -743,8 +797,20 @@
   "summary": "壽/產險保費安心代繳，刷永豐卡享回饋！",
   "category": "",
   "registration": "required",
-  "registration_quote": "單筆首期保費達60萬，登錄即享最高2%刷卡金回饋",
+  "registration_quote": "須由永豐信用卡正卡持卡人於活動期間透過永豐銀行網站進行線上登錄",
   "subs": [
+   {
+    "name": "代繳保費回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": []
+   },
    {
     "name": "新台幣分期繳保單滿額享回饋",
     "slots": [
@@ -813,13 +879,13 @@
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "四、活動登錄:2027/1/20 15:00起至活動結束止",
+       "quote": "2027/1/20 15:00起至活動結束止",
        "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/931137313.html"
       }
      }
     ],
     "rules": [
-     "四、活動登錄:2027/1/20 15:00起至活動結束止"
+     "2027/1/20 15:00起至活動結束止"
     ],
     "reregister": "unknown",
     "reregister_quote": "",
@@ -833,8 +899,8 @@
   "portal_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/list.html",
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
-  "content_hash": "bfcd0313db8023e9",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "fa5350db78d0d3e8",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -925,7 +991,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "b2349cfa1356c778",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1027,7 +1093,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "cf2c4a7cd949780c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1105,7 +1171,7 @@
   "portal_hint": "查無統一登錄頁；請由刷卡享優惠總覽進入各活動頁，依頁內指定方式登錄",
   "review": [],
   "content_hash": "4cdaad15881f3dad",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1141,7 +1207,7 @@
    "需登錄但官方未寫登錄時點"
   ],
   "content_hash": "9703e944c9ac7817",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,394 @@
+{
+ "key": "20ebe59fa8625c32c0c603c2",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:29:23+00:00",
+ "title": "費用代繳輕鬆享回饋",
+ "duration_ms": 23174,
+ "cost_usd": 0.18243359999999997,
+ "usage": {
+  "input": 2,
+  "output": 4111,
+  "cache_creation": 35147,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "※活動需登錄，自登錄當月起享活動資格，不得溯及既往，限量20,000名。"
+  },
+  "subs": [
+   {
+    "name": "首繳享回饋",
+    "rules": [
+     {
+      "quote": "活動需登錄，統一於2027/1/20開放登錄",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 1,
+       "day": 20,
+       "hour": null,
+       "minute": null
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "登錄一次即可"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "自登錄當月起享活動資格，不得溯及既往"
+    },
+    "quota": {
+     "seats": 20000,
+     "quote": "限量20,000名"
+    }
+   },
+   {
+    "name": "學、稅費",
+    "rules": [
+     {
+      "quote": "統一於2027/1/20開放登錄",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 1,
+       "day": 20,
+       "hour": null,
+       "minute": null
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "需於繳納稅費當月底前完成登錄",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": true
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "自登錄當月起享活動資格，不得溯及既往"
+    },
+    "quota": {
+     "seats": 20000,
+     "quote": "分別限量登錄20,000名"
+    }
+   },
+   {
+    "name": "繳費雙搭配",
+    "rules": [
+     {
+      "quote": "統一於2027/1/20開放登錄",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 1,
+       "day": 20,
+       "hour": null,
+       "minute": null
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "需於繳納當月底前完成登錄",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": true
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "登錄一次即可"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "登錄當月起之繳納費用方可納入計算並享回饋資格，逾期未登錄者視同放棄"
+    },
+    "quota": {
+     "seats": 20000,
+     "quote": "限量20,000名"
+    }
+   },
+   {
+    "name": "學費代繳享三重優惠，回饋最高500元刷卡金",
+    "rules": [
+     {
+      "quote": "下半年分別於7/1及8/1各開放1萬名",
+      "kind": "enumerated",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [
+       {
+        "year": null,
+        "month": 7,
+        "day": 1,
+        "hour": null,
+        "minute": null
+       },
+       {
+        "year": null,
+        "month": 8,
+        "day": 1,
+        "hour": null,
+        "minute": null
+       }
+      ],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "上半年已登錄者毋須重新登錄"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "登錄當月起之繳納費用方可納入計算"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "指定稅費代繳免手續費，單筆滿額享分期0利率，好朋友再享刷卡金!",
+    "rules": [
+     {
+      "quote": "活動暨登錄期間 :2026/7/1-12/31",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 7,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "下半年分別於7/1及11/1各開放1萬名",
+      "kind": "enumerated",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [
+       {
+        "year": null,
+        "month": 7,
+        "day": 1,
+        "hour": null,
+        "minute": null
+       },
+       {
+        "year": null,
+        "month": 11,
+        "day": 1,
+        "hour": null,
+        "minute": null
+       }
+      ],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "統一於1/1 00:00開放登錄",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 1,
+       "day": 1,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "上半年已登錄者毋須重新登錄"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "自登錄當月起享活動參加資格，不溯及既往"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "【2026數位通路專屬優惠】大咖DACARD APP繳稅滿額抽萬元禮券！",
+    "rules": [
+     {
+      "quote": "參加者須於活動期間內完成指定任務並於活動網頁完成登錄",
+      "kind": "other",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    }
+   },
+   {
+    "name": "代扣繳公共事業費，享三重優惠",
+    "rules": [
+     {
+      "quote": "本活動須於繳納當月完成登錄，次月登錄無效",
+      "kind": "deadline",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": true
+     },
+     {
+      "quote": "8/1 00:00開放登錄",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 8,
+       "day": 1,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 40000,
+     "quote": "限量4萬名"
+    }
+   }
+  ]
+ }
+}

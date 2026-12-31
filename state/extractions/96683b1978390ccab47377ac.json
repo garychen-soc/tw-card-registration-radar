@@ -1,0 +1,141 @@
+{
+ "key": "96683b1978390ccab47377ac",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:29:40+00:00",
+ "title": "mo卡 Apple Pay",
+ "duration_ms": 8905,
+ "cost_usd": 0.07337160000000001,
+ "usage": {
+  "input": 2,
+  "output": 1336,
+  "cache_creation": 14819,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "required",
+   "quote": "參與活動需登錄"
+  },
+  "subs": [
+   {
+    "name": "活動一",
+    "rules": [
+     {
+      "quote": "登錄時間2026/12/30 00:00 開放登錄",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 30,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "須先完成活動登錄後，以momo卡首次綁定 Apple Pay"
+    },
+    "quota": {
+     "seats": 55000,
+     "quote": "登錄名額55,000名"
+    }
+   },
+   {
+    "name": "活動二",
+    "rules": [
+     {
+      "quote": "2027/1/2 16:00",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 1,
+       "day": 2,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "2027/2/2 16:00",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 2,
+       "day": 2,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "2027/3/2 16:00",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 3,
+       "day": 2,
+       "hour": 16,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "每波活動皆需登錄"
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": 12000,
+     "quote": "12,000"
+    }
+   }
+  ]
+ }
+}

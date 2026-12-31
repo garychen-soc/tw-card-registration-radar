@@ -1,0 +1,22 @@
+{
+ "key": "18b0790aee10dc346103e761",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:27:09+00:00",
+ "title": "OPEN錢包綁定CUBE卡滿額最高享12%回饋",
+ "duration_ms": 6997,
+ "cost_usd": 0.07736,
+ "usage": {
+  "input": 2,
+  "output": 390,
+  "cache_creation": 18364,
+  "cache_read": 0
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "subs": []
+ }
+}

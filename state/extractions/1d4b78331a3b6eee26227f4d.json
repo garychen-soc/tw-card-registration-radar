@@ -1,0 +1,22 @@
+{
+ "key": "1d4b78331a3b6eee26227f4d",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:28:11+00:00",
+ "title": "尋找你的獨特香氣 全商品享9折優惠",
+ "duration_ms": 2068,
+ "cost_usd": 0.0523056,
+ "usage": {
+  "input": 2,
+  "output": 113,
+  "cache_creation": 12610,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "not_required",
+   "quote": "免登錄，專屬折扣碼每訂單限折抵乙次"
+  },
+  "subs": []
+ }
+}

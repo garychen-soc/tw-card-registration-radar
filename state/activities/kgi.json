@@ -17,7 +17,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "7c5a30fc4b297668",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -27,18 +27,18 @@
   "title": "支持永續農業 滿額享9折優惠",
   "aliases": [],
   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/minimarket",
-  "period_start": "2026-01-20",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/1/20~115/12/31 於三小市集官網全館消費刷凱基卡，滿500元結帳輸入凱基專屬折扣碼【KGIBANK99】可享9折優惠！ 免登錄，專屬折扣碼每訂單限折抵乙次",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 於三小市集官網全館消費刷凱基卡，滿500元結帳輸入凱基專屬折扣碼【KGIBANK99】可享9折優惠！ 免登錄，專屬折扣碼每訂單限折抵乙次",
   "category": "",
   "registration": "not_required",
-  "registration_quote": "本活動免登錄，活動期間內若有多筆訂單",
+  "registration_quote": "免登錄，專屬折扣碼每訂單限折抵乙次",
   "subs": [],
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "0b597ba327271c99",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "e261daaace2acc88",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -59,7 +59,28 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "8c8f0915bbbdc6a8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "kgi-09fe375954",
+  "bank_id": "kgi",
+  "bank_name": "凱基銀行",
+  "title": "文化x旅遊新體驗 享9折優惠",
+  "aliases": [],
+  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/voyage",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 於Voyage陽明山活動頁刷凱基卡購買平假日走讀活動或合作體驗活動，結帳輸入凱基專屬優惠代碼「ILOVEKGI 」，享9折優惠 免登錄，每訂單限折抵乙次",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "本活動免登錄，活動期間內若有多筆訂單",
+  "subs": [],
+  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
+  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
+  "review": [],
+  "content_hash": "a7c2b7f3b5d8742e",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -80,7 +101,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "ecbc7909febcd4f8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -101,7 +122,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "4e8ff05e7184cadc",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -122,7 +143,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "c9a18262cda13283",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -143,7 +164,28 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "83f99d5302c8a53a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "kgi-1d5f8d6b56",
+  "bank_id": "kgi",
+  "bank_name": "凱基銀行",
+  "title": "品味法式甜點 享95折優惠",
+  "aliases": [],
+  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bonbons",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 於Bonbons甜點官網消費刷凱基卡滿500元(含)以上，結帳輸入專屬折扣碼【KGIBONBONS95】現享95折優惠 每訂單限折扣乙次",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "本活動免登錄",
+  "subs": [],
+  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
+  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
+  "review": [],
+  "content_hash": "645f0492aff3db61",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -164,7 +206,28 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "247f069ef4e7ea51",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "kgi-216f0ab8da",
+  "bank_id": "kgi",
+  "bank_name": "凱基銀行",
+  "title": "花蓮特色選物 滿額贈【小米好好】好禮",
+  "aliases": [],
+  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/shanhai",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 山海百貨門市刷凱基卡滿額贈【小米好好】好禮 免登錄，每卡每日限擇優回饋乙次",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "免登錄，每卡每日限擇優回饋乙次",
+  "subs": [],
+  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
+  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
+  "review": [],
+  "content_hash": "1819a5809edf0066",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -185,7 +248,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "c675bb3ae1fe5abf",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -206,7 +269,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "3b9f281370b04d4e",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -227,7 +290,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "78b84f17e2bbb760",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -248,7 +311,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "fa846034890e12e6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -410,7 +473,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "e77c039fc9847df3",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -420,18 +483,18 @@
   "title": "友善銀髮族營養餐/保健品 滿額享94折優惠",
   "aliases": [],
   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/elder",
-  "period_start": "2026-01-20",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/1/20~115/12/31 官網商城滿500元(含)以上輸入專屬優惠代碼【94KGI】享 94折 免登錄，每訂單限折抵乙次",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 官網商城滿500元(含)以上輸入專屬優惠代碼【KGI94】享 94折 免登錄，每訂單限折抵乙次",
   "category": "",
   "registration": "not_required",
-  "registration_quote": "本活動免登錄",
+  "registration_quote": "本活動免登錄，活動期間內若有多筆訂單",
   "subs": [],
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "6fc64e89de0b7057",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "660f244be23edbad",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -469,7 +532,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "069c178a0ace800a",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -490,7 +553,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "8dee2a07801ead2d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -624,7 +687,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "1c2622eb8ca1d0ca",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -674,59 +737,45 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "9032630645cf2a35",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
-  "id": "kgi-57625b2bb5",
+  "id": "kgi-5b4dc505d6",
   "bank_id": "kgi",
   "bank_name": "凱基銀行",
-  "title": "誠品線上購物 分期滿額享最高1.6%",
-  "aliases": [
-   "誠品生活分店&線上購物 享最高7%"
-  ],
-  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a",
-  "period_start": "2026-10-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/10/1~115/12/31 單筆分期滿6,000元享100元刷卡金(需登錄) 誠品生活分店&線上最高12期分期0利率 凱基誠品聯名卡天天享最高7%回饋(115/7/1~115/12/31，分期交易不適用) 誠品會員於店內刷凱基誠品聯名卡，享會員點及凱基誠品聯名卡現金點雙重累積",
+  "title": "指定數位平台綁凱基信用卡 最高賺300元回饋",
+  "aliases": [],
+  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/bindpayment",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "summary": "活動期間：116/1/1~116/3/31 指定影音、外送、共享交通、遊戲平台綁凱基信用卡 平均月刷滿3,000元享2%刷卡金 需登錄，每月最高回饋300元",
   "category": "",
   "registration": "required",
-  "registration_quote": "參加本活動須由正卡人於登錄時間(2026/12/23 16:00起至2026/12/31 23:59止)完成活動登錄",
+  "registration_quote": "本活動需正卡人於活動期間內完成登錄",
   "subs": [
    {
-    "name": "誠品線上單筆分期滿6,000元享100元刷卡金 (限100份)",
-    "slots": [
-     {
-      "start": "2026-12-23T16:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "minute",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登錄期間2026/12/23 16:00~2026/12/31 23:59，若登錄名額額滿，將提前關閉",
-       "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a"
-      }
-     }
-    ],
+    "name": "",
+    "slots": [],
     "rules": [
-     "登錄期間2026/12/23 16:00~2026/12/31 23:59，若登錄名額額滿，將提前關閉"
+     "本活動需正卡人於活動期間內完成登錄"
     ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
+    "reregister": "once",
+    "reregister_quote": "本活動需正卡人於活動期間內完成登錄",
+    "order": "retroactive_ok",
+    "order_quote": "本活動需正卡人於活動期間內完成登錄",
     "quota": null,
     "quota_quote": "",
-    "review": []
+    "review": [
+     "規則無法驗證（year=2027 在引句中找不到）：本活動需正卡人於活動期間內完成登錄"
+    ]
    }
   ],
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "7d6aaf40f312c2c8",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "4caeafae33de3b0a",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -764,7 +813,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "2487ff0954d39339",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -785,7 +834,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "e59245d5809075d1",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -806,7 +855,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "551ce8df847931ce",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -816,9 +865,9 @@
   "title": "宜蘭在地領路人~地方志 走讀行程折價50元優惠",
   "aliases": [],
   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/street",
-  "period_start": "2026-03-01",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/3/1~115/12/31 街角游擊指定活動頁預訂體驗或行程輸入折扣碼【2026KGIB】享折價50元優惠 專屬折扣碼每訂單限折抵乙次",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 街角游擊指定活動頁預訂體驗或行程輸入折扣碼【2027KGIB】享折價50元優惠 專屬折扣碼每訂單限折抵乙次",
   "category": "",
   "registration": "not_required",
   "registration_quote": "本活動免登錄",
@@ -826,8 +875,8 @@
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "490ddacf1c96f3a2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "363e9e3f0d7c9a57",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -837,18 +886,18 @@
   "title": "尋找你的獨特香氣 全商品享9折優惠",
   "aliases": [],
   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/farfaraway-village",
-  "period_start": "2026-01-20",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/1/20~115/12/31 於小村遠遠官網消費刷凱基卡，結帳輸入凱基專屬折扣碼 【凱基卡友專屬香氣】 可享商品9折優惠！ 免登錄，專屬折扣碼每訂單限折抵乙次",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 於小村遠遠官網消費刷凱基卡，結帳輸入凱基專屬折扣碼 【凱基卡友專屬香氣】 可享商品9折優惠！ 免登錄，專屬折扣碼每訂單限折抵乙次",
   "category": "",
   "registration": "not_required",
-  "registration_quote": "本活動皆免登錄，活動期間內若有多筆訂單",
+  "registration_quote": "免登錄，專屬折扣碼每訂單限折抵乙次",
   "subs": [],
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "18a7a52f9a0773a7",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "871a949da4014bcd",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -869,7 +918,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "75e11dfabff27316",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -890,7 +939,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "95391a9e38433b45",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -911,7 +960,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "7b520060e60ded40",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -932,7 +981,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "dab9a0a828cec0e0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -953,7 +1002,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "54488f8f668a2e4c",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -974,7 +1023,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "25a719030b1e0ee5",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1024,7 +1073,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "a77cb5d9107242bb",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1045,7 +1094,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "e2f2dbce0b8d451b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1066,7 +1115,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "b7f522773bdadaa6",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1104,7 +1153,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "f79de45e014392c4",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1266,7 +1315,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "97a5b451432ab43b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1287,7 +1336,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "878fdbe83a9ef621",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1325,7 +1374,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "036378b1e746b514",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1459,7 +1508,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "994f7753a9bc812d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1497,7 +1546,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "9e745bde7fba59f2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1507,9 +1556,9 @@
   "title": "天然果乾果醬果製品 滿額享95折優惠",
   "aliases": [],
   "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/akinsister",
-  "period_start": "2026-01-20",
-  "period_end": "2026-12-31",
-  "summary": "活動期間：115/1/20~115/12/31 蝦皮購物官方賣場滿120元(含)以上輸入專屬優惠代碼【GOLD25KGI】享95折！ 免登錄，每蝦皮會員限折抵乙次 最高可折抵300元",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 蝦皮購物官方賣場滿120元(含)以上輸入專屬優惠代碼【GOLD27KGI】享95折 免登錄，每蝦皮會員限折抵乙次 最高可折抵300元",
   "category": "",
   "registration": "not_required",
   "registration_quote": "本活動免登錄，活動期間內若有多筆訂單",
@@ -1517,8 +1566,8 @@
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "764902d161d091b2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "f5948b9485423623",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1539,7 +1588,28 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "0b8b665e6cbd2aa2",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "kgi-d8f1e9041e",
+  "bank_id": "kgi",
+  "bank_name": "凱基銀行",
+  "title": "迎蜂好蜜帶回家 享9折優惠",
+  "aliases": [],
+  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/isb",
+  "period_start": "2027-01-01",
+  "period_end": "2027-12-31",
+  "summary": "活動期間：116/1/1~116/12/31 於迎蜂官網消費，結帳輸入專屬折扣碼【KGI】享商品9折優惠。 免登錄，專屬折扣碼每訂單限折抵乙次",
+  "category": "",
+  "registration": "not_required",
+  "registration_quote": "本活動免登錄，活動期間內若有多筆訂單",
+  "subs": [],
+  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
+  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
+  "review": [],
+  "content_hash": "2782f6e6ba4d9f58",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1564,8 +1634,8 @@
     ],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "retroactive_ok",
-    "order_quote": "正卡人須於活動期間內完成「活動登錄」申請始符合回饋資格",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
     "quota_quote": "",
     "review": [
@@ -1576,8 +1646,8 @@
   "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
-  "content_hash": "b923d0ea181fc8c0",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "content_hash": "843ad8b29d74d3d2",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1598,7 +1668,57 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "49b2aba6a63fb80b",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
+  "stale": false
+ },
+ {
+  "id": "kgi-e511aa2443",
+  "bank_id": "kgi",
+  "bank_name": "凱基銀行",
+  "title": "誠品生活分店&線上購物 享最高7%",
+  "aliases": [],
+  "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a",
+  "period_start": "2026-09-18",
+  "period_end": "2027-01-04",
+  "summary": "指定分店115/9/18~116/1/4單筆分6期/12期滿額享最高1.6%誠品禮券 誠品線上115/10/1~12/31單筆分期滿6千元享100元刷卡金(需登錄) 最高12期分期0利率 凱基誠品聯名卡專屬115年誠品生活百貨週年慶期間指定分店刷滿5千元送500元誠品電子抵用券 凱基誠品聯名卡115/7/1~115/1",
+  "category": "",
+  "registration": "required",
+  "registration_quote": "參加本活動須由正卡人於登錄時間(2026/12/23 16:00起至2026/12/31 23:59止)完成活動登錄",
+  "subs": [
+   {
+    "name": "誠品線上單筆分期滿6,000元享100元刷卡金 (限100份)",
+    "slots": [
+     {
+      "start": "2026-12-23T16:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登錄期間2026/12/23 16:00~2026/12/31 23:59，若登錄名額額滿，將提前關閉",
+       "url": "https://www.kgibank.com.tw/zh-tw/personal/promotion/card-campaign/eslite-a"
+      }
+     }
+    ],
+    "rules": [
+     "登錄期間2026/12/23 16:00~2026/12/31 23:59，若登錄名額額滿，將提前關閉"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 100,
+    "quota_quote": "誠品線上單筆分期滿6,000元享100元刷卡金 (限100份)",
+    "review": []
+   }
+  ],
+  "portal_url": "https://www.kgibank.com/creditcard/campaign/registrationlist",
+  "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
+  "review": [],
+  "content_hash": "7d6aaf40f312c2c8",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1619,7 +1739,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "6c95abe6b8b1d419",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  },
  {
@@ -1640,7 +1760,7 @@
   "portal_hint": "凱基銀行信用卡活動登錄清單，找到對應活動登錄",
   "review": [],
   "content_hash": "953b3701113cc59d",
-  "observed_at": "2026-12-30T09:18:29+08:00",
+  "observed_at": "2026-12-31T08:20:08+08:00",
   "stale": false
  }
 ]

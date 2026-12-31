@@ -1,0 +1,22 @@
+{
+ "key": "6497d7d745637fd7a0bfbd51",
+ "prompt_version": "2026-11-02.1",
+ "model": "sonnet",
+ "created_at": "2026-12-31T00:27:52+00:00",
+ "title": "Klook【刷一銀卡享專屬折扣】",
+ "duration_ms": 3975,
+ "cost_usd": 0.058523599999999995,
+ "usage": {
+  "input": 2,
+  "output": 320,
+  "cache_creation": 13647,
+  "cache_read": 3658
+ },
+ "output": {
+  "registration": {
+   "value": "unclear",
+   "quote": "FUN旅宿:於Klook下單滿額登錄享最高回饋1,000元!"
+  },
+  "subs": []
+ }
+}
